@@ -1,0 +1,948 @@
+{
+ "id": "u2d1",
+ "unit": 2,
+ "delivery": 1,
+ "book": "Libro 1 · 2.1 · págs. 56–63",
+ "title": "En el hotel",
+ "summary": "Reservar una habitación, localizar algo, alquilar un coche y hacer ofrecimientos; have got, one y los ordinales.",
+ "icon": "🏨",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "En el hotel",
+   "intro": "Después de su trabajo en Nueva York, Tom Ryder vuelve a su casa en Los Ángeles. Jane Saunders, una turista inglesa, llega allí. Se encuentra en la recepción de un gran hotel.",
+   "audio": "assets/audio/unit-2/1-en-el-hotel.mp3",
+   "lines": [
+    [
+     "Jane Saunders",
+     "Hello, do you have a reservation in my name? Jane Saunders."
+    ],
+    [
+     "Receptionist",
+     "Yes. Here we are... a single room with bath. Room 1707, 17th floor."
+    ],
+    [
+     "Jane",
+     "Thank you. Oh, yes, and I'd also like to rent a car, please."
+    ],
+    [
+     "Receptionist",
+     "Yes, Ms. Saunders, the car rental desk is on the left, next to the newsstand."
+    ],
+    [
+     "Car rental clerk",
+     "May I help you? Who's first?"
+    ],
+    [
+     "Jane",
+     "I'd like to rent a car, please, for five days."
+    ],
+    [
+     "Car rental clerk",
+     "Yes, sure. We have a BMW for a flat fee of $70 per day, mileage included, and a full gas tank. It's a really fast car. Or, there's a Ford two-door convertible for $50 per day and, of course, we have a special weekly rate."
+    ],
+    [
+     "Jane",
+     "I'll take the Ford... with this lovely weather, the convertible sounds nice."
+    ],
+    [
+     "Car rental clerk",
+     "You're in luck—it's our last one."
+    ],
+    [
+     "Tom",
+     "Oh, that's too bad!"
+    ],
+    [
+     "Jane",
+     "Oh, dear. I'm sorry. Um..."
+    ],
+    [
+     "Car rental clerk",
+     "Don't worry. I know our agency on Hollywood Boulevard has several. I can call and reserve one for you."
+    ],
+    [
+     "Tom",
+     "Thanks. I really appreciate that."
+    ],
+    [
+     "Car rental clerk",
+     "Your name, please?"
+    ],
+    [
+     "Tom",
+     "Tom Ryder. But how do I get there? I haven't got a car!"
+    ],
+    [
+     "Jane",
+     "Oh, well... Can I give you a lift?"
+    ],
+    [
+     "Tom",
+     "Thanks. Is that O.K.?"
+    ],
+    [
+     "Jane",
+     "Yes, that's fine. You can make sure I don't drive on the left!"
+    ]
+   ],
+   "gist": "Jane, una turista inglesa, llega a su hotel en Los Ángeles y alquila el último descapotable Ford que queda. Tom, que también quería un coche, se queda sin él; la empleada le reserva otro en Hollywood Boulevard y Jane se ofrece a llevarlo."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 2.1",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "reservation",
+       "reserva"
+      ],
+      [
+       "single room",
+       "habitación individual"
+      ],
+      [
+       "bath",
+       "baño, bañera"
+      ],
+      [
+       "floor",
+       "piso"
+      ],
+      [
+       "desk",
+       "escritorio"
+      ],
+      [
+       "car rental",
+       "alquiler de coches"
+      ],
+      [
+       "newsstand",
+       "kiosco de periódicos"
+      ],
+      [
+       "clerk",
+       "empleado/a"
+      ],
+      [
+       "flat fee",
+       "precio global"
+      ],
+      [
+       "mileage",
+       "kilometraje"
+      ],
+      [
+       "two-door convertible",
+       "descapotable de dos puertas"
+      ],
+      [
+       "gas tank",
+       "depósito de gasolina"
+      ],
+      [
+       "weekly rate",
+       "tarifa semanal"
+      ],
+      [
+       "weather",
+       "tiempo (atmosférico)"
+      ],
+      [
+       "agency",
+       "agencia"
+      ],
+      "—",
+      [
+       "hotel",
+       "hotel"
+      ],
+      [
+       "double room",
+       "habitación doble"
+      ],
+      [
+       "shower",
+       "ducha"
+      ],
+      [
+       "newspaper",
+       "periódico"
+      ],
+      [
+       "magazine",
+       "revista"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "17th, seventeenth",
+       "17°"
+      ],
+      [
+       "1st, first",
+       "primero"
+      ],
+      [
+       "full",
+       "lleno"
+      ],
+      [
+       "fast",
+       "rápido"
+      ],
+      [
+       "lovely, nice",
+       "agradable"
+      ],
+      [
+       "in luck",
+       "con suerte"
+      ],
+      "—",
+      [
+       "2nd, second",
+       "2°"
+      ],
+      [
+       "3rd, third",
+       "3°"
+      ],
+      [
+       "4th, fourth",
+       "4°"
+      ],
+      [
+       "fifth",
+       "5°"
+      ],
+      [
+       "sixth",
+       "6°"
+      ],
+      [
+       "seventh",
+       "7°"
+      ],
+      [
+       "eighth",
+       "8°"
+      ],
+      [
+       "ninth",
+       "9°"
+      ],
+      [
+       "tenth",
+       "10°"
+      ],
+      [
+       "eleventh",
+       "11°"
+      ],
+      [
+       "twelfth",
+       "12°"
+      ],
+      [
+       "thirteenth",
+       "13°"
+      ],
+      [
+       "fourteenth",
+       "14°"
+      ],
+      [
+       "fifteenth",
+       "15°"
+      ],
+      [
+       "sixteenth",
+       "16°"
+      ],
+      [
+       "seventeenth",
+       "17°"
+      ],
+      [
+       "eighteenth",
+       "18°"
+      ],
+      [
+       "nineteenth",
+       "19°"
+      ],
+      [
+       "twentieth",
+       "20°"
+      ],
+      [
+       "hundredth",
+       "100°"
+      ],
+      [
+       "empty",
+       "vacío"
+      ],
+      [
+       "slow",
+       "lento"
+      ],
+      [
+       "lucky",
+       "con suerte"
+      ],
+      [
+       "unlucky",
+       "con mala suerte"
+      ],
+      [
+       "comfortable",
+       "cómodo"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to rent",
+       "alquilar"
+      ],
+      [
+       "to help",
+       "ayudar"
+      ],
+      [
+       "to appreciate",
+       "apreciar"
+      ],
+      [
+       "to get (somewhere)",
+       "ir (a algún sitio)"
+      ],
+      [
+       "to give (someone) a lift",
+       "llevar a alguien a algún sitio"
+      ],
+      [
+       "to drive",
+       "conducir"
+      ],
+      [
+       "to make sure",
+       "asegurarse"
+      ],
+      "—",
+      [
+       "to book, to reserve",
+       "reservar"
+      ],
+      [
+       "to contact",
+       "contactar"
+      ],
+      [
+       "to walk",
+       "caminar"
+      ],
+      [
+       "to fly",
+       "volar"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "on the left/right",
+       "a la izquierda/derecha"
+      ],
+      [
+       "next to",
+       "al lado de"
+      ],
+      [
+       "per day",
+       "al día, diariamente"
+      ],
+      [
+       "weekly",
+       "semanal"
+      ],
+      [
+       "last one",
+       "último(a)"
+      ],
+      [
+       "several",
+       "varios, varias"
+      ],
+      "—",
+      [
+       "near",
+       "cerca"
+      ],
+      [
+       "behind",
+       "detrás"
+      ],
+      [
+       "beside",
+       "al lado de"
+      ],
+      [
+       "under",
+       "debajo de"
+      ],
+      [
+       "opposite",
+       "en frente de"
+      ],
+      [
+       "above",
+       "encima de"
+      ],
+      [
+       "in front of",
+       "delante de"
+      ],
+      [
+       "over",
+       "por encima de"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Hotel, alquiler de coches y ofrecimientos",
+   "groups": [
+    {
+     "title": "1. Hacer una reserva de hotel",
+     "items": [
+      [
+       "I'd like to make a reservation for a single room with bath, please",
+       "Quisiera reservar una habitación individual con cuarto de baño, por favor"
+      ],
+      [
+       "I want to reserve a double room with shower",
+       "Quiero reservar una habitación doble con ducha"
+      ],
+      [
+       "Can I have a room with a balcony, please?",
+       "¿Puede darme una habitación con balcón, por favor?"
+      ],
+      [
+       "I'd like a room for two nights, please",
+       "Quisiera una habitación para dos noches, por favor"
+      ]
+     ]
+    },
+    {
+     "title": "2. Localizar algo",
+     "items": [
+      [
+       "It's on the left, next to the newsstand",
+       "Está a la izquierda, al lado del kiosco"
+      ],
+      [
+       "It's on the right, near the reception",
+       "Está a la derecha, cerca de la recepción"
+      ],
+      [
+       "It's beside the door",
+       "Está al lado de la puerta"
+      ],
+      [
+       "It's opposite the elevator",
+       "Está en frente del ascensor"
+      ],
+      [
+       "It's in front of the hotel",
+       "Está delante del hotel"
+      ]
+     ]
+    },
+    {
+     "title": "3. Alquilar un coche",
+     "items": [
+      [
+       "I'd like to rent a car, please",
+       "Quisiera alquilar un coche, por favor"
+      ],
+      [
+       "Is the mileage included?",
+       "¿Está incluido el kilometraje?"
+      ],
+      [
+       "Do you have a special weekly rate?",
+       "¿Tiene una tarifa semanal especial?"
+      ],
+      [
+       "Is there a flat fee?",
+       "¿Está todo incluido en el precio?"
+      ],
+      [
+       "How much is it per day?",
+       "¿Cuánto cuesta al día?"
+      ],
+      [
+       "How much is the gallon?",
+       "¿Cuánto cuesta el galón? (un galón U.S. = 3,8 l)"
+      ]
+     ]
+    },
+    {
+     "title": "4. Hablar de algo que no se ha visto",
+     "items": [
+      [
+       "The convertible sounds nice",
+       "El descapotable estará bien"
+      ],
+      [
+       "The Toyota is probably O.K.",
+       "El Toyota debe estar bien"
+      ],
+      [
+       "The BMW must be fast",
+       "El BMW debe correr mucho"
+      ]
+     ]
+    },
+    {
+     "title": "5. Hacer una oferta",
+     "items": [
+      [
+       "Can I... (give you a lift)?",
+       "¿Puedo... (llevarla / le a algún sitio)?"
+      ],
+      [
+       "Would you like (a lift)?",
+       "¿Le gustaría (que le/la llevara a algún sitio)?"
+      ],
+      [
+       "Can / May I help you?",
+       "¿Puedo ayudarle/la?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-id-like",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"I'd like\"",
+   "listen": [],
+   "example": {
+    "q": "Rent a car",
+    "a": "I'd like to rent a car"
+   },
+   "instruction": "Ahora, haga frases como en el ejemplo. (¡Cuidado con la entonación!)",
+   "items": [
+    {
+     "q": "Rent a car",
+     "a": [
+      "I'd like to rent a car"
+     ]
+    },
+    {
+     "q": "Go to the movies",
+     "a": [
+      "I'd like to go to the movies"
+     ]
+    },
+    {
+     "q": "Go to a restaurant",
+     "a": [
+      "I'd like to go to a restaurant"
+     ]
+    },
+    {
+     "q": "Have a drink",
+     "a": [
+      "I'd like to have a drink"
+     ]
+    },
+    {
+     "q": "Go for a walk",
+     "a": [
+      "I'd like to go for a walk"
+     ]
+    },
+    {
+     "q": "Reserve a hotel room",
+     "a": [
+      "I'd like to reserve a hotel room"
+     ]
+    },
+    {
+     "q": "Drive to Los Angeles",
+     "a": [
+      "I'd like to drive to Los Angeles"
+     ]
+    }
+   ],
+   "ref": null,
+   "mode": "text"
+  },
+  {
+   "id": "po-has-got",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"Has / have got\"",
+   "listen": [],
+   "example": {
+    "q": "John has a fast car",
+    "a": "John's got a fast car"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "John has a fast car",
+     "a": [
+      "John's got a fast car",
+      "John has got a fast car"
+     ]
+    },
+    {
+     "q": "We have a beautiful apartment",
+     "a": [
+      "We've got a beautiful apartment",
+      "We have got a beautiful apartment"
+     ]
+    },
+    {
+     "q": "She has a lovely little daughter",
+     "a": [
+      "She's got a lovely little daughter",
+      "She has got a lovely little daughter"
+     ]
+    },
+    {
+     "q": "They have good jobs",
+     "a": [
+      "They've got good jobs",
+      "They have got good jobs"
+     ]
+    },
+    {
+     "q": "I have a red convertible",
+     "a": [
+      "I've got a red convertible",
+      "I have got a red convertible"
+     ]
+    },
+    {
+     "q": "You have a black limousine",
+     "a": [
+      "You've got a black limousine",
+      "You have got a black limousine"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 45.",
+   "mode": "text"
+  },
+  {
+   "id": "po-hasnt-got",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"Hasn't / haven't got\"",
+   "listen": [],
+   "example": {
+    "q": "She's got a brother in London, not a sister",
+    "a": "She hasn't got a sister in London"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "She's got a brother in London, not a sister",
+     "a": [
+      "She hasn't got a sister in London"
+     ]
+    },
+    {
+     "q": "He's got a Volkswagen, not a BMW",
+     "a": [
+      "He hasn't got a BMW"
+     ]
+    },
+    {
+     "q": "They've got three daughters, not three sons",
+     "a": [
+      "They haven't got three sons"
+     ]
+    },
+    {
+     "q": "She's got an apartment, not a house",
+     "a": [
+      "She hasn't got a house"
+     ]
+    },
+    {
+     "q": "He's got a single room, not a double one",
+     "a": [
+      "He hasn't got a double room",
+      "He hasn't got a double one"
+     ]
+    },
+    {
+     "q": "It's got a bath, not a shower",
+     "a": [
+      "It hasn't got a shower"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 45.",
+   "mode": "text"
+  },
+  {
+   "id": "po-one",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"One\"",
+   "listen": [],
+   "example": {
+    "q": "You can have a single room, or a double room",
+    "a": "You can have a single room or a double one"
+   },
+   "instruction": "Ahora, haga frases, sustituyendo el sustantivo por \"one\":",
+   "items": [
+    {
+     "q": "You can have a single room or a double room",
+     "a": [
+      "You can have a single room or a double one"
+     ]
+    },
+    {
+     "q": "You can have a green car or a blue car",
+     "a": [
+      "You can have a green car or a blue one"
+     ]
+    },
+    {
+     "q": "You can take the weekly rate or the monthly rate",
+     "a": [
+      "You can take the weekly rate or the monthly one"
+     ]
+    },
+    {
+     "q": "You can ask this doorman or that doorman",
+     "a": [
+      "You can ask this doorman or that one"
+     ]
+    },
+    {
+     "q": "You can go to this gas station or to that gas station",
+     "a": [
+      "You can go to this gas station or to that one",
+      "You can go to this gas station or that one"
+     ]
+    },
+    {
+     "q": "You can take a room with a shower or a room without a shower",
+     "a": [
+      "You can take a room with a shower or one without a shower"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 7.",
+   "mode": "text"
+  },
+  {
+   "id": "po-ordinales",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "5. \"First, second, third...\"",
+   "text": "Escuche y repita:",
+   "lines": [
+    "first",
+    "second",
+    "third",
+    "fourth",
+    "fifth",
+    "sixth",
+    "seventh",
+    "eighth",
+    "ninth",
+    "tenth",
+    "eleventh",
+    "twelfth",
+    "thirteenth",
+    "fourteenth",
+    "fifteenth",
+    "sixteenth",
+    "seventeenth",
+    "eighteenth",
+    "nineteenth",
+    "twentieth",
+    "thirtieth",
+    "fortieth",
+    "fiftieth",
+    "hundredth",
+    "thousandth",
+    "millionth"
+   ]
+  },
+  {
+   "id": "po-entonacion",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "6. Entonación",
+   "text": "Repita las frases siguientes, cuidando la entonación:",
+   "lines": [
+    "Oh, dear, I'm sorry",
+    "Do you have a reservation in my name?",
+    "I'll take the Ford",
+    "The convertible sounds nice",
+    "Oh, that's too bad",
+    "Don't worry",
+    "Can I give you a lift?"
+   ]
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Hoteles, alquiler de coches",
+   "paragraphs": [
+    "Las grandes cadenas (Hilton, Sheraton, Holiday Inn) ofrecen «from coast to coast» servicios que van desde la televisión en color hasta la piscina y la sauna. En aeropuertos y estaciones de tren o autobús hay paneles con los hoteles de la ciudad y un teléfono para llamar gratis. Los precios varían según la ciudad, así que conviene comparar («shop around») y consultar las páginas amarillas.",
+    "Los moteles, como los Howard Johnson, permiten aparcar junto a la habitación. El desayuno no suele estar incluido, salvo en los «bed and breakfast». Para alquilar un coche también conviene comparar: las agencias (Hertz, Avis, Budget) cobran por día o por kilómetro, y compañías como «Rent-a-wreck» alquilan coches viejos más baratos."
+   ],
+   "expressions": [
+    "from coast to coast",
+    "shop around",
+    "Yellow Pages",
+    "coffee shop",
+    "bed and breakfast",
+    "Rent-a-wreck"
+   ]
+  },
+  {
+   "id": "dtp-1",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Nº 1 · ¿Dónde están las personas?",
+   "instruction": "¿Dónde están las personas que oye en el casete? Ponga el número de cada frase en el lugar apropiado.",
+   "listening": true,
+   "graded": false,
+   "images": [
+    {
+     "src": "assets/app/img/u2/u2d1-lugares.jpg",
+     "alt": "Seis lugares, de la A a la F"
+    }
+   ],
+   "left": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "id": "dtp-2",
+   "type": "open",
+   "section": "De todo un poco",
+   "title": "Nº 2 · Adivinanza",
+   "prompt": "A man lives on the tenth floor of an apartment building. Every day he takes the elevator from the tenth floor to the first floor and goes to work. When he comes home in the evening, he takes the elevator from the first floor to the ninth floor, and walks up from the ninth to the tenth floor. Why?",
+   "placeholder": "Because...",
+   "answer": "Because he's very short: he can't reach the button for the tenth floor."
+  },
+  {
+   "id": "dtp-3",
+   "type": "wordsearch",
+   "section": "De todo un poco",
+   "title": "Nº 3 · Las partes del coche",
+   "instruction": "Todas las partes del coche se encuentran escondidas en la sopa de letras. Las palabras pueden estar escritas horizontalmente, verticalmente, en diagonal o al revés. Intente encontrarlas.",
+   "grid": [
+    "GFODGUSIVRBMALEPEB",
+    "ACCELERATORSIMRDNR",
+    "SNHOBDEMBOQTIRESCA",
+    "TDNRILPFPDUHVTRIPK",
+    "ASEVALMSEXLGYJMOLE",
+    "NARMWEUORKTIUCFSRO",
+    "KOGXNRBETAILLIGHTS",
+    "EMZIOJVMPVODCNPYRQ",
+    "JTGWODNIWYMARTKFSG",
+    "INNFQILSCEZEVSCWUR",
+    "EULPDUHNDASHBOARDL"
+   ],
+   "words": [
+    [
+     "window",
+     "WINDOW"
+    ],
+    [
+     "mirror",
+     "MIRROR"
+    ],
+    [
+     "gas tank",
+     "GASTANK"
+    ],
+    [
+     "door",
+     "DOOR"
+    ],
+    [
+     "accelerator",
+     "ACCELERATOR"
+    ],
+    [
+     "brake",
+     "BRAKE"
+    ],
+    [
+     "dashboard",
+     "DASHBOARD"
+    ],
+    [
+     "engine",
+     "ENGINE"
+    ],
+    [
+     "tire",
+     "TIRE"
+    ],
+    [
+     "headlight",
+     "HEADLIGHT"
+    ],
+    [
+     "bumper",
+     "BUMPER"
+    ],
+    [
+     "tail lights",
+     "TAILLIGHTS"
+    ]
+   ]
+  }
+ ]
+}

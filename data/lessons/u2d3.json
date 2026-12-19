@@ -1,0 +1,946 @@
+{
+ "id": "u2d3",
+ "unit": 2,
+ "delivery": 3,
+ "book": "Libro 1 · 2.3 · págs. 72–79",
+ "title": "En el restaurante",
+ "summary": "Hablar con el camarero, pedir consejo y encargar comida; I'll have, some/any, comparativos y superlativos.",
+ "icon": "🌮",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "En el restaurante",
+   "intro": "Jane y Tom se encuentran en un restaurante mexicano en Los Ángeles.",
+   "audio": "assets/audio/unit-2/3-en-el-restaurante.mp3",
+   "lines": [
+    [
+     "Jane",
+     "What a lovely place! I love the music."
+    ],
+    [
+     "Tom",
+     "And the food's excellent. It's the best Mexican restaurant in L.A."
+    ],
+    [
+     "Jane",
+     "This cocktail's fantastic! What's in it?"
+    ],
+    [
+     "Tom",
+     "Tequila and lemon juice. It's called a Margarita. But be careful — it's the strongest drink in the house."
+    ],
+    [
+     "Jane",
+     "Mmmmmm... it's delicious."
+    ],
+    [
+     "Tom",
+     "Waiter, can we have the menu, please?"
+    ],
+    [
+     "Waiter",
+     "Here you are, sir."
+    ],
+    null,
+    [
+     "Jane",
+     "What a huge choice! What do you recommend?"
+    ],
+    [
+     "Tom",
+     "The chili con carne is very good here."
+    ],
+    [
+     "Jane",
+     "What's it like?"
+    ],
+    [
+     "Tom",
+     "It's a dish made with meat, red beans, tomato sauce, oh — and spices. It's the hottest dish on the menu!"
+    ],
+    [
+     "Jane",
+     "That sounds good. Yes, I'll have that."
+    ],
+    [
+     "Tom",
+     "And to start, why don't you try the shrimp cocktail? They make it very well here."
+    ],
+    [
+     "Jane",
+     "No, thanks. I'm not terribly hungry. I'll just have a main dish."
+    ],
+    null,
+    [
+     "Waiter",
+     "Are you ready to order? What would you like as an appetizer?"
+    ],
+    [
+     "Tom",
+     "We don't want any appetizers, thank you. As a main dish, the lady will have the chili con carne, and I'll have the... let's see... I'll just have a steak."
+    ],
+    [
+     "Waiter",
+     "How do you want your steak cooked?"
+    ],
+    [
+     "Tom",
+     "Medium rare."
+    ],
+    [
+     "Waiter",
+     "And what vegetable would you like with your steak? We have green beans, carrots and broccoli."
+    ],
+    [
+     "Tom",
+     "I'll have broccoli."
+    ],
+    [
+     "Waiter",
+     "And what would you like to drink?"
+    ],
+    [
+     "Tom",
+     "How about some French Beaujolais, Jane?"
+    ],
+    [
+     "Jane",
+     "Oh yes, please. It's much better than Californian wine."
+    ],
+    [
+     "Tom",
+     "Red or white?"
+    ],
+    [
+     "Jane",
+     "Red, please."
+    ],
+    [
+     "Tom",
+     "We'll have a Beaujolais."
+    ],
+    [
+     "Waiter",
+     "Thank you, señor, señorita."
+    ],
+    [
+     "Tom",
+     "Well, cheers, Jane! Here's to your stay in L.A. And here's to chance meetings!"
+    ],
+    [
+     "Jane",
+     "Cheers, Tom! Don't drink too much of that Tequila. Don't forget: this time you're driving!"
+    ]
+   ],
+   "gist": "Tom lleva a Jane al mejor restaurante mexicano de Los Ángeles. Ella prueba una Margarita y pide chili con carne; Tom pide un filete poco hecho con brócoli y un vino Beaujolais. Brindan por la estancia de Jane y por los encuentros casuales."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 2.3",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "place",
+       "sitio"
+      ],
+      [
+       "music",
+       "música"
+      ],
+      [
+       "food",
+       "comida (alimentos)"
+      ],
+      [
+       "restaurant",
+       "restaurante"
+      ],
+      [
+       "cocktail",
+       "cóctel"
+      ],
+      [
+       "lemon juice",
+       "jugo de limón"
+      ],
+      [
+       "drink",
+       "bebida"
+      ],
+      [
+       "house",
+       "casa"
+      ],
+      [
+       "menu",
+       "menú"
+      ],
+      [
+       "choice",
+       "elección"
+      ],
+      [
+       "dish",
+       "plato"
+      ],
+      [
+       "meat",
+       "carne"
+      ],
+      [
+       "beans",
+       "judías, frijoles"
+      ],
+      [
+       "tomato sauce",
+       "salsa de tomate"
+      ],
+      [
+       "shrimp cocktail",
+       "cóctel de gambas"
+      ],
+      [
+       "appetizer",
+       "aperitivo, 1er plato"
+      ],
+      [
+       "main dish",
+       "segundo plato"
+      ],
+      [
+       "steak",
+       "filete"
+      ],
+      [
+       "vegetables",
+       "verduras"
+      ],
+      [
+       "green beans",
+       "judías verdes"
+      ],
+      [
+       "carrots",
+       "zanahorias"
+      ],
+      [
+       "broccoli",
+       "brócoli"
+      ],
+      [
+       "wine",
+       "vino"
+      ],
+      [
+       "stay",
+       "estancia"
+      ],
+      [
+       "chance",
+       "casualidad"
+      ],
+      [
+       "meeting",
+       "encuentro"
+      ],
+      "—",
+      [
+       "set menu",
+       "menú a precio fijo"
+      ],
+      [
+       "meal",
+       "comida"
+      ],
+      [
+       "breakfast",
+       "desayuno"
+      ],
+      [
+       "lunch",
+       "almuerzo"
+      ],
+      [
+       "dinner",
+       "cena"
+      ],
+      [
+       "wine list",
+       "carta de vinos"
+      ],
+      [
+       "first course",
+       "primer plato"
+      ],
+      [
+       "entrée",
+       "segundo plato"
+      ],
+      [
+       "dessert",
+       "postre"
+      ],
+      [
+       "cheese",
+       "queso"
+      ],
+      [
+       "bill, check (U.S.)",
+       "cuenta"
+      ],
+      [
+       "fish",
+       "pescado"
+      ],
+      [
+       "pork",
+       "cerdo"
+      ],
+      [
+       "chicken",
+       "pollo"
+      ],
+      [
+       "roast",
+       "asado"
+      ],
+      [
+       "(French) fries",
+       "patatas fritas"
+      ],
+      [
+       "chef's special",
+       "la especialidad de la casa"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "good",
+       "bueno"
+      ],
+      [
+       "strong",
+       "fuerte"
+      ],
+      [
+       "delicious",
+       "delicioso"
+      ],
+      [
+       "huge",
+       "inmenso"
+      ],
+      [
+       "hot",
+       "caliente, picante"
+      ],
+      [
+       "medium",
+       "medio"
+      ],
+      [
+       "rare",
+       "poco hecho"
+      ],
+      "—",
+      [
+       "weak",
+       "débil"
+      ],
+      [
+       "tasteless",
+       "soso(a)"
+      ],
+      [
+       "enormous",
+       "enorme"
+      ],
+      [
+       "cold",
+       "frío"
+      ],
+      [
+       "to be thirsty",
+       "tener sed"
+      ],
+      [
+       "tough",
+       "duro"
+      ],
+      [
+       "tender",
+       "tierno(a)"
+      ],
+      [
+       "well done",
+       "muy hecho"
+      ],
+      [
+       "baked",
+       "al horno"
+      ],
+      [
+       "fried",
+       "frito(a)"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to recommend",
+       "recomendar"
+      ],
+      [
+       "to try",
+       "probar"
+      ],
+      [
+       "to make",
+       "preparar, hacer"
+      ],
+      [
+       "to order",
+       "encargar, pedir"
+      ],
+      [
+       "to forget",
+       "olvidar"
+      ],
+      "—",
+      [
+       "to cook",
+       "cocinar"
+      ],
+      [
+       "to eat",
+       "comer"
+      ],
+      [
+       "to drink",
+       "beber"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "En el restaurante",
+   "groups": [
+    {
+     "title": "1. Hablar con el camarero",
+     "items": [
+      [
+       "Waiter, can we have a table for two please?",
+       "Por favor, ¿Nos puede dar una mesa para dos?"
+      ],
+      [
+       "Waiter, we're ready to order",
+       "Ya podemos pedir"
+      ],
+      [
+       "Waiter, the check please",
+       "La cuenta, por favor"
+      ],
+      [
+       "Is the service included?",
+       "¿Está incluido el servicio?"
+      ]
+     ]
+    },
+    {
+     "title": "2. Pedir consejos para el menú",
+     "items": [
+      [
+       "What do you recommend?",
+       "¿Qué nos recomienda?"
+      ],
+      [
+       "What do you suggest?",
+       "¿Qué nos sugiere?"
+      ],
+      [
+       "What shall we have?",
+       "¿Qué vamos a tomar?"
+      ]
+     ]
+    },
+    {
+     "title": "3. Preguntar a alguien lo que quiere comer",
+     "items": [
+      [
+       "What would you like as an appetizer / main dish / dessert?",
+       "¿Qué quiere de primer plato / de segundo plato / de postre?"
+      ],
+      [
+       "How about some fish?",
+       "¿Le apetece pescado?"
+      ],
+      [
+       "Why don't you try the roast pork?",
+       "¿Por qué no prueba el asado de cerdo?"
+      ]
+     ]
+    },
+    {
+     "title": "4. Encargar comida y bebida",
+     "items": [
+      [
+       "I'll have a steak and broccoli",
+       "Tomaré un filete con brócoli"
+      ],
+      [
+       "We'd like two tomato soups and one chef's salad, and then three fried chickens",
+       "Quisiéramos dos sopas de tomate y una ensalada de la casa, y luego 3 pollos fritos"
+      ],
+      [
+       "We'll just have the main course (G.B.) / We'll just have the main dish (U.S.)",
+       "Sólo tomaremos el segundo plato"
+      ],
+      [
+       "We'll try the house wine",
+       "Vamos a probar el vino de la casa"
+      ]
+     ]
+    },
+    {
+     "title": "5. Dar su opinión sobre la comida",
+     "items": [
+      [
+       "This is delicious",
+       "Es delicioso"
+      ],
+      [
+       "This is very good",
+       "Es muy bueno"
+      ],
+      [
+       "The meat's overcooked",
+       "La carne está demasiado hecha"
+      ],
+      [
+       "The fish is cold",
+       "El pescado está frío"
+      ],
+      [
+       "This tastes like curry",
+       "Esto sabe a curry"
+      ],
+      [
+       "What a delicious meal!",
+       "¡Qué comida tan sabrosa!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-ill-have",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"I'll have...\"",
+   "listen": [],
+   "example": {
+    "q": "I want a steak and French fries",
+    "a": "I'll have a steak and French fries"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I want a steak and French fries",
+     "a": [
+      "I'll have a steak and French fries"
+     ]
+    },
+    {
+     "q": "I want the roast chicken and green beans",
+     "a": [
+      "I'll have the roast chicken and green beans"
+     ]
+    },
+    {
+     "q": "The lady wants a chef's salad",
+     "a": [
+      "The lady will have a chef's salad"
+     ]
+    },
+    {
+     "q": "I want a medium rare steak",
+     "a": [
+      "I'll have a medium rare steak"
+     ]
+    },
+    {
+     "q": "They want the set menu",
+     "a": [
+      "They'll have the set menu"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 41.",
+   "mode": "text"
+  },
+  {
+   "id": "po-some-any",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"Some / any\"",
+   "listen": [],
+   "example": {
+    "q": "Do you want some cheese? Yes",
+    "a": "Yes, please, I'd love some"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos:",
+   "items": [
+    {
+     "q": "Do you want some cheese? Yes",
+     "a": [
+      "Yes, please, I'd love some"
+     ]
+    },
+    {
+     "q": "Do you want some beer? No",
+     "a": [
+      "No, thanks, I don't want any"
+     ]
+    },
+    {
+     "q": "Do you want some salad? Yes",
+     "a": [
+      "Yes, please, I'd love some"
+     ]
+    },
+    {
+     "q": "Do you want some Californian wine? No",
+     "a": [
+      "No, thanks, I don't want any"
+     ]
+    },
+    {
+     "q": "Do you want some French fries? Yes",
+     "a": [
+      "Yes, please, I'd love some"
+     ]
+    },
+    {
+     "q": "Do you want some sauce? No",
+     "a": [
+      "No, thanks, I don't want any"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 20.",
+   "mode": "text"
+  },
+  {
+   "id": "po-better-worse",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"Better / worse\"",
+   "listen": [],
+   "example": {
+    "q": "Mmm... the Beaujolais is good. The Californian wine",
+    "a": "Yes, but the Californian wine is better than the Beaujolais"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos:",
+   "items": [
+    {
+     "q": "Mmm... the Beaujolais is good. The Californian wine",
+     "a": [
+      "Yes, but the Californian wine is better than the Beaujolais"
+     ]
+    },
+    {
+     "q": "Oh! The chili con carne is bad! The steak",
+     "a": [
+      "Yes, but the steak's worse than the chili con carne"
+     ]
+    },
+    {
+     "q": "Mmm... the carrots are good. The green beans",
+     "a": [
+      "Yes, but the green beans are better than the carrots"
+     ]
+    },
+    {
+     "q": "Oh! The meat's bad. The vegetables",
+     "a": [
+      "Yes, but the vegetables are worse than the meat"
+     ]
+    },
+    {
+     "q": "Mmm... this bar's good. That bar",
+     "a": [
+      "Yes, but that bar is better than this bar",
+      "Yes, but that bar is better than this one"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 13.",
+   "mode": "text"
+  },
+  {
+   "id": "po-best-worst",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"The best / the worst\"",
+   "listen": [],
+   "example": {
+    "q": "This restaurant is really good",
+    "a": "Yes, it's the best restaurant in L.A."
+   },
+   "instruction": "Haga ahora frases como en los ejemplos:",
+   "items": [
+    {
+     "q": "This restaurant is really good",
+     "a": [
+      "Yes, it's the best restaurant in L.A."
+     ]
+    },
+    {
+     "q": "This bar is really bad",
+     "a": [
+      "Yes, it's the worst bar in L.A."
+     ]
+    },
+    {
+     "q": "This food is really good",
+     "a": [
+      "Yes, it's the best food in L.A."
+     ]
+    },
+    {
+     "q": "This hotel is really bad",
+     "a": [
+      "Yes, it's the worst hotel in L.A."
+     ]
+    },
+    {
+     "q": "The desserts here are really good",
+     "a": [
+      "Yes, they're the best desserts in L.A."
+     ]
+    },
+    {
+     "q": "The traffic is really bad here",
+     "a": [
+      "Yes, it's the worst traffic in L.A."
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 13.",
+   "mode": "text"
+  },
+  {
+   "id": "po-superlativo",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"Cheaper / cheapest\"",
+   "listen": [],
+   "example": {
+    "q": "That restaurant is cheaper than all the other restaurants",
+    "a": "Yes, it's the cheapest restaurant"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos:",
+   "items": [
+    {
+     "q": "That restaurant is cheaper than all the other restaurants",
+     "a": [
+      "Yes, it's the cheapest restaurant"
+     ]
+    },
+    {
+     "q": "Californian women are more beautiful than all the other women",
+     "a": [
+      "Yes, they're the most beautiful women"
+     ]
+    },
+    {
+     "q": "That dish is hotter than all the other dishes",
+     "a": [
+      "Yes, it's the hottest dish"
+     ]
+    },
+    {
+     "q": "That drink is stronger than all the other drinks",
+     "a": [
+      "Yes, it's the strongest drink"
+     ]
+    },
+    {
+     "q": "That wine is more expensive than all the other wines",
+     "a": [
+      "Yes, it's the most expensive wine"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 10-11.",
+   "mode": "text"
+  },
+  {
+   "id": "po-dont",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. \"Don't\"",
+   "listen": [],
+   "example": {
+    "q": "Go to New York, not to San Francisco",
+    "a": "Don't go to San Francisco"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Go to New York, not to San Francisco",
+     "a": [
+      "Don't go to San Francisco"
+     ]
+    },
+    {
+     "q": "Have a Bordeaux, not the house wine",
+     "a": [
+      "Don't have the house wine"
+     ]
+    },
+    {
+     "q": "Have the chef's speciality, not the set menu",
+     "a": [
+      "Don't have the set menu"
+     ]
+    },
+    {
+     "q": "Go to a Chinese restaurant, not a McDonald's",
+     "a": [
+      "Don't go to a McDonald's"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 37.",
+   "mode": "text"
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Restaurantes",
+   "paragraphs": [
+    "Durante mucho tiempo la cocina de Norteamérica siguió la tradición anglo-germánica: el «meat and potatoes man», el hombre del filete con patatas. Desde los años sesenta y setenta se pusieron de moda las cocinas «étnicas»: italiana, griega, mexicana, china, francesa o japonesa, cada vez más accesibles.",
+    "Con los «yuppies» (Young Urban Professionals) estos restaurantes vivieron su época dorada, sobre todo en las grandes ciudades. El restaurante americano tradicional se adaptó incorporando especialidades extranjeras a su menú, mientras McDonald's y el fast-food, baratos y prácticos, siguen funcionando igual que en París, Roma o Tokio."
+   ],
+   "expressions": [
+    "meat and potatoes man",
+    "ethnic restaurants",
+    "Yuppie",
+    "stuffy Inns",
+    "fast-food"
+   ]
+  },
+  {
+   "id": "dtp-menu",
+   "type": "table",
+   "section": "De todo un poco",
+   "title": "Nº 1 · El menú",
+   "instruction": "Escuche a los personajes del casete; le están preguntando a la camarera lo que hay en los diferentes platos. Con la ayuda del menú, encuentre el nombre de cada uno de los platos que se han pedido y complete las casillas.",
+   "listening": true,
+   "columns": [
+    "Plato",
+    "Precio",
+    "Descripción",
+    "Nº"
+   ],
+   "rows": [
+    [
+     "A · Texas Burger",
+     "3.50",
+     "crisp lettuce, tomato, onion, swiss cheese, provolone cheese, and barbecue sauce.",
+     null
+    ],
+    [
+     "B · Chef Salad",
+     "4.50",
+     "iceberg lettuce, tomato, cucumber, celery, provolone, swiss, american cheese, green peppers and tuna fish.",
+     null
+    ],
+    [
+     "C · The Williamsburg",
+     "5.25",
+     "delicious roast beef, brown gravy over mashed potatoes, and vegetable.",
+     null
+    ],
+    [
+     "D · Triple Decker Sandwich",
+     "4.25",
+     "choice of ham, turkey or roast beef, served with bacon, cheese, lettuce, tomato and mayonnaise on toast.",
+     null
+    ],
+    [
+     "E · B.L.T.",
+     "2.75",
+     "bacon, lettuce, tomato and mayonnaise on toast.",
+     null
+    ]
+   ]
+  },
+  {
+   "id": "dtp-brownies",
+   "type": "reading",
+   "section": "De todo un poco",
+   "title": "Nº 2 · Brownies",
+   "intro": "¿Le gustan los pasteles de chocolate? Aquí tiene la receta auténtica de los \"brownies\"... ¡y buen provecho!",
+   "lang": "en",
+   "sections": [
+    {
+     "title": "Ingredientes",
+     "lines": [
+      "1/2 cup butter or margarine",
+      "120 grams unsweetened chocolate (2 or 3 squares)",
+      "1 cup sugar",
+      "2 eggs",
+      "1 teaspoon vanilla",
+      "3/4 cups flour",
+      "1/2 teaspoon baking powder",
+      "1/2 teaspoon salt",
+      "1 cup broken walnuts"
+     ]
+    },
+    {
+     "title": "Instrucciones",
+     "lines": [
+      "Melt butter or margarine and chocolate together over very low heat, stirring constantly; cool.",
+      "Beat eggs; stir in sugar, then chocolate mixture and vanilla.",
+      "Add flour (which has been sifted with baking powder and salt). Mix well.",
+      "Add nuts.",
+      "Bake in greased 20 cm × 20 cm × 5 cm pan at 175 °C for 30 or 35 minutes.",
+      "Cool. Cut into 16 squares."
+     ]
+    }
+   ],
+   "expressions": [
+    "eggs",
+    "vanilla",
+    "one cup",
+    "baking powder",
+    "chocolate",
+    "flour",
+    "walnuts",
+    "butter",
+    "salt",
+    "sugar",
+    "teaspoon",
+    "brownies"
+   ]
+  }
+ ]
+}

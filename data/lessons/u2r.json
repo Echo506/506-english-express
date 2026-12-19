@@ -1,0 +1,1516 @@
+{
+ "id": "u2r",
+ "unit": 2,
+ "delivery": "R",
+ "book": "Libro 1 · Unidad 2 · págs. 96–101",
+ "title": "Repaso de la Unidad 2",
+ "summary": "Práctica escrita, Para saber más y ¿Cuánto sabe? Complétalo para terminar la unidad.",
+ "icon": "🏆",
+ "activities": [
+  {
+   "id": "pe-21",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "2.1 · Complete",
+   "items": [
+    {
+     "text": "I'd also like to {1} a car, please",
+     "a": [
+      [
+       "rent"
+      ]
+     ]
+    },
+    {
+     "text": "I can {1} and reserve a car for you",
+     "a": [
+      [
+       "call"
+      ]
+     ]
+    },
+    {
+     "text": "I'll {1} the convertible.",
+     "a": [
+      [
+       "take"
+      ]
+     ]
+    },
+    {
+     "text": "Can I {1} you a lift?",
+     "a": [
+      [
+       "give"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Elija entre los verbos de la lista: to give, to take, to call, to rent."
+  },
+  {
+   "id": "pe-21-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "2.1 · Traduzca",
+   "items": [
+    {
+     "q": "We have a Ford for a flat fee of $90 a day, mileage included and a full gas tank.",
+     "a": [
+      "Tenemos un Ford por un precio global de 90 dólares al día, kilometraje incluido y el depósito lleno."
+     ]
+    },
+    {
+     "q": "We also have a special weekly rate.",
+     "a": [
+      "También tenemos una tarifa semanal especial."
+     ]
+    },
+    {
+     "q": "Perdone, Señor.",
+     "a": [
+      "Excuse me, Sir."
+     ]
+    },
+    {
+     "q": "Quisiera reservar una habitación individual con cuarto de baño, para una noche.",
+     "a": [
+      "I'd like to reserve a single room with bath, for one night.",
+      "I'd like to make a reservation for a single room with bath for one night."
+     ]
+    },
+    {
+     "q": "También quisiera alquilar un coche para 2 días.",
+     "a": [
+      "I'd also like to rent a car for two days."
+     ]
+    },
+    {
+     "q": "¿Podría indicarme dónde está la oficina de alquiler de coches?",
+     "a": [
+      "Can you tell me where the car rental desk is?",
+      "Could you tell me where the car rental office is?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-22",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "2.2 · Complete",
+   "items": [
+    {
+     "text": "I don't want you to give me {1} problems",
+     "a": [
+      [
+       "any"
+      ]
+     ]
+    },
+    {
+     "text": "There are only {1} beers in the refrigerator",
+     "a": [
+      [
+       "a few"
+      ]
+     ]
+    },
+    {
+     "text": "How {1} money does the company make?",
+     "a": [
+      [
+       "much"
+      ]
+     ]
+    },
+    {
+     "text": "You won't get there quickly: there's {1} traffic today.",
+     "a": [
+      [
+       "a lot of"
+      ]
+     ]
+    },
+    {
+     "text": "How {1} Mexican restaurants are there in Seattle?",
+     "a": [
+      [
+       "many"
+      ]
+     ]
+    },
+    {
+     "text": "There are only {1} English people who can speak Japanese.",
+     "a": [
+      [
+       "a few"
+      ]
+     ]
+    },
+    {
+     "text": "Can you get me {1} butter when you go shopping?",
+     "a": [
+      [
+       "some",
+       "a little"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete las oraciones con la palabra apropiada de la lista: much, many, a little, a few, a lot of, some, any."
+  },
+  {
+   "id": "pe-22-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "2.2 · Traduzca",
+   "items": [
+    {
+     "q": "Mr. Carter, how much oil does your company produce per month?",
+     "a": [
+      "Señor Carter, ¿cuánto petróleo produce su compañía al mes?"
+     ]
+    },
+    {
+     "q": "About 3,000 tons.",
+     "a": [
+      "Unas 3.000 toneladas."
+     ]
+    },
+    {
+     "q": "That's a lot of oil.",
+     "a": [
+      "Es mucho petróleo."
+     ]
+    },
+    {
+     "q": "You control 30 percent of oil production in the United States.",
+     "a": [
+      "Usted controla el 30 % de la producción de petróleo de los Estados Unidos."
+     ]
+    },
+    {
+     "q": "Estamos más contentos este año que el año pasado.",
+     "a": [
+      "We're happier this year than last year."
+     ]
+    },
+    {
+     "q": "¿Por qué?",
+     "a": [
+      "Why?"
+     ]
+    },
+    {
+     "q": "Porque tenemos un nuevo Director General, un hombre más dinámico y mejor que el anterior.",
+     "a": [
+      "Because we have a new managing director, a more dynamic and better man than the last one."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-23",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "2.3 · Complete",
+   "items": [
+    {
+     "text": "Waiter! {1} we have the check, please?",
+     "a": [
+      [
+       "Can"
+      ]
+     ]
+    },
+    {
+     "text": "{1} some Californian wine?",
+     "a": [
+      [
+       "How about",
+       "What about"
+      ]
+     ]
+    },
+    {
+     "text": "I'd {1} some baked potatoes, please",
+     "a": [
+      [
+       "like"
+      ]
+     ]
+    },
+    {
+     "text": "{1} delicious food!",
+     "a": [
+      [
+       "What"
+      ]
+     ]
+    },
+    {
+     "text": "Why don't you {1} the chef's special?",
+     "a": [
+      [
+       "try"
+      ]
+     ]
+    },
+    {
+     "text": "{1} have the chili con carne, please.",
+     "a": [
+      [
+       "I'll"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete las oraciones con la palabra apropiada: what, can, I'll, how about, try, like."
+  },
+  {
+   "id": "pe-23-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "2.3 · Traduzca",
+   "items": [
+    {
+     "q": "I won't have an appetizer, just a main dish, please.",
+     "a": [
+      "No tomaré primer plato, sólo un segundo plato, por favor."
+     ]
+    },
+    {
+     "q": "What do you recommend?",
+     "a": [
+      "¿Qué recomienda?"
+     ]
+    },
+    {
+     "q": "Let's see... the Chicken Maryland is excellent.",
+     "a": [
+      "Veamos... el pollo Maryland es excelente."
+     ]
+    },
+    {
+     "q": "No, thank you, I think I'll have the roast pork.",
+     "a": [
+      "No, gracias, creo que tomaré el asado de cerdo."
+     ]
+    },
+    {
+     "q": "El asado de cerdo es el mejor plato del menú.",
+     "a": [
+      "The roast pork is the best dish on the menu."
+     ]
+    },
+    {
+     "q": "¿Quiere pedir ahora?",
+     "a": [
+      "Would you like to order now?",
+      "Do you want to order now?"
+     ]
+    },
+    {
+     "q": "Sí, queremos dos filetes, uno poco hecho y el otro en su punto, con una ensalada de la casa.",
+     "a": [
+      "Yes, we'd like two steaks, one rare and the other medium, with a house salad."
+     ]
+    },
+    {
+     "q": "¿Y qué quieren beber?",
+     "a": [
+      "And what would you like to drink?"
+     ]
+    },
+    {
+     "q": "Una cerveza y vino tinto, por favor.",
+     "a": [
+      "A beer and red wine, please."
+     ]
+    },
+    {
+     "q": "¿Podría darme la carta de vinos?",
+     "a": [
+      "Can I have the wine list, please?",
+      "Could you give me the wine list?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-24",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "2.4 · Sustituya",
+   "items": [
+    {
+     "text": "Give {1} the money. (Sandra and Janet)",
+     "a": [
+      [
+       "them"
+      ]
+     ]
+    },
+    {
+     "text": "I'll give {1} the letter. (Anne)",
+     "a": [
+      [
+       "her"
+      ]
+     ]
+    },
+    {
+     "text": "When will you come and visit {1}? (My brother and I)",
+     "a": [
+      [
+       "us"
+      ]
+     ]
+    },
+    {
+     "text": "She'll visit {1} in March. (John)",
+     "a": [
+      [
+       "him"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Sustituya las palabras entre paréntesis por una de éstas: him, her, us, them."
+  },
+  {
+   "id": "pe-24-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "2.4 · Traduzca",
+   "items": [
+    {
+     "q": "Those jeans fit you beautifully.",
+     "a": [
+      "Esos vaqueros te quedan de maravilla."
+     ]
+    },
+    {
+     "q": "Where's the ladies' clothes department?",
+     "a": [
+      "¿Dónde está el departamento de ropa de señora?"
+     ]
+    },
+    {
+     "q": "You're probably a size 12.",
+     "a": [
+      "Probablemente usted tiene la talla 12."
+     ]
+    },
+    {
+     "q": "I need a new hat for the weekend.",
+     "a": [
+      "Necesito un sombrero nuevo para el fin de semana."
+     ]
+    },
+    {
+     "q": "I love shopping.",
+     "a": [
+      "Me encanta ir de compras."
+     ]
+    },
+    {
+     "q": "¿Cuánto cuesta el vestido azul?",
+     "a": [
+      "How much is the blue dress?"
+     ]
+    },
+    {
+     "q": "¿De qué talla son estos pantalones?",
+     "a": [
+      "What size are these trousers?",
+      "What size are these pants?"
+     ]
+    },
+    {
+     "q": "¿Podría probármelo?",
+     "a": [
+      "Can I try it on?"
+     ]
+    },
+    {
+     "q": "Esta chaqueta es demasiado grande.",
+     "a": [
+      "This jacket is too big."
+     ]
+    },
+    {
+     "q": "Pero es la moda ahora.",
+     "a": [
+      "But it's the fashion now."
+     ]
+    },
+    {
+     "q": "Bueno, de acuerdo, me la llevo.",
+     "a": [
+      "Well, O.K., I'll take it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-25",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "2.5 · Complete",
+   "items": [
+    {
+     "text": "I'm going {1} London {2} Sunday.",
+     "a": [
+      [
+       "to"
+      ],
+      [
+       "on"
+      ]
+     ]
+    },
+    {
+     "text": "I'm staying {1} L.A. {2} two weeks.",
+     "a": [
+      [
+       "in"
+      ],
+      [
+       "for"
+      ]
+     ]
+    },
+    {
+     "text": "Will you come {1} my cocktail party {2} January 17?",
+     "a": [
+      [
+       "to"
+      ],
+      [
+       "on"
+      ]
+     ]
+    },
+    {
+     "text": "Are you living {1} the States now?",
+     "a": [
+      [
+       "in"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete las frases con la palabra apropiada de esta lista: in, at, on, to, for."
+  },
+  {
+   "id": "pe-25-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "2.5 · Traduzca",
+   "items": [
+    {
+     "q": "What are you going to do next summer?",
+     "a": [
+      "¿Qué vas a hacer el próximo verano?"
+     ]
+    },
+    {
+     "q": "We're going to travel around California.",
+     "a": [
+      "Vamos a recorrer California."
+     ]
+    },
+    {
+     "q": "The children will see Disneyland, and my husband is going to try a lot of different Mexican restaurants.",
+     "a": [
+      "Los niños verán Disneyland y mi marido va a probar muchos restaurantes mexicanos distintos."
+     ]
+    },
+    {
+     "q": "Suelo conducir por la derecha.",
+     "a": [
+      "I'm used to driving on the right."
+     ]
+    },
+    {
+     "q": "Me encanta esquiar.",
+     "a": [
+      "I love skiing."
+     ]
+    },
+    {
+     "q": "No me gusta ir en bicicleta.",
+     "a": [
+      "I don't like cycling."
+     ]
+    },
+    {
+     "q": "¿Le importa esperarme aquí un momento?",
+     "a": [
+      "Would you mind waiting for me here for a moment?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saber-mas",
+   "type": "vocabulary",
+   "section": "Para saber más",
+   "title": "Para saber más",
+   "groups": [
+    {
+     "title": "Negocios",
+     "items": [
+      [
+       "overheads",
+       "gastos generales"
+      ],
+      [
+       "turnover",
+       "volumen de negocios"
+      ],
+      [
+       "production costs",
+       "coste de producción"
+      ],
+      [
+       "contract",
+       "contrato"
+      ],
+      [
+       "to sign a contract",
+       "firmar un contrato"
+      ],
+      [
+       "to undercut",
+       "rebajar los precios"
+      ],
+      [
+       "to make a deal",
+       "llegar a un acuerdo"
+      ],
+      [
+       "to market",
+       "vender"
+      ],
+      [
+       "to send a telex/memo",
+       "mandar un telex/memo"
+      ],
+      [
+       "to hire",
+       "contratar"
+      ],
+      [
+       "to fire",
+       "despedir, echar"
+      ],
+      [
+       "employer",
+       "patrón"
+      ],
+      [
+       "employee",
+       "empleado(a)"
+      ],
+      [
+       "to get a job",
+       "encontrar trabajo"
+      ],
+      [
+       "to succeed",
+       "tener éxito"
+      ],
+      [
+       "to fail",
+       "fracasar"
+      ],
+      [
+       "to coordinate",
+       "coordinar"
+      ],
+      [
+       "to organize",
+       "organizar"
+      ],
+      [
+       "meeting",
+       "reunión"
+      ],
+      [
+       "department",
+       "departamento"
+      ],
+      [
+       "research project",
+       "proyecto de investigación"
+      ],
+      [
+       "factory",
+       "fábrica"
+      ],
+      [
+       "office",
+       "oficina"
+      ],
+      [
+       "plant",
+       "fábrica"
+      ]
+     ]
+    },
+    {
+     "title": "Comida",
+     "items": [
+      [
+       "bread",
+       "pan"
+      ],
+      [
+       "chocolate",
+       "chocolate"
+      ],
+      [
+       "ice cream",
+       "helado"
+      ],
+      [
+       "fruit",
+       "fruta"
+      ],
+      [
+       "apple",
+       "manzana"
+      ],
+      [
+       "pear",
+       "pera"
+      ],
+      [
+       "orange",
+       "naranja"
+      ],
+      [
+       "strawberry",
+       "fresa"
+      ],
+      [
+       "cherry",
+       "cereza"
+      ],
+      [
+       "veal",
+       "ternera"
+      ],
+      [
+       "mutton",
+       "cordero"
+      ],
+      [
+       "game",
+       "caza"
+      ],
+      [
+       "turkey",
+       "pavo"
+      ],
+      [
+       "gravy",
+       "salsa (de carne)"
+      ],
+      [
+       "sauce",
+       "salsa"
+      ],
+      [
+       "scrambled eggs",
+       "huevos revueltos"
+      ],
+      [
+       "soft-boiled eggs",
+       "huevos pasados por agua"
+      ],
+      [
+       "hard-boiled eggs",
+       "huevos duros"
+      ],
+      [
+       "salt",
+       "sal"
+      ],
+      [
+       "pepper",
+       "pimienta"
+      ],
+      [
+       "butter",
+       "mantequilla"
+      ],
+      [
+       "sugar",
+       "azúcar"
+      ],
+      [
+       "salad dressing",
+       "salsa para ensalada"
+      ],
+      [
+       "lettuce",
+       "lechuga"
+      ],
+      [
+       "cucumber",
+       "pepino"
+      ],
+      [
+       "cauliflower",
+       "coliflor"
+      ],
+      [
+       "pastry",
+       "pasta"
+      ],
+      [
+       "pie",
+       "tarta"
+      ],
+      [
+       "whipped cream",
+       "nata montada"
+      ],
+      [
+       "tea",
+       "té"
+      ],
+      [
+       "milk",
+       "leche"
+      ]
+     ]
+    },
+    {
+     "title": "Ropa",
+     "items": [
+      [
+       "slacks",
+       "pantalones"
+      ],
+      [
+       "jeans",
+       "pantalón vaqueros"
+      ],
+      [
+       "pants",
+       "pantalón, calzoncillos"
+      ],
+      [
+       "suit",
+       "traje"
+      ],
+      [
+       "blazer",
+       "chaqueta ligera"
+      ],
+      [
+       "shorts",
+       "pantalón corto"
+      ],
+      [
+       "socks",
+       "calcetines"
+      ],
+      [
+       "shoes",
+       "zapatos"
+      ],
+      [
+       "underwear",
+       "ropa interior"
+      ],
+      [
+       "panties",
+       "bragas"
+      ],
+      [
+       "bra",
+       "sujetador"
+      ],
+      [
+       "long",
+       "largo(a)"
+      ],
+      [
+       "short",
+       "corto(a)"
+      ],
+      [
+       "loose fitting",
+       "amplio(a)"
+      ],
+      [
+       "cotton",
+       "algodón"
+      ],
+      [
+       "wool",
+       "lana"
+      ],
+      [
+       "linen",
+       "lino"
+      ]
+     ]
+    },
+    {
+     "title": "El cuerpo",
+     "items": [
+      [
+       "head",
+       "cabeza"
+      ],
+      [
+       "face",
+       "cara"
+      ],
+      [
+       "skin",
+       "piel"
+      ],
+      [
+       "arm",
+       "brazo"
+      ],
+      [
+       "leg",
+       "pierna"
+      ],
+      [
+       "hand",
+       "mano"
+      ],
+      [
+       "foot (plur.: feet)",
+       "pie"
+      ],
+      [
+       "stomach",
+       "estómago"
+      ],
+      [
+       "chest",
+       "pecho (hombre)"
+      ],
+      [
+       "bust",
+       "pecho (mujer)"
+      ],
+      [
+       "waist",
+       "talle"
+      ],
+      [
+       "hip",
+       "cadera"
+      ]
+     ]
+    },
+    {
+     "title": "Deportes y ocio",
+     "items": [
+      [
+       "basketball",
+       "baloncesto"
+      ],
+      [
+       "volleyball",
+       "balón volea"
+      ],
+      [
+       "soccer",
+       "fútbol"
+      ],
+      [
+       "football",
+       "fútbol americano"
+      ],
+      [
+       "sailing",
+       "vela"
+      ],
+      [
+       "riding",
+       "equitación"
+      ],
+      [
+       "water sports",
+       "deportes náuticos"
+      ],
+      [
+       "to go camping",
+       "ir de acampada"
+      ],
+      [
+       "camping site",
+       "lugar de acampada"
+      ],
+      [
+       "tent",
+       "tienda"
+      ],
+      [
+       "racket",
+       "raqueta"
+      ],
+      [
+       "ball",
+       "pelota"
+      ],
+      [
+       "match",
+       "partido"
+      ],
+      [
+       "game",
+       "partida"
+      ],
+      [
+       "team",
+       "equipo"
+      ],
+      [
+       "bicycle",
+       "bicicleta"
+      ],
+      [
+       "swimming-pool",
+       "piscina"
+      ],
+      [
+       "tennis court",
+       "cancha de tenis"
+      ],
+      [
+       "football field",
+       "campo de fútbol"
+      ],
+      [
+       "sports stadium",
+       "estadio"
+      ],
+      [
+       "to exercise",
+       "hacer ejercicio"
+      ],
+      [
+       "to keep in shape",
+       "conservar la forma"
+      ],
+      [
+       "to lose weight",
+       "perder peso"
+      ],
+      [
+       "to train",
+       "entrenarse"
+      ],
+      [
+       "to win",
+       "ganar"
+      ],
+      [
+       "to lose",
+       "perder"
+      ],
+      [
+       "to compete",
+       "competir"
+      ],
+      [
+       "competitive",
+       "competitivo"
+      ],
+      [
+       "athletic",
+       "atlético"
+      ]
+     ]
+    },
+    {
+     "title": "Vacaciones",
+     "items": [
+      [
+       "to take a vacation",
+       "coger vacaciones"
+      ],
+      [
+       "to go on holiday (G.B.)",
+       "irse de vacaciones"
+      ],
+      [
+       "to go abroad",
+       "irse al extranjero"
+      ],
+      [
+       "ocean",
+       "océano"
+      ],
+      [
+       "sea",
+       "mar"
+      ],
+      [
+       "wave",
+       "ola"
+      ],
+      [
+       "wind",
+       "viento"
+      ],
+      [
+       "beach",
+       "playa"
+      ],
+      [
+       "sandy",
+       "arenoso"
+      ],
+      [
+       "suntan oil",
+       "aceite solar"
+      ],
+      [
+       "sunglasses",
+       "gafas de sol"
+      ],
+      [
+       "bathing suit",
+       "traje de baño"
+      ],
+      [
+       "bathing trunks",
+       "traje de baño (hombre)"
+      ],
+      [
+       "towel",
+       "toalla"
+      ],
+      [
+       "to sunbathe",
+       "tomar el sol"
+      ],
+      [
+       "to be sunburned",
+       "estar quemado por el sol"
+      ],
+      [
+       "to relax",
+       "relajarse"
+      ],
+      [
+       "to have fun, to enjoy (oneself)",
+       "pasarlo bien, divertirse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-1",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "1. Encuentre la palabra adecuada",
+   "items": [
+    {
+     "text": "Go to Santa Monica. It's got {1} beaches in California.",
+     "a": [
+      [
+       "the best"
+      ]
+     ]
+    },
+    {
+     "text": "The profits this month are much {1} than last month.",
+     "a": [
+      [
+       "better"
+      ]
+     ]
+    },
+    {
+     "text": "Look at that girl! She can roller-skate really {1}",
+     "a": [
+      [
+       "well"
+      ]
+     ]
+    },
+    {
+     "text": "It's a very {1} company to work for.",
+     "a": [
+      [
+       "good"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete las frases con: good, better, the best, well."
+  },
+  {
+   "id": "cs-2",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "2. Busque la forma verbal correcta",
+   "items": [
+    {
+     "text": "I'm really looking forward to {1} around Oregon. (drive)",
+     "a": [
+      [
+       "driving"
+      ]
+     ]
+    },
+    {
+     "text": "I'm not used to {1} strong alcohol. (drink)",
+     "a": [
+      [
+       "drinking"
+      ]
+     ]
+    },
+    {
+     "text": "You must {1} to your sister soon. (write)",
+     "a": [
+      [
+       "write"
+      ]
+     ]
+    },
+    {
+     "text": "I don't want to {1} in the ocean. (swim)",
+     "a": [
+      [
+       "swim"
+      ]
+     ]
+    },
+    {
+     "text": "I'm good at {1} but I'm bad at {2}. (ski / water-ski)",
+     "a": [
+      [
+       "skiing"
+      ],
+      [
+       "water-skiing",
+       "water skiing"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Ponga el verbo entre paréntesis en la forma correcta; por ejemplo: drive, driving, to drive."
+  },
+  {
+   "id": "cs-3",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "3. Complete con el comparativo o el superlativo",
+   "items": [
+    {
+     "text": "London is a {1} financial center than Paris. (important)",
+     "a": [
+      [
+       "more important"
+      ]
+     ]
+    },
+    {
+     "text": "The food there is {1} than in the United States. (bad)",
+     "a": [
+      [
+       "worse"
+      ]
+     ]
+    },
+    {
+     "text": "She is {1} person in her family. (successful)",
+     "a": [
+      [
+       "the most successful"
+      ]
+     ]
+    },
+    {
+     "text": "I like you {1} than your friends. (good)",
+     "a": [
+      [
+       "better"
+      ]
+     ]
+    },
+    {
+     "text": "Seattle is {1} in winter than Chicago. (warm)",
+     "a": [
+      [
+       "warmer"
+      ]
+     ]
+    },
+    {
+     "text": "The new job is {1} than my last one. (easy)",
+     "a": [
+      [
+       "easier"
+      ]
+     ]
+    },
+    {
+     "text": "She's {1} person in the department. (good)",
+     "a": [
+      [
+       "the best"
+      ]
+     ]
+    },
+    {
+     "text": "It's {1} dress in the store. (cheap)",
+     "a": [
+      [
+       "the cheapest"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-4",
+   "type": "match",
+   "section": "¿Cuánto sabe?",
+   "title": "4. Busque los opuestos",
+   "graded": true,
+   "left": [
+    "1. fast",
+    "2. well",
+    "3. full",
+    "4. last",
+    "5. better",
+    "6. behind",
+    "7. above",
+    "8. a little",
+    "9. strong"
+   ],
+   "options": [
+    "A. a lot of",
+    "B. badly",
+    "C. first",
+    "D. slow",
+    "E. worse",
+    "F. empty",
+    "G. below",
+    "H. in front of",
+    "I. weak"
+   ],
+   "answers": [
+    "D. slow",
+    "B. badly",
+    "F. empty",
+    "C. first",
+    "E. worse",
+    "H. in front of",
+    "G. below",
+    "A. a lot of",
+    "I. weak"
+   ]
+  },
+  {
+   "id": "cs-5",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "5. Presente, presente continuo o futuro (\"will\")",
+   "items": [
+    {
+     "text": "I {1} her to arrive at any moment. (expect)",
+     "a": [
+      [
+       "expect",
+       "'m expecting",
+       "am expecting"
+      ]
+     ]
+    },
+    {
+     "text": "Mr. Hunt {1} to the meeting next Thursday. (not come)",
+     "a": [
+      [
+       "won't come",
+       "will not come"
+      ]
+     ]
+    },
+    {
+     "text": "I {1} the plane to Toledo and meet you there tomorrow. (take)",
+     "a": [
+      [
+       "'ll take",
+       "will take"
+      ]
+     ]
+    },
+    {
+     "text": "The bus {1} in five minutes. (leave)",
+     "a": [
+      [
+       "leaves",
+       "'ll leave",
+       "will leave",
+       "is leaving"
+      ]
+     ]
+    },
+    {
+     "text": "My family {1} and visit me before March. (not come)",
+     "a": [
+      [
+       "won't come",
+       "will not come"
+      ]
+     ]
+    },
+    {
+     "text": "She {1} on the phone now. (talk)",
+     "a": [
+      [
+       "'s talking",
+       "is talking"
+      ]
+     ]
+    },
+    {
+     "text": "He always {1} golf on Wednesday afternoons. (play)",
+     "a": [
+      [
+       "plays"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Ponga los verbos en presente, presente continuo o futuro (\"will\") según el caso."
+  },
+  {
+   "id": "cs-6",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "6. Encuentre el tiempo de los verbos",
+   "items": [
+    {
+     "text": "I {1} to stay with my friend in Geneva for two weeks. (go)",
+     "a": [
+      [
+       "'m going",
+       "am going",
+       "'ll go",
+       "will go"
+      ]
+     ]
+    },
+    {
+     "text": "The president {1} to his secretary now. (talk)",
+     "a": [
+      [
+       "'s talking",
+       "is talking"
+      ]
+     ]
+    },
+    {
+     "text": "He {1} his new job in communications. He wants to change. (not like)",
+     "a": [
+      [
+       "doesn't like",
+       "does not like"
+      ]
+     ]
+    },
+    {
+     "text": "My son {1} roller-skating on Saturdays. (go)",
+     "a": [
+      [
+       "goes"
+      ]
+     ]
+    },
+    {
+     "text": "They {1} the States tomorrow. (leave)",
+     "a": [
+      [
+       "'re leaving",
+       "are leaving",
+       "'ll leave",
+       "will leave"
+      ]
+     ]
+    },
+    {
+     "text": "I {1} the 9:00 plane tonight. (not take)",
+     "a": [
+      [
+       "'m not taking",
+       "am not taking",
+       "won't take",
+       "will not take"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Futuro, presente o presente continuo."
+  },
+  {
+   "id": "cs-7",
+   "type": "match",
+   "section": "¿Cuánto sabe?",
+   "title": "7. Busque las respuestas que corresponden a estas frases",
+   "graded": true,
+   "left": [
+    "1. I haven't got a car!",
+    "2. How do I get there?",
+    "3. I can't find my passport!",
+    "4. How much money does he make?",
+    "5. Do you want to go to the States?"
+   ],
+   "options": [
+    "A. Turn left on Main Street, and go straight on.",
+    "B. A lot more than me!",
+    "C. Well, can I give you a lift?",
+    "D. Oh, dear!",
+    "E. Yes, I'm really looking forward to it."
+   ],
+   "answers": [
+    "C. Well, can I give you a lift?",
+    "A. Turn left on Main Street, and go straight on.",
+    "D. Oh, dear!",
+    "B. A lot more than me!",
+    "E. Yes, I'm really looking forward to it."
+   ]
+  },
+  {
+   "id": "lectura",
+   "type": "reading",
+   "section": "Lectura",
+   "title": "En busca de Annie Oakley (2)",
+   "paragraphs": [
+    "El sueño se cumple: el narrador vuela en un Jumbo hacia Nueva York. En el bolsillo encuentra una carta de Annie que lo cita a las 6 de la tarde en el vestíbulo del hotel Algonquin. La azafata anuncia el aterrizaje en el aeropuerto John F. Kennedy y le desea «a nice stay in New York».",
+    "En vez de esperar el autobús toma un taxi Checker. El taxista, parecido a Robert De Niro, le pregunta si es su primera vez en América y le dice que espere a ver la ciudad. En la recepción del hotel le entregan un mensaje: «Welcome to the United States of America. See you soon, Annie.» Continuará en la Unidad 3."
+   ],
+   "expressions": [
+    "New York, here I come",
+    "Please fasten your seatbelts",
+    "Have a nice stay",
+    "Where to?",
+    "You got it, buddy",
+    "The sky's the limit",
+    "Take care, buddy",
+    "Here is a message for you"
+   ]
+  }
+ ]
+}

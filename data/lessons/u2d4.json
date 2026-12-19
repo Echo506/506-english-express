@@ -1,0 +1,932 @@
+{
+ "id": "u2d4",
+ "unit": 2,
+ "delivery": 4,
+ "book": "Libro 1 · 2.4 · págs. 80–87",
+ "title": "De compras",
+ "summary": "Expresar gustos y necesidades, hablar de ropa y de la apariencia; pronombres objeto, futuro con will y let's.",
+ "icon": "🛍️",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "De compras",
+   "intro": "Después de su entrevista a Ronald Jordan, Bárbara encuentra a una antigua amiga de colegio (high school) en una cafetería del centro de Houston.",
+   "audio": "assets/audio/unit-2/4-de-compras.mp3",
+   "lines": [
+    [
+     null,
+     "1. In a coffee shop"
+    ],
+    [
+     "Barbara",
+     "It's so nice to see you again, Cindy. You look exactly the same!"
+    ],
+    [
+     "Cindy",
+     "So do you! And I love your TV show! I'm so proud of you! Your life in New York must be so exciting! I'd love to come and visit you with Jake and the twins."
+    ],
+    [
+     "Barbara",
+     "Oh, yes..."
+    ],
+    [
+     "Cindy",
+     "Well, we won't come this summer, but maybe in the new year..."
+    ],
+    [
+     "Barbara",
+     "Oh... great... Let's talk about that later. Now, Cindy, please help me shop. I need a dress to wear to Ronald Jordan's party tomorrow."
+    ],
+    [
+     "Cindy",
+     "I'll take you to Westheimer. I love shopping!"
+    ],
+    [
+     null,
+     "2. In a boutique"
+    ],
+    [
+     "Salesperson",
+     "Can I help you, Ma'am?"
+    ],
+    [
+     "Barbara",
+     "I'm just looking around, thanks."
+    ],
+    [
+     "Salesperson",
+     "Certainly, Ma'am. Please go ahead."
+    ],
+    [
+     "Cindy",
+     "Look at this dress, Barbara."
+    ],
+    [
+     "Barbara",
+     "Yes, that one's nice. What size is it?"
+    ],
+    [
+     "Salesperson",
+     "It's size 12. You probably need a size 8."
+    ],
+    [
+     "Barbara",
+     "Do you have it in other colors?"
+    ],
+    [
+     "Salesperson",
+     "Yes. It comes in apple green, mustard, bordeaux and navy blue."
+    ],
+    [
+     "Barbara",
+     "Can I try the green one?"
+    ],
+    [
+     "Salesperson",
+     "Certainly, Ma'am. I'll get it for you. The changing-room is right over there."
+    ],
+    null,
+    [
+     "Barbara",
+     "It's too tight."
+    ],
+    [
+     "Cindy",
+     "No, it isn't."
+    ],
+    [
+     "Salesperson",
+     "It fits her beautifully. It's the fashion. And she has the perfect figure for it."
+    ],
+    [
+     "Cindy",
+     "It isn't too tight, Barbara. It's just sexy!"
+    ],
+    [
+     "Barbara",
+     "Well, I'm not sure... How much is it?"
+    ],
+    [
+     "Salesperson",
+     "Normally, that dress is $450. It's pure silk. But it's on sale now. It's only $299.98, plus tax."
+    ],
+    [
+     "Cindy",
+     "Take it, Barbara. It looks great on you."
+    ],
+    [
+     "Barbara",
+     "Oh, what the hell! I don't have anything to wear tomorrow. Can I charge it?"
+    ],
+    [
+     "Salesperson",
+     "Of course, Ma'am."
+    ],
+    [
+     "Cindy",
+     "Now, you come with me, Barbara, and help me choose a winter coat for my trip to New York. I can't wait to come and see you there! Jake and the twins will be so happy! And we can all go shopping together at Bloomingdale's..."
+    ]
+   ],
+   "gist": "En Houston, Barbara se encuentra con Cindy, una amiga del colegio que quiere visitarla en Nueva York con su familia. Barbara necesita un vestido para la fiesta de Ronald Jordan; en una boutique se prueba uno verde de seda rebajado y, aunque le parece apretado, se lo compra con tarjeta."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 2.4",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "coffee shop",
+       "cafetería"
+      ],
+      [
+       "show",
+       "espectáculo"
+      ],
+      [
+       "life",
+       "vida"
+      ],
+      [
+       "twins",
+       "gemelos(as)"
+      ],
+      [
+       "summer",
+       "verano"
+      ],
+      [
+       "party",
+       "fiesta"
+      ],
+      [
+       "boutique",
+       "tienda de lujo"
+      ],
+      [
+       "salesperson",
+       "dependiente(a)"
+      ],
+      [
+       "size",
+       "talla"
+      ],
+      [
+       "color",
+       "color"
+      ],
+      [
+       "changing-room",
+       "probador"
+      ],
+      [
+       "fashion",
+       "moda"
+      ],
+      [
+       "figure",
+       "tipo, silueta"
+      ],
+      [
+       "silk",
+       "seda"
+      ],
+      [
+       "sale(s)",
+       "rebaja(s)"
+      ],
+      [
+       "tax",
+       "tasa"
+      ],
+      [
+       "winter",
+       "invierno"
+      ],
+      [
+       "coat",
+       "abrigo"
+      ],
+      [
+       "trip",
+       "viaje"
+      ],
+      "—",
+      [
+       "autumn, fall (U.S.)",
+       "otoño"
+      ],
+      [
+       "blouse",
+       "blusa"
+      ],
+      [
+       "sweater",
+       "sueter"
+      ],
+      [
+       "trousers",
+       "pantalones"
+      ],
+      [
+       "jacket",
+       "chaqueta"
+      ],
+      [
+       "shirt",
+       "camisa"
+      ],
+      [
+       "suit",
+       "traje"
+      ],
+      [
+       "skirt",
+       "falda"
+      ],
+      [
+       "tie",
+       "corbata"
+      ],
+      [
+       "raincoat",
+       "gabardina"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "proud",
+       "orgulloso"
+      ],
+      [
+       "exciting",
+       "excitante"
+      ],
+      [
+       "apple green",
+       "verde manzana"
+      ],
+      [
+       "mustard",
+       "mostaza"
+      ],
+      [
+       "bordeaux",
+       "burdeos"
+      ],
+      [
+       "navy blue",
+       "azul marino"
+      ],
+      [
+       "tight",
+       "apretado(a)"
+      ],
+      [
+       "perfect",
+       "perfecto(a)"
+      ],
+      [
+       "pure",
+       "puro(a)"
+      ],
+      "—",
+      [
+       "cheap",
+       "barato(a)"
+      ],
+      [
+       "expensive",
+       "caro(a)"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to visit",
+       "visitar"
+      ],
+      [
+       "to shop",
+       "ir de compras"
+      ],
+      [
+       "to wear",
+       "llevar (ropa)"
+      ],
+      [
+       "to look around",
+       "mirar"
+      ],
+      [
+       "to go ahead, to come in",
+       "entrar"
+      ],
+      [
+       "to try something on",
+       "probarse algo"
+      ],
+      [
+       "to get",
+       "(aquí) ir a buscar"
+      ],
+      [
+       "to fit",
+       "quedar bien (talla)"
+      ],
+      [
+       "to choose",
+       "elegir"
+      ],
+      [
+       "to wait",
+       "esperar"
+      ],
+      [
+       "to buy, to sell",
+       "comprar, vender"
+      ],
+      [
+       "to charge",
+       "pagar con tarjeta de crédito"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "again",
+       "otra vez"
+      ],
+      [
+       "exactly the same",
+       "exactamente lo mismo"
+      ],
+      [
+       "so do you",
+       "tú/usted también"
+      ],
+      [
+       "maybe",
+       "quizás, tal vez"
+      ],
+      [
+       "great!",
+       "¡muy bien!"
+      ],
+      [
+       "later",
+       "más tarde"
+      ],
+      [
+       "go ahead",
+       "¡adelante!"
+      ],
+      [
+       "probably",
+       "probablemente"
+      ],
+      [
+       "over there",
+       "allá"
+      ],
+      [
+       "normally",
+       "normalmente"
+      ],
+      [
+       "what the hell!",
+       "(argot) ¡qué diablos!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Gustos, apariencia y ropa",
+   "groups": [
+    {
+     "title": "1. Expresar sus gustos",
+     "items": [
+      [
+       "I like shopping",
+       "Me gusta ir de compras"
+      ],
+      [
+       "I love driving",
+       "Me gusta mucho conducir"
+      ],
+      [
+       "I adore going to the movies",
+       "Me encanta ir al cine"
+      ],
+      [
+       "I hate staying in hotels",
+       "Odio alojarme en hoteles"
+      ]
+     ]
+    },
+    {
+     "title": "2. Hablar de la apariencia de alguien",
+     "items": [
+      [
+       "You look wonderful",
+       "Tiene usted un aspecto fantástico"
+      ],
+      [
+       "This dress looks great on you",
+       "Este vestido te/le queda muy bien"
+      ],
+      [
+       "She has a perfect figure",
+       "Tiene (ella) un tipo ideal"
+      ]
+     ]
+    },
+    {
+     "title": "3. Hablar de hipotéticas situaciones",
+     "items": [
+      [
+       "New York must be so exciting!",
+       "Nueva York debe ser tan excitante"
+      ],
+      [
+       "Maybe we'll come in the new year",
+       "Puede que vayamos a principios del próximo año"
+      ],
+      [
+       "You're probably a size 8",
+       "Debe usted tener la talla 8"
+      ]
+     ]
+    },
+    {
+     "title": "4. Expresar sus necesidades",
+     "items": [
+      [
+       "I need a dress for tomorrow",
+       "Me hace falta un vestido para mañana"
+      ],
+      [
+       "You need a size 8",
+       "Necesita usted una talla 8"
+      ],
+      [
+       "I must buy some new shoes",
+       "Tengo que comprar unos zapatos nuevos"
+      ],
+      [
+       "I'll have to get a hat",
+       "Tendré que comprarme un sombrero"
+      ]
+     ]
+    },
+    {
+     "title": "5. Hablar de ropa",
+     "items": [
+      [
+       "This dress comes in four colors",
+       "Este vestido existe en 4 colores distintos"
+      ],
+      [
+       "It fits you beautifully",
+       "Le queda de maravilla"
+      ],
+      [
+       "It's the fashion",
+       "Está de moda"
+      ],
+      [
+       "It goes with your eyes",
+       "Le queda bien con el color de sus ojos"
+      ],
+      [
+       "It's too tight",
+       "Me está demasiado apretado"
+      ],
+      [
+       "It's pure silk",
+       "Es de seda pura"
+      ],
+      [
+       "Can I try it on?",
+       "¿Puedo probármelo?"
+      ],
+      [
+       "What size is it?",
+       "¿Qué talla es?"
+      ],
+      [
+       "What size do you wear?",
+       "¿Qué talla usa?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-pronombres",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"Me, you, him, her, it, them, us\"",
+   "listen": [
+    "My friend will visit me — Your friend will visit you — His friend will visit him — Her friend will visit her — Our friend will visit us — Their friend will visit them."
+   ],
+   "example": {
+    "q": "I need some help",
+    "a": "Can you help me?"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I need some help",
+     "a": [
+      "Can you help me?"
+     ]
+    },
+    {
+     "q": "We need some help",
+     "a": [
+      "Can you help us?"
+     ]
+    },
+    {
+     "q": "He needs some help",
+     "a": [
+      "Can you help him?"
+     ]
+    },
+    {
+     "q": "They need some help",
+     "a": [
+      "Can you help them?"
+     ]
+    },
+    {
+     "q": "She needs some help",
+     "a": [
+      "Can you help her?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 7.",
+   "mode": "text"
+  },
+  {
+   "id": "po-fits-her",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"It fits her\"",
+   "listen": [],
+   "example": {
+    "q": "This dress fits Barbara beautifully",
+    "a": "This dress fits her beautifully"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "This dress fits Barbara beautifully",
+     "a": [
+      "This dress fits her beautifully"
+     ]
+    },
+    {
+     "q": "Anne is visiting Margie and Mike",
+     "a": [
+      "Anne is visiting them"
+     ]
+    },
+    {
+     "q": "She will give Sam some money",
+     "a": [
+      "She will give him some money"
+     ]
+    },
+    {
+     "q": "Can you please get Jane a glass of water?",
+     "a": [
+      "Can you please get her a glass of water?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 7.",
+   "mode": "text"
+  },
+  {
+   "id": "po-futuro",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. Práctica del futuro",
+   "listen": [],
+   "example": {
+    "q": "He's calling Mr. Weinberg now. On Wednesday",
+    "a": "He'll call Mr. Weinberg on Wednesday"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "He's calling Mr. Weinberg now. On Wednesday",
+     "a": [
+      "He'll call Mr. Weinberg on Wednesday"
+     ]
+    },
+    {
+     "q": "They're making an appointment now. Next week",
+     "a": [
+      "They'll make an appointment next week"
+     ]
+    },
+    {
+     "q": "She's visiting her mother now. This weekend",
+     "a": [
+      "She'll visit her mother this weekend"
+     ]
+    },
+    {
+     "q": "We're driving to Missouri now. On Saturday",
+     "a": [
+      "We'll drive to Missouri on Saturday"
+     ]
+    },
+    {
+     "q": "I'm on the plane to Cleveland now. At 4:30",
+     "a": [
+      "I'll be on the plane to Cleveland at 4:30"
+     ]
+    },
+    {
+     "q": "It's a beautiful day today. Tomorrow",
+     "a": [
+      "It'll be a beautiful day tomorrow"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 41.",
+   "mode": "text"
+  },
+  {
+   "id": "po-will-she",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"Will she? No, she won't!\"",
+   "listen": [],
+   "example": {
+    "q": "Will she get a new dress for the party?",
+    "a": "No, she won't get a new dress for the party"
+   },
+   "instruction": "Debe dar respuestas como en el ejemplo:",
+   "items": [
+    {
+     "q": "Will she get a new dress for the party?",
+     "a": [
+      "No, she won't get a new dress for the party"
+     ]
+    },
+    {
+     "q": "Will you rent a car in England?",
+     "a": [
+      "No, I won't rent a car in England"
+     ]
+    },
+    {
+     "q": "Will you go to the bank for me?",
+     "a": [
+      "No, I won't go to the bank for you"
+     ]
+    },
+    {
+     "q": "Will she tell her friend about us?",
+     "a": [
+      "No, she won't tell her friend about you",
+      "No, she won't tell her friend about us"
+     ]
+    },
+    {
+     "q": "Will they go to the movies tonight?",
+     "a": [
+      "No, they won't go to the movies tonight"
+     ]
+    },
+    {
+     "q": "Will we sell the house?",
+     "a": [
+      "No, we won't sell the house",
+      "No, you won't sell the house"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 41.",
+   "mode": "text"
+  },
+  {
+   "id": "po-no-it-isnt",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"No, it isn't\"",
+   "listen": [],
+   "example": {
+    "q": "Is it raining?",
+    "a": "No, it isn't"
+   },
+   "instruction": "Dé respuestas negativas como en el ejemplo:",
+   "items": [
+    {
+     "q": "Is it raining?",
+     "a": [
+      "No, it isn't"
+     ]
+    },
+    {
+     "q": "Will he help us?",
+     "a": [
+      "No, he won't"
+     ]
+    },
+    {
+     "q": "Are they French?",
+     "a": [
+      "No, they aren't"
+     ]
+    },
+    {
+     "q": "Do you like chili?",
+     "a": [
+      "No, I don't"
+     ]
+    },
+    {
+     "q": "Does he speak Spanish?",
+     "a": [
+      "No, he doesn't"
+     ]
+    },
+    {
+     "q": "Will they come to dinner tomorrow?",
+     "a": [
+      "No, they won't"
+     ]
+    },
+    {
+     "q": "Are you working?",
+     "a": [
+      "No, I'm not"
+     ]
+    },
+    {
+     "q": "Do you like to wear green?",
+     "a": [
+      "No, I don't"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 31-33-41.",
+   "mode": "text"
+  },
+  {
+   "id": "po-lets",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. \"Let's...\"",
+   "listen": [],
+   "example": {
+    "q": "We'll talk about that later",
+    "a": "Let's talk about that now!"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "We'll talk about that later",
+     "a": [
+      "Let's talk about that now"
+     ]
+    },
+    {
+     "q": "We'll look at that later",
+     "a": [
+      "Let's look at that now"
+     ]
+    },
+    {
+     "q": "We'll order dinner later",
+     "a": [
+      "Let's order dinner now"
+     ]
+    },
+    {
+     "q": "We'll have dessert later",
+     "a": [
+      "Let's have dessert now"
+     ]
+    },
+    {
+     "q": "We'll do our work later",
+     "a": [
+      "Let's do our work now"
+     ]
+    },
+    {
+     "q": "We'll go and visit him later",
+     "a": [
+      "Let's go and visit him now"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 40.",
+   "mode": "text"
+  },
+  {
+   "id": "po-entonacion",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "7. Entonación",
+   "text": "Escuche y repita las frases siguientes cuidando su musicalidad:",
+   "lines": [
+    "We're so proud of you!",
+    "I'm so happy to see you!",
+    "It's so nice to see you!",
+    "New York must be so exciting!",
+    "Paris is so beautiful!",
+    "They're so busy!",
+    "You must be so proud of them!"
+   ]
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Compras",
+   "paragraphs": [
+    "En todas las ciudades de Estados Unidos abundan los carteles de «Sale» (rebajas), y cualquier pretexto sirve para anunciarlas. Ropa, cámaras y electrónica suelen ser bastante más baratas que en Europa. Para ahorrar, lo mejor es «let your fingers do the walking»: recorrer los anuncios del periódico del domingo.",
+    "Las grandes rebajas coinciden con los fines de semana largos de las fiestas nacionales, como Washington's Birthday, Memorial Day o Independence Day. Radio y televisión anuncian sin parar el «good deal», y en Norteamérica el cliente es el rey: el empleado que lo trata mal arriesga su trabajo."
+   ],
+   "expressions": [
+    "Sale",
+    "let your fingers do the walking",
+    "good deal",
+    "bargains galore",
+    "Only in America"
+   ]
+  },
+  {
+   "id": "dtp-cancion",
+   "type": "songref",
+   "section": "De todo un poco",
+   "title": "You're a Flower in the Wildwood",
+   "credit": "Canción tradicional (Arreglos Ph. Lombardo) · Letra y traducción en la pág. 86 del libro.",
+   "summary": "Una mujer recuerda la tarde de junio en que su enamorado se fue al mar y le dijo que era «una flor en el bosque». Después recibe la noticia de que él ha muerto en el mar, y cada junio le parece oír su voz. Escúchala en el audio del libro y sigue la letra en la pág. 86."
+  },
+  {
+   "id": "dtp-almacenes",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Los grandes almacenes",
+   "instruction": "Observe este cartel de unos grandes almacenes que indica los pisos, los departamentos y los productos que se encuentran allí. Indique, bajo cada personaje, el piso y el departamento que corresponde a lo que necesita.",
+   "graded": true,
+   "images": [
+    {
+     "src": "assets/app/img/u2/u2d4-almacenes.jpg",
+     "alt": "Cartel de los grandes almacenes y seis personajes numerados"
+    }
+   ],
+   "left": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "options": [
+    "First floor: perfume department",
+    "First floor: hardware",
+    "Second floor: ladies' wear",
+    "Third floor: men's wear",
+    "Fourth floor: toys",
+    "Fifth floor: Hi fi, stereo, television and radio",
+    "Sixth floor: restaurant"
+   ],
+   "answers": [
+    "Sixth floor: restaurant",
+    "Third floor: men's wear",
+    "Fourth floor: toys",
+    "First floor: hardware",
+    "First floor: perfume department",
+    "Fifth floor: Hi fi, stereo, television and radio"
+   ]
+  }
+ ]
+}

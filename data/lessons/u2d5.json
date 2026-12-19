@@ -1,0 +1,946 @@
+{
+ "id": "u2d5",
+ "unit": 2,
+ "delivery": 5,
+ "book": "Libro 1 · 2.5 · págs. 88–95",
+ "title": "Ocio californiano",
+ "summary": "Deporte, ocio y el tiempo; proponer actividades, capacidades y costumbres; going to y have to.",
+ "icon": "🛼",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "Ocio californiano",
+   "intro": "Tom está enseñando Los Ángeles a Jane. Están ahora en Venice, en el «boardwalk», patinando.",
+   "audio": "assets/audio/unit-2/5-ocio-californiano.mp3",
+   "lines": [
+    [
+     "Jane",
+     "This is fun! I like roller-skating, but I'm not very good at it."
+    ],
+    [
+     "Tom",
+     "Watch out! You're going to hit that man. Oh no!"
+    ],
+    [
+     "Jane",
+     "Oh! I'm terribly sorry. Are you hurt?"
+    ],
+    [
+     "Man",
+     "No, that's O.K., honey. I'm all right. Say, are you from England?"
+    ],
+    [
+     "Jane",
+     "Yes, from London. You see, I'm not used to roller-skating. It's not really an English sport."
+    ],
+    [
+     "Man",
+     "I love England. Good old rainy London!"
+    ],
+    [
+     "Jane",
+     "It doesn't rain all the time, but it's not sunny like California."
+    ],
+    [
+     "Man",
+     "And is this your gentleman friend? Is he from England?"
+    ],
+    [
+     "Tom",
+     "No, I live here."
+    ],
+    [
+     "Man",
+     "And are you going to show your lady friend around the most beautiful parts of California?"
+    ],
+    [
+     "Tom",
+     "Yes, I sure will."
+    ],
+    [
+     "Man",
+     "Have a good time! And watch out for the pedestrians!"
+    ],
+    [
+     "Tom",
+     "Goodbye. Nice meeting you."
+    ],
+    [
+     "Jane",
+     "Goodbye."
+    ],
+    null,
+    [
+     "Jane",
+     "So, are you going to show me around California?"
+    ],
+    [
+     "Tom",
+     "Sure I am. Tomorrow we'll take the coast road to San Francisco. We can just drive along and stop at one of the beaches for a swim."
+    ],
+    [
+     "Jane",
+     "It'll be magnificent. You know, Tom, you're a very good guide... Hey! Do you feel like going for a swim now?"
+    ],
+    [
+     "Tom",
+     "Right now? Sure. But I have to make a phone call first. There's a phone booth over there. Will you wait for me here?"
+    ],
+    [
+     "Jane",
+     "O.K., don't be long. Maybe I'll run over another pedestrian!"
+    ],
+    null,
+    [
+     "Tom",
+     "Jane, um, I'm really sorry. We'll have to put off our plans for a while. I have to go to New Orleans for work."
+    ],
+    [
+     "Jane",
+     "New Orleans! When will you come back?"
+    ],
+    [
+     "Tom",
+     "Soon, I hope. I'm not looking forward to this job."
+    ]
+   ],
+   "gist": "Patinando en Venice, Jane choca con un hombre que, muy amable, le pregunta si es inglesa. Tom promete enseñarle California por la carretera de la costa, pero tras una llamada le anuncia que debe aplazar los planes: tiene que viajar a Nueva Orleans por trabajo."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 2.5",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "roller-skating",
+       "patinaje sobre ruedas"
+      ],
+      [
+       "sport",
+       "deporte"
+      ],
+      [
+       "part",
+       "parte, lugar"
+      ],
+      [
+       "pedestrian",
+       "peatón"
+      ],
+      [
+       "coast",
+       "costa"
+      ],
+      [
+       "beach(es)",
+       "playa(s)"
+      ],
+      [
+       "swim",
+       "nado"
+      ],
+      [
+       "guide",
+       "guía"
+      ],
+      [
+       "phone call",
+       "llamada telefónica"
+      ],
+      [
+       "plan",
+       "plan, proyecto"
+      ],
+      "—",
+      [
+       "site",
+       "sitio"
+      ],
+      [
+       "spot",
+       "lugar preciso"
+      ],
+      [
+       "driver",
+       "conductor"
+      ],
+      [
+       "traveler",
+       "viajero"
+      ],
+      [
+       "tourist",
+       "turista"
+      ],
+      [
+       "foreigner",
+       "extranjero"
+      ],
+      [
+       "project",
+       "proyecto"
+      ],
+      [
+       "humidity",
+       "humedad"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "fun",
+       "divertido"
+      ],
+      [
+       "rainy",
+       "lluvioso"
+      ],
+      [
+       "sunny",
+       "soleado"
+      ],
+      [
+       "magnificent",
+       "magnífico"
+      ],
+      "—",
+      [
+       "cloudy",
+       "nublado"
+      ],
+      [
+       "foggy",
+       "brumoso"
+      ],
+      [
+       "windy",
+       "con viento"
+      ],
+      [
+       "humid",
+       "húmedo"
+      ],
+      [
+       "hot",
+       "caliente"
+      ],
+      [
+       "warm",
+       "templado"
+      ],
+      [
+       "cold",
+       "frío"
+      ],
+      [
+       "mild",
+       "suave"
+      ],
+      [
+       "pleasant",
+       "agradable"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to roller-skate",
+       "patinar sobre ruedas"
+      ],
+      [
+       "to hit",
+       "golpear"
+      ],
+      [
+       "to be hurt",
+       "estar herido"
+      ],
+      [
+       "to rain",
+       "llover"
+      ],
+      [
+       "to show (someone around)",
+       "hacer visitar"
+      ],
+      [
+       "to feel like...",
+       "tener ganas de..."
+      ],
+      [
+       "to make a phone call",
+       "hacer una llamada telefónica"
+      ],
+      [
+       "to wait for",
+       "esperar"
+      ],
+      [
+       "to run over",
+       "pisar"
+      ],
+      [
+       "to put off",
+       "aplazar"
+      ],
+      [
+       "to have to (do something)",
+       "tener que hacer algo"
+      ],
+      [
+       "to come back",
+       "volver"
+      ],
+      [
+       "to look forward to",
+       "esperar con impaciencia"
+      ],
+      "—",
+      [
+       "to swim",
+       "nadar"
+      ],
+      [
+       "to ski",
+       "esquiar"
+      ],
+      [
+       "to water-ski",
+       "hacer esquí acuático"
+      ],
+      [
+       "to play tennis, squash",
+       "jugar al tenis, al squash"
+      ],
+      [
+       "to dive",
+       "bucear"
+      ],
+      [
+       "to sunbathe",
+       "tomar el sol"
+      ],
+      [
+       "to cycle",
+       "ir en bicicleta"
+      ],
+      [
+       "to go jogging",
+       "hacer jogging"
+      ],
+      [
+       "to postpone",
+       "aplazar"
+      ],
+      [
+       "to cancel",
+       "anular"
+      ],
+      [
+       "to hope",
+       "esperar (de esperanza)"
+      ],
+      [
+       "to expect",
+       "esperar"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "watch out!",
+       "¡cuidado!"
+      ],
+      [
+       "that's O.K.",
+       "está bien"
+      ],
+      [
+       "honey",
+       "cariño"
+      ],
+      [
+       "have a good time",
+       "pásalo bien"
+      ],
+      [
+       "don't be long",
+       "no tardes/tarden"
+      ],
+      [
+       "over there",
+       "allá"
+      ],
+      [
+       "for a while",
+       "un momento"
+      ],
+      [
+       "soon",
+       "pronto"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Ocio, tiempo, capacidades y favores",
+   "groups": [
+    {
+     "title": "1. Hablar del deporte y del ocio",
+     "items": [
+      [
+       "I go skiing in the Rockies",
+       "Voy a esquiar en las Rocosas"
+      ],
+      [
+       "I play a lot of tennis",
+       "Juego mucho al tenis"
+      ],
+      [
+       "Is it safe to dive here?",
+       "¿Aquí no hay peligro para bucear?"
+      ],
+      [
+       "Can we go backpacking here?",
+       "¿Aquí se puede ir de excursión?"
+      ]
+     ]
+    },
+    {
+     "title": "2. Hablar del tiempo",
+     "items": [
+      [
+       "It rains a lot in Ireland",
+       "Llueve mucho en Irlanda"
+      ],
+      [
+       "It snows a lot in Scotland",
+       "Nieva mucho en Escocia"
+      ],
+      [
+       "California has a very pleasant climate",
+       "California tiene un clima muy agradable"
+      ],
+      [
+       "Bermuda's very hot and sunny",
+       "Hace mucho calor y sol en las Bermudas"
+      ],
+      [
+       "Florida gets a lot of sun",
+       "Florida tiene mucho sol"
+      ],
+      [
+       "What's the weather like in California?",
+       "¿Qué tiempo hace en California?"
+      ],
+      [
+       "What's the weather forecast for the weekend?",
+       "¿Cuáles son las previsiones del tiempo para el fin de semana?"
+      ]
+     ]
+    },
+    {
+     "title": "3. Proponer una actividad a alguien",
+     "items": [
+      [
+       "Do you feel like going for a swim? Would you like to go for a swim?",
+       "¿Le gustaría ir a bañarse?"
+      ],
+      [
+       "How about going for a swim?",
+       "¿Le apetece ir a bañarse?"
+      ]
+     ]
+    },
+    {
+     "title": "4. Hablar de sus capacidades",
+     "items": [
+      [
+       "I'm good at riding",
+       "Soy un buen jinete"
+      ],
+      [
+       "I'm not very good at wind-surfing",
+       "No soy muy bueno en surfing"
+      ],
+      [
+       "I'm bad at skiing",
+       "Esquío muy mal"
+      ],
+      [
+       "You play tennis very well",
+       "Usted juega muy bien al tenis"
+      ],
+      [
+       "I can swim but I can't dive",
+       "Sé nadar pero no sé bucear"
+      ]
+     ]
+    },
+    {
+     "title": "5. Describir sus costumbres",
+     "items": [
+      [
+       "I'm used to driving in the States",
+       "Estoy acostumbrado a conducir en Los EE.UU."
+      ],
+      [
+       "I'm not used to roller-skating",
+       "No tengo costumbre de patinar"
+      ],
+      [
+       "I don't drive much",
+       "No conduzco mucho"
+      ],
+      [
+       "I do a lot of driving",
+       "Conduzco mucho"
+      ]
+     ]
+    },
+    {
+     "title": "6. Pedir un favor",
+     "items": [
+      [
+       "Will you wait for me here?",
+       "¿Quiere esperarme aquí?"
+      ],
+      [
+       "Can you wait for me here?",
+       "¿Puede esperarme aquí?"
+      ],
+      [
+       "Please wait for me",
+       "Espéreme, por favor"
+      ],
+      [
+       "Would you mind waiting for me here? (G.B.)",
+       "¿Le importaría esperarme aquí?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-like-love",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"Like, love and hate\"",
+   "listen": [],
+   "example": {
+    "q": "Play tennis. Love",
+    "a": "I love playing tennis"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Play tennis. Love",
+     "a": [
+      "I love playing tennis"
+     ]
+    },
+    {
+     "q": "Swim in the ocean. Like",
+     "a": [
+      "I like swimming in the ocean"
+     ]
+    },
+    {
+     "q": "Travel by car. Hate",
+     "a": [
+      "I hate traveling by car",
+      "I hate travelling by car"
+     ]
+    },
+    {
+     "q": "Spend money. Adore",
+     "a": [
+      "I adore spending money"
+     ]
+    },
+    {
+     "q": "Go on vacation. Look forward to",
+     "a": [
+      "I look forward to going on vacation"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 61.",
+   "mode": "text"
+  },
+  {
+   "id": "po-used-to",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"I'm used to...\"",
+   "listen": [],
+   "example": {
+    "q": "I often cycle",
+    "a": "I'm used to cycling"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos:",
+   "items": [
+    {
+     "q": "I often cycle",
+     "a": [
+      "I'm used to cycling"
+     ]
+    },
+    {
+     "q": "I don't often water-ski",
+     "a": [
+      "I'm not used to water-skiing"
+     ]
+    },
+    {
+     "q": "I often drive to work",
+     "a": [
+      "I'm used to driving to work"
+     ]
+    },
+    {
+     "q": "I don't often meet foreigners",
+     "a": [
+      "I'm not used to meeting foreigners"
+     ]
+    },
+    {
+     "q": "I often travel",
+     "a": [
+      "I'm used to traveling",
+      "I'm used to travelling"
+     ]
+    },
+    {
+     "q": "I don't often take the train",
+     "a": [
+      "I'm not used to taking the train"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 61.",
+   "mode": "text"
+  },
+  {
+   "id": "po-feel-like",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"Do you feel like...?\"",
+   "listen": [],
+   "example": {
+    "q": "Do you want to go for a swim?",
+    "a": "Do you feel like going for a swim?"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Do you want to go for a swim?",
+     "a": [
+      "Do you feel like going for a swim?"
+     ]
+    },
+    {
+     "q": "Do you want to meet my friends?",
+     "a": [
+      "Do you feel like meeting my friends?"
+     ]
+    },
+    {
+     "q": "Do you want to stay in this hotel?",
+     "a": [
+      "Do you feel like staying in this hotel?"
+     ]
+    },
+    {
+     "q": "Do you want to reserve a room?",
+     "a": [
+      "Do you feel like reserving a room?"
+     ]
+    },
+    {
+     "q": "Do you want to drive to the ocean?",
+     "a": [
+      "Do you feel like driving to the ocean?"
+     ]
+    },
+    {
+     "q": "Do you want to play tennis?",
+     "a": [
+      "Do you feel like playing tennis?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 61.",
+   "mode": "text"
+  },
+  {
+   "id": "po-going-to",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"Going to...\"",
+   "listen": [],
+   "example": {
+    "q": "She wants to take tennis lessons soon",
+    "a": "She's going to take tennis lessons"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "She wants to take tennis lessons soon",
+     "a": [
+      "She's going to take tennis lessons",
+      "She's going to take tennis lessons soon"
+     ]
+    },
+    {
+     "q": "We want to have a swim soon",
+     "a": [
+      "We're going to have a swim",
+      "We're going to have a swim soon"
+     ]
+    },
+    {
+     "q": "They want to travel around California soon",
+     "a": [
+      "They're going to travel around California",
+      "They're going to travel around California soon"
+     ]
+    },
+    {
+     "q": "I want to have a lot of fun soon",
+     "a": [
+      "I'm going to have a lot of fun",
+      "I'm going to have a lot of fun soon"
+     ]
+    },
+    {
+     "q": "She wants to leave Los Angeles soon",
+     "a": [
+      "She's going to leave Los Angeles",
+      "She's going to leave Los Angeles soon"
+     ]
+    },
+    {
+     "q": "He wants to learn how to ski soon",
+     "a": [
+      "He's going to learn how to ski",
+      "He's going to learn how to ski soon"
+     ]
+    },
+    {
+     "q": "You want to change your job soon",
+     "a": [
+      "You're going to change your job",
+      "You're going to change your job soon"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 42.",
+   "mode": "text"
+  },
+  {
+   "id": "po-not-going-to",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"Not going to...\"",
+   "listen": [],
+   "example": {
+    "q": "Is he going to make a phone call?",
+    "a": "No, he isn't going to make a phone call"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Is he going to make a phone call?",
+     "a": [
+      "No, he isn't going to make a phone call"
+     ]
+    },
+    {
+     "q": "Are they going to come back?",
+     "a": [
+      "No, they aren't going to come back"
+     ]
+    },
+    {
+     "q": "Is she going to visit Disneyland?",
+     "a": [
+      "No, she isn't going to visit Disneyland"
+     ]
+    },
+    {
+     "q": "Is the company going to make a big profit?",
+     "a": [
+      "No, it isn't going to make a big profit"
+     ]
+    },
+    {
+     "q": "Are we going to reserve hotel rooms in advance?",
+     "a": [
+      "No, we aren't going to reserve hotel rooms in advance",
+      "No, you aren't going to reserve hotel rooms in advance"
+     ]
+    },
+    {
+     "q": "Are you going to leave early?",
+     "a": [
+      "No, I'm not going to leave early"
+     ]
+    },
+    {
+     "q": "Am I going to be rich and famous?",
+     "a": [
+      "No, you aren't going to be rich and famous"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 42.",
+   "mode": "text"
+  },
+  {
+   "id": "po-have-to",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. \"To have to...\"",
+   "listen": [],
+   "example": {
+    "q": "I need some money. Go to the bank",
+    "a": "I have to go to the bank"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I need some money. Go to the bank",
+     "a": [
+      "I have to go to the bank"
+     ]
+    },
+    {
+     "q": "I need to mail a letter. Go to the post office",
+     "a": [
+      "I have to go to the post office"
+     ]
+    },
+    {
+     "q": "She needs to relax. Take a vacation",
+     "a": [
+      "She has to take a vacation"
+     ]
+    },
+    {
+     "q": "He needs to learn Spanish. Take Spanish lessons",
+     "a": [
+      "He has to take Spanish lessons"
+     ]
+    },
+    {
+     "q": "I need to practice English. Spend some time in the States",
+     "a": [
+      "I have to spend some time in the States"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 53.",
+   "mode": "text"
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Los Angeles",
+   "paragraphs": [
+    "Mucho antes de los españoles, los indios conocían Los Ángeles como el valle donde se veía el humo de sus fogatas. Hoy allí está la mayor red de autopistas imaginable, que une barrios tan distintos como los mexicano-americanos y las mansiones de Beverly Hills, bajo el «smog» (smoke and fog) de industrias y tubos de escape.",
+    "«L.A.» no tiene un centro definido como Boston o Chicago; es la tercera ciudad del país y la capital del cine. Entre la California de los Doors, Frank Zappa o Charles Bukowski y la imagen alegre de los Beach Boys (surf, sol, chicas y coches deportivos), queda la ciudad de las «freeways» bajo un sol que abrasa."
+   ],
+   "expressions": [
+    "smog",
+    "downtown",
+    "fruits and nuts",
+    "freeway",
+    "Seems it never rains in Southern California"
+   ]
+  },
+  {
+   "id": "dtp-aparatos",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Los aparatos",
+   "instruction": "Una los aparatos siguientes con su adecuado modo de empleo.",
+   "graded": true,
+   "images": [
+    {
+     "src": "assets/app/img/u2/u2d5-aparatos.jpg",
+     "alt": "Cuatro aparatos: A, B, C y D"
+    }
+   ],
+   "notes": [
+    "1. 1. Insert bill face up. · 2. Do not fold bill. · 3. Accepts one-dollar bills.",
+    "2. 1. Insert card. · 2. Enter PIN (Personal Identification Number). · 3. Press appropriate button. · 4. Enter amount of withdrawal and include zeroes and cents. For example, enter $50.00 (not $50). The decimal point is automatically included. Also, you can only withdraw multiples of $10. If you make a mistake, press the button for INCORRECT. To start a transaction over completely, press the CANCEL button. · 7. When you're finished, you receive a record of your transactions. · 8. Don't forget your card!",
+    "3. 1. Stop. · 2. Listen for tone. · 3. Deposit coins.",
+    "4. 1. Insert coins. · 2. Make drink selection. · 3. Accepts 5 c, 10 c, 25 c, 50 c."
+   ],
+   "left": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answers": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ]
+  },
+  {
+   "id": "maneras",
+   "type": "idioms",
+   "section": "Maneras de hablar",
+   "title": "Maneras de hablar",
+   "items": [
+    [
+     "What's eating you?",
+     "(¿Qué te está comiendo?)",
+     "¿Qué mosca te ha picado?"
+    ],
+    [
+     "To be dressed to kill",
+     "(estar vestido para matar)",
+     "Llevar sus mejores galas"
+    ],
+    [
+     "To eat one's hat",
+     "(comerse el sombrero)",
+     "Admitir sus errores"
+    ],
+    [
+     "To talk through one's hat",
+     "(hablar a través de su sombrero)",
+     "Decir tonterías"
+    ]
+   ]
+  }
+ ]
+}

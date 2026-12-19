@@ -7,8 +7,7 @@ export function normalize(value) {
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/[’‘`´]/g, "'")
     .replace(/[“”«»"]/g, "")
-    .replace(/[.,!?;:¡¿()\[\]—–…→]/g, " ")
-    .replace(/\s+-\s+|\s+-|-\s+/g, " ")
+    .replace(/[.,!?;:¡¿()\[\]—–…→-]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -39,9 +38,16 @@ export function lettersOnly(value) {
   return String(value ?? "").toLowerCase().replace(/[^a-z]/g, "");
 }
 
+// "The steak's worse" y "The steak is worse" son la misma respuesta.
+function variants(value) {
+  const base = canonical(value);
+  const expanded = canonical(String(value ?? "").replace(/([a-z])['’]s\b/gi, "$1 is"));
+  return new Set([base, expanded]);
+}
+
 export function isCorrect(answer, accepted, mode = "text") {
   if (!String(answer ?? "").trim()) return false;
   if (mode === "letters") return accepted.some((option) => lettersOnly(option) === lettersOnly(answer));
-  const given = canonical(answer);
-  return accepted.some((option) => canonical(option) === given);
+  const given = variants(answer);
+  return accepted.some((option) => [...variants(option)].some((v) => given.has(v)));
 }

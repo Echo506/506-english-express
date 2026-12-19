@@ -1,0 +1,862 @@
+{
+ "id": "u2d2",
+ "unit": 2,
+ "delivery": 2,
+ "book": "Libro 1 · 2.2 · págs. 64–71",
+ "title": "Un magnate tejano",
+ "summary": "Dar su opinión, hablar de negocios y cantidades, comparar; much/many, a few/a little y adverbios.",
+ "icon": "🤠",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "Un magnate tejano",
+   "intro": "Bárbara está entrevistando a Ronald Jordan conocido con el nombre de R.J., el hombre más rico de Texas. Es un magnate del petróleo.",
+   "audio": "assets/audio/unit-2/2-un-magnate-lejano.mp3",
+   "lines": [
+    [
+     "Barbara",
+     "Ronald Jordan, you're the president of Texarkana Oil Incorporated. You own 30 percent of the oilfields in Texas, and your company controls 20 percent of the world's total oil production. How much oil does your company produce per day?"
+    ],
+    [
+     "Ronald Jordan",
+     "Oh, about two million barrels."
+    ],
+    [
+     "Barbara",
+     "How many tons is that?"
+    ],
+    [
+     "Ronald Jordan",
+     "About 300 thousand tons."
+    ],
+    [
+     "Barbara",
+     "I believe that's about three times more than your rival, Seadrill Incorporated..."
+    ],
+    [
+     "Ronald Jordan",
+     "Yes, you're right, but we're bigger than Seadrill and I think we're more advanced in our technology than they are."
+    ],
+    [
+     "Barbara",
+     "You're buying out many other companies that are less successful than Texarkana Oil..."
+    ],
+    [
+     "Ronald Jordan",
+     "Not many. Just a few. We aren't putting all small companies out of business. We're rescuing those enterprises that aren't as dynamic as we are."
+    ],
+    [
+     "Barbara",
+     "So Texarkana Oil, in good Texan style, is getting bigger and better."
+    ],
+    [
+     "Ronald Jordan",
+     "That's right. Bigger, better and with a brighter future. That's our slogan."
+    ]
+   ],
+   "gist": "Barbara entrevista a R.J. Jordan, presidente de Texarkana Oil. Su empresa produce unos dos millones de barriles al día, tres veces más que su rival Seadrill, y está comprando empresas más pequeñas. Jordan presume de que su compañía es cada vez más grande y mejor."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 2.2",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "president",
+       "presidente"
+      ],
+      [
+       "world",
+       "mundo"
+      ],
+      [
+       "oilfield",
+       "campo petrolífero"
+      ],
+      [
+       "production",
+       "producción"
+      ],
+      [
+       "oil",
+       "petróleo"
+      ],
+      [
+       "barrel",
+       "barril"
+      ],
+      [
+       "ton",
+       "tonelada"
+      ],
+      [
+       "rival",
+       "rival"
+      ],
+      [
+       "technology",
+       "tecnología"
+      ],
+      [
+       "future",
+       "futuro"
+      ],
+      [
+       "slogan",
+       "eslogan"
+      ],
+      "—",
+      [
+       "manager",
+       "director"
+      ],
+      [
+       "managing director",
+       "director general"
+      ],
+      [
+       "executive",
+       "ejecutivo"
+      ],
+      [
+       "sales manager",
+       "jefe de ventas"
+      ],
+      [
+       "personnel, staff",
+       "personal"
+      ],
+      [
+       "business",
+       "negocios"
+      ],
+      [
+       "past",
+       "pasado"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "total",
+       "total"
+      ],
+      [
+       "advanced",
+       "avanzado(a)"
+      ],
+      [
+       "big",
+       "grande"
+      ],
+      [
+       "other",
+       "otro(a)"
+      ],
+      [
+       "successful",
+       "próspero, que tiene éxito"
+      ],
+      [
+       "small",
+       "pequeño(a)"
+      ],
+      [
+       "dynamic",
+       "dinámico"
+      ],
+      [
+       "better",
+       "mejor"
+      ],
+      [
+       "bright",
+       "brillante"
+      ],
+      "—",
+      [
+       "another",
+       "otro(a)"
+      ],
+      [
+       "profitable",
+       "rentable"
+      ],
+      [
+       "unprofitable",
+       "no rentable"
+      ],
+      [
+       "expanding",
+       "en expansión"
+      ],
+      [
+       "multinational",
+       "multinacional"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to own",
+       "poseer"
+      ],
+      [
+       "to control",
+       "controlar"
+      ],
+      [
+       "to believe",
+       "creer"
+      ],
+      [
+       "to be right",
+       "tener razón"
+      ],
+      [
+       "to think",
+       "pensar"
+      ],
+      [
+       "to buy",
+       "comprar"
+      ],
+      [
+       "to buy out",
+       "comprar"
+      ],
+      [
+       "to rescue",
+       "salvar, rescatar"
+      ],
+      [
+       "to get bigger/better",
+       "crecer, mejorar"
+      ],
+      "—",
+      [
+       "to invest",
+       "invertir"
+      ],
+      [
+       "to be wrong",
+       "estar equivocado"
+      ],
+      [
+       "to expand",
+       "expandirse, extenderse"
+      ],
+      [
+       "to go bankrupt",
+       "estar en bancarrota"
+      ],
+      [
+       "to make a deal",
+       "hacer un trato"
+      ],
+      [
+       "to negotiate",
+       "negociar"
+      ],
+      [
+       "to make a profit/loss",
+       "tener ganancias / pérdidas"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "percent",
+       "por ciento"
+      ],
+      [
+       "how much? how many?",
+       "¿cuánto? ¿cuántos(as)?"
+      ],
+      [
+       "three times more",
+       "tres veces más"
+      ],
+      [
+       "more than...",
+       "más que..."
+      ],
+      [
+       "many",
+       "muchos(as)"
+      ],
+      [
+       "less than...",
+       "menos que..."
+      ],
+      [
+       "a few",
+       "unos pocos"
+      ],
+      "—",
+      [
+       "to put someone out of business",
+       "eliminar a alguien (empresa,...)"
+      ],
+      [
+       "enough",
+       "bastante"
+      ],
+      [
+       "not enough",
+       "no lo bastante"
+      ],
+      [
+       "a little",
+       "un poco"
+      ],
+      [
+       "a lot of",
+       "mucho"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Opiniones, negocios y comparaciones",
+   "groups": [
+    {
+     "title": "1. Dar su opinión",
+     "items": [
+      [
+       "I believe",
+       "Creo"
+      ],
+      [
+       "I think",
+       "Pienso"
+      ],
+      [
+       "I don't think",
+       "No creo"
+      ],
+      [
+       "In my opinion",
+       "En mi opinión"
+      ],
+      [
+       "You're right",
+       "Tiene usted razón"
+      ],
+      [
+       "You're wrong",
+       "Está equivocado"
+      ]
+     ]
+    },
+    {
+     "title": "2. Describir actividades de negocios",
+     "items": [
+      [
+       "His company owns 30 percent of the oilfields in Texas",
+       "Su compañía posee el 30 % de los campos petrolíferos de Tejas"
+      ],
+      [
+       "His company controls 20 percent of oil production in the world",
+       "Su compañía controla el 20 % de la producción mundial de petróleo"
+      ],
+      [
+       "His company produces oil",
+       "Su compañía (de él) produce petróleo"
+      ],
+      [
+       "Her company manufactures shoes",
+       "Su compañía (de ella) fabrica zapatos"
+      ],
+      [
+       "Texarkana Oil is buying out smaller companies",
+       "Texarkana Oil está comprando compañías más pequeñas"
+      ]
+     ]
+    },
+    {
+     "title": "3. Informarse sobre cantidades",
+     "items": [
+      [
+       "How many barrels of oil does your company produce?",
+       "¿Cuántos barriles de petróleo produce su compañía?"
+      ],
+      [
+       "How much oil does your company produce?",
+       "¿Qué cantidad de petróleo produce su compañía?"
+      ]
+     ]
+    },
+    {
+     "title": "4. Contestar a las preguntas sobre cantidades",
+     "items": [
+      [
+       "A lot of barrels",
+       "Muchos barriles"
+      ],
+      [
+       "A lot of oil",
+       "Mucho petróleo"
+      ],
+      [
+       "Not many barrels",
+       "Pocos barriles"
+      ],
+      [
+       "A few barrels",
+       "Unos cuantos barriles"
+      ],
+      [
+       "Not much oil",
+       "Poco petróleo"
+      ],
+      [
+       "A little oil",
+       "Un poco de petróleo"
+      ]
+     ]
+    },
+    {
+     "title": "5. Hacer comparaciones",
+     "items": [
+      [
+       "Texarkana Oil is bigger than Seadrill",
+       "Texarkana Oil es más importante que Seadrill"
+      ],
+      [
+       "Seadrill is smaller than Texarkana Oil",
+       "Seadrill es más pequeño que Texarkana Oil"
+      ],
+      [
+       "Texarkana Oil is more successful than Seadrill",
+       "Texarkana Oil es más próspero que Seadrill"
+      ],
+      [
+       "Seadrill is less successful than Texarkana Oil",
+       "Seadrill es menos próspero que Texarkana Oil"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-how-much",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"How much?... How many?\"",
+   "listen": [],
+   "example": {
+    "q": "R.J.'s company produces a lot of oil",
+    "a": "How much oil does R.J.'s company produce?"
+   },
+   "instruction": "Haga ahora preguntas con \"how much?\" o \"how many?\":",
+   "items": [
+    {
+     "q": "R.J.'s company produces a lot of oil",
+     "a": [
+      "How much oil does R.J.'s company produce?"
+     ]
+    },
+    {
+     "q": "R.J.'s company produces a lot of barrels of oil",
+     "a": [
+      "How many barrels of oil does R.J.'s company produce?"
+     ]
+    },
+    {
+     "q": "Jack's family has a lot of cars",
+     "a": [
+      "How many cars does Jack's family have?"
+     ]
+    },
+    {
+     "q": "There's a lot of traffic on the road",
+     "a": [
+      "How much traffic is there on the road?"
+     ]
+    },
+    {
+     "q": "She's got a lot of time",
+     "a": [
+      "How much time has she got?",
+      "How much time does she have?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 19.",
+   "mode": "text"
+  },
+  {
+   "id": "po-few-little",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"A few / a little\"",
+   "listen": [],
+   "example": {
+    "q": "How many barrels of oil does the company produce per day?",
+    "a": "A few barrels"
+   },
+   "instruction": "Conteste ahora las preguntas con \"a few\" o \"a little\":",
+   "items": [
+    {
+     "q": "How many barrels of oil does the company produce per day?",
+     "a": [
+      "A few barrels"
+     ]
+    },
+    {
+     "q": "How much traffic is there today?",
+     "a": [
+      "A little traffic"
+     ]
+    },
+    {
+     "q": "How much money is she investing?",
+     "a": [
+      "A little money"
+     ]
+    },
+    {
+     "q": "How many businesses do they own?",
+     "a": [
+      "A few businesses"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 19.",
+   "mode": "text"
+  },
+  {
+   "id": "po-comparativo",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"Dynamic / more dynamic\"",
+   "listen": [],
+   "example": {
+    "q": "New York is big. Paris",
+    "a": "New York is bigger than Paris"
+   },
+   "instruction": "Ponga las frases siguientes en comparativo. Para los adjetivos de 1 ó 2 sílabas se añade \"er\". Para los de 3 sílabas o más, se utiliza \"more... than\":",
+   "items": [
+    {
+     "q": "New York is big. Paris",
+     "a": [
+      "New York is bigger than Paris"
+     ]
+    },
+    {
+     "q": "Jane is very dynamic. Bob",
+     "a": [
+      "Jane is more dynamic than Bob"
+     ]
+    },
+    {
+     "q": "The secretary is busy. The boss",
+     "a": [
+      "The secretary is busier than the boss"
+     ]
+    },
+    {
+     "q": "Californians are friendly. New Yorkers",
+     "a": [
+      "Californians are friendlier than New Yorkers",
+      "Californians are more friendly than New Yorkers"
+     ]
+    },
+    {
+     "q": "That company has advanced technology. This company",
+     "a": [
+      "That company has more advanced technology than this company",
+      "That company has more advanced technology than this one"
+     ]
+    },
+    {
+     "q": "Our profits are good. Your profits",
+     "a": [
+      "Our profits are better than your profits",
+      "Our profits are better than yours"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 10-11.",
+   "mode": "text"
+  },
+  {
+   "id": "po-as-as",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"As... as\"",
+   "listen": [],
+   "example": {
+    "q": "Tom is very dynamic. So is Barbara",
+    "a": "Tom is as dynamic as Barbara"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Tom is very dynamic. So is Barbara",
+     "a": [
+      "Tom is as dynamic as Barbara"
+     ]
+    },
+    {
+     "q": "Janet is busy. So is Bob",
+     "a": [
+      "Janet is as busy as Bob"
+     ]
+    },
+    {
+     "q": "Mrs. Carter's daughter is very beautiful. So is Mrs. Carter",
+     "a": [
+      "Mrs. Carter's daughter is as beautiful as Mrs. Carter"
+     ]
+    },
+    {
+     "q": "Mr. Anderson's car is big. So is Mr. Johnson's",
+     "a": [
+      "Mr. Anderson's car is as big as Mr. Johnson's"
+     ]
+    },
+    {
+     "q": "Happiness is important. So is money",
+     "a": [
+      "Happiness is as important as money"
+     ]
+    },
+    {
+     "q": "The dress is expensive. So is the coat",
+     "a": [
+      "The dress is as expensive as the coat"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 12.",
+   "mode": "text"
+  },
+  {
+   "id": "po-not-as",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"Not as... as\"",
+   "listen": [],
+   "example": {
+    "q": "London is bigger than Paris",
+    "a": "Paris isn't as big as London"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos, poniendo \"not as... as\":",
+   "items": [
+    {
+     "q": "London is bigger than Paris",
+     "a": [
+      "Paris isn't as big as London"
+     ]
+    },
+    {
+     "q": "John is more dynamic than Bob",
+     "a": [
+      "Bob isn't as dynamic as John"
+     ]
+    },
+    {
+     "q": "Big companies are often richer than small companies",
+     "a": [
+      "Small companies often aren't as rich as big companies",
+      "Small companies aren't often as rich as big companies",
+      "Small companies aren't as rich as big companies"
+     ]
+    },
+    {
+     "q": "New York is more expensive than Chicago",
+     "a": [
+      "Chicago isn't as expensive as New York"
+     ]
+    },
+    {
+     "q": "Tokyo is brighter than London",
+     "a": [
+      "London isn't as bright as Tokyo"
+     ]
+    },
+    {
+     "q": "Jane's job is more interesting than Diana's job",
+     "a": [
+      "Diana's job isn't as interesting as Jane's job",
+      "Diana's job isn't as interesting as Jane's"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 12.",
+   "mode": "text"
+  },
+  {
+   "id": "po-adverbios",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. \"Slow / slowly\"",
+   "listen": [],
+   "example": {
+    "q": "He's a slow driver",
+    "a": "He drives slowly"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos. ¡Ojo con las formas irregulares!",
+   "items": [
+    {
+     "q": "He's a slow driver",
+     "a": [
+      "He drives slowly"
+     ]
+    },
+    {
+     "q": "She's a good worker",
+     "a": [
+      "She works well"
+     ]
+    },
+    {
+     "q": "He's a quick speaker",
+     "a": [
+      "He speaks quickly"
+     ]
+    },
+    {
+     "q": "She's a fast driver",
+     "a": [
+      "She drives fast"
+     ]
+    },
+    {
+     "q": "He's a bad worker",
+     "a": [
+      "He works badly"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 14.",
+   "mode": "text"
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Texas",
+   "paragraphs": [
+    "«Only in Texas», dice el tejano bajo su «ten gallon hat». El «Lone Star State» se considera un estado aparte, todavía con ganas de autonomía, y sus habitantes repiten con humor que «todo es más grande y mejor en Texas». Su territorio supera al de Francia, Bélgica, Holanda e Irlanda juntos.",
+    "Texas es sinónimo de magnates del petróleo, que hicieron crecer Dallas y Houston, ciudades de rascacielos y «high tech» (Texas Instruments, la NASA). A su sombra está Austin, la capital, con el mayor campus de la Universidad de Texas, y San Antonio con su canal. Allí se descubre el folklore «tex-mex»: música, trajes de colores y comida picante como el guacamole."
+   ],
+   "expressions": [
+    "Only in Texas",
+    "ten gallon hat",
+    "Lone Star State",
+    "high tech",
+    "tex-mex",
+    "Howdy!",
+    "Y'all come back, hear"
+   ]
+  },
+  {
+   "id": "dtp-cancion",
+   "type": "songref",
+   "section": "De todo un poco",
+   "title": "This World is Not My Home",
+   "credit": "Canción tradicional (Arreglos Ph. Lombardo) · Letra y traducción en la pág. 70 del libro.",
+   "summary": "Canción espiritual en la que alguien siente que está de paso en este mundo y que su verdadero hogar está en el cielo, donde lo esperan los ángeles y su madre. Escúchala en el audio del libro y sigue la letra en la pág. 70."
+  },
+  {
+   "id": "dtp-quiz",
+   "type": "quiz",
+   "section": "De todo un poco",
+   "title": "Texas Quiz",
+   "instruction": "¿Qué sabe usted de Texas? Ponga sus conocimientos a prueba.",
+   "graded": false,
+   "questions": [
+    {
+     "q": "Texas is bigger than France.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "q": "More petroleum engineers come from the University of Texas than from any other institution in the world.",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "q": "Which of these are not produced in Texas?",
+     "multi": true,
+     "options": [
+      "oil",
+      "cowboy boots",
+      "sheep",
+      "coffee",
+      "cotton",
+      "gas",
+      "chemicals",
+      "high technological products"
+     ]
+    },
+    {
+     "q": "«Chili» is a typical Texan dish. It is made with:",
+     "options": [
+      "mutton in a rich sauce",
+      "lamb and beans in a red sauce",
+      "beef, tomatoes and hot spices"
+     ]
+    },
+    {
+     "q": "The cowboy, with his hat, trousers and traditional boots, was originally:",
+     "options": [
+      "Mexican",
+      "American",
+      "Spanish"
+     ]
+    },
+    {
+     "q": "In 1979 in Houston, there were:",
+     "options": [
+      "12 murders a day",
+      "12 murders a week",
+      "20 murders a week",
+      "20 murders a month"
+     ]
+    },
+    {
+     "q": "In Texas, you can buy a gun when you are:",
+     "options": [
+      "17 and older",
+      "21 and older",
+      "25 and older"
+     ]
+    },
+    {
+     "q": "Which of these famous people are, or were, Texans?",
+     "multi": true,
+     "options": [
+      "Lyndon B. Johnson",
+      "Bonnie and Clyde",
+      "James Dean",
+      "Bob Dylan"
+     ]
+    }
+   ]
+  }
+ ]
+}

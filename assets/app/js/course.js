@@ -20,14 +20,15 @@ export const UNITS = [
   {
     number: 2,
     title: "Viajes y situaciones sociales",
-    book: "Libro 1",
+    book: "Libro 1 · págs. 56–101",
     color: "pink",
     lessons: [
-      { id: "u2d1", title: "En el hotel", icon: "🏨" },
-      { id: "u2d2", title: "Un magnate tejano", icon: "🤠" },
-      { id: "u2d3", title: "En el restaurante", icon: "🌮" },
-      { id: "u2d4", title: "De compras", icon: "🛍️" },
-      { id: "u2d5", title: "Ocio californiano", icon: "🛼" },
+      { id: "u2d1", title: "En el hotel", icon: "🏨", activities: 13, engine: true },
+      { id: "u2d2", title: "Un magnate tejano", icon: "🤠", activities: 12, engine: true },
+      { id: "u2d3", title: "En el restaurante", icon: "🌮", activities: 12, engine: true },
+      { id: "u2d4", title: "De compras", icon: "🛍️", activities: 13, engine: true },
+      { id: "u2d5", title: "Ocio californiano", icon: "🛼", activities: 12, engine: true },
+      { id: "u2r", title: "Repaso de la Unidad 2", icon: "🏆", activities: 19, engine: true, review: true },
     ],
   },
   {

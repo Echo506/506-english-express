@@ -11,6 +11,7 @@ const TYPE_LABELS = {
   dialogue: "Diálogo", vocabulary: "Vocabulario", phrases: "Expresiones", transform: "Práctica oral",
   respond: "Práctica oral", repeat: "Pronunciación", reading: "Lectura", song: "Canción", match: "Relacionar",
   fill: "Completar", choice: "Elegir", quiz: "Cuestionario", table: "Tabla", translate: "Traducción", idioms: "Expresiones",
+  songref: "Canción", open: "Adivinanza", wordsearch: "Sopa de letras",
 };
 
 // ------------------------------------------------------------------ voz (pronunciación)
@@ -418,10 +419,104 @@ const RENDERERS = {
   },
 
   reading(a) {
-    return [h("div", { class: "reading" }, a.paragraphs.map((p) => h("p", {}, p))),
-      a.expressions?.length ? h("div", { class: "chips" }, h("span", { class: "label" }, "Expresiones del texto:"), a.expressions.map((text) => h("button", { type: "button", class: "chip", lang: "en", onclick: () => speak(text) }, text))) : null,
-      h("p", { class: "source-note" }, "Resumen del texto del libro."),
+    const body = a.sections
+      ? h("div", { class: "reading recipe", lang: a.lang || null }, a.sections.map((section) => h("section", {},
+          h("h3", {}, section.title),
+          h(section.title === "Instrucciones" ? "ol" : "ul", {}, section.lines.map((line) => h("li", {}, line))))))
+      : h("div", { class: "reading" }, a.paragraphs.map((p) => h("p", {}, p)));
+    return [a.intro ? h("p", { class: "intro" }, a.intro) : null, body,
+      a.expressions?.length ? h("div", { class: "chips" }, h("span", { class: "label" }, a.sections ? "Vocabulario:" : "Expresiones del texto:"), a.expressions.map((text) => h("button", { type: "button", class: "chip", lang: "en", onclick: () => speak(text) }, text))) : null,
+      a.sections ? null : h("p", { class: "source-note" }, "Resumen del texto del libro."),
       this.actions(this.doneButton("Ya lo leí"))];
+  },
+
+  songref(a) {
+    return [h("p", { class: "credit" }, a.credit), h("p", {}, a.summary),
+      this.actions(this.doneButton("Ya la escuché"))];
+  },
+
+  open(a) {
+    const input = h("textarea", { id: `${a.id}-answer`, lang: "en", placeholder: a.placeholder || "", "aria-label": "Tu respuesta" });
+    const solution = h("p", { class: "suggestion", hidden: true }, "Respuesta: ", h("strong", { lang: "en" }, a.answer));
+    const reveal = h("button", { type: "button", class: "button js-complete" }, "Ver la respuesta");
+    reveal.addEventListener("click", () => {
+      if (input.value.trim().length < 3) return this.feedback("Escribe primero tu respuesta en inglés.", "error");
+      solution.hidden = false;
+      this.complete({ score: null, answers: [input.value] });
+    });
+    return [h("p", { class: "riddle", lang: "en" }, a.prompt, " ", speakButton(a.prompt)), input, solution, this.actions(reveal)];
+  },
+
+  wordsearch(a) {
+    const rows = a.grid.length;
+    const cols = a.grid[0].length;
+    const found = new Set();
+    let start = null;
+    let revealed = false;
+    const cells = [];
+    const grid = h("div", { class: "ws-grid", role: "grid", "aria-label": "Sopa de letras", style: `grid-template-columns: repeat(${cols}, 1fr)` });
+    a.grid.forEach((row, r) => [...row].forEach((letter, c) => {
+      const cell = h("button", { type: "button", class: "ws-cell", "aria-label": `Fila ${r + 1}, columna ${c + 1}: ${letter}` }, letter);
+      cell.addEventListener("click", () => pick(r, c));
+      cells.push(cell);
+      grid.append(cell);
+    }));
+    const at = (r, c) => cells[r * cols + c];
+    const list = h("ul", { class: "ws-words" }, a.words.map(([label]) => h("li", { "data-word": label }, label)));
+
+    const line = (r1, c1, r2, c2) => {
+      const dr = Math.sign(r2 - r1);
+      const dc = Math.sign(c2 - c1);
+      const length = Math.max(Math.abs(r2 - r1), Math.abs(c2 - c1)) + 1;
+      if (r1 !== r2 && c1 !== c2 && Math.abs(r2 - r1) !== Math.abs(c2 - c1)) return null;
+      return Array.from({ length }, (_, i) => [r1 + dr * i, c1 + dc * i]);
+    };
+    const markWord = (path, label) => {
+      found.add(label);
+      path.forEach(([r, c]) => at(r, c).classList.add("is-found"));
+      list.querySelector(`[data-word="${label}"]`)?.classList.add("is-found");
+    };
+    const locate = (word) => {
+      for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) for (const [dr, dc] of [[0, 1], [1, 0], [1, 1], [-1, 1], [0, -1], [-1, 0], [-1, -1], [1, -1]]) {
+        const path = Array.from({ length: word.length }, (_, i) => [r + dr * i, c + dc * i]);
+        if (path.every(([rr, cc], i) => rr >= 0 && rr < rows && cc >= 0 && cc < cols && a.grid[rr][cc] === word[i])) return path;
+      }
+      return null;
+    };
+    const finish = () => {
+      const score = Math.round((found.size / a.words.length) * 100);
+      this.complete({ score: revealed ? Math.min(score, this.firstScore ?? score) : 100, attempts: revealed ? 2 : 1, answers: [...found] });
+    };
+    const pick = (r, c) => {
+      if (start === null) {
+        start = [r, c];
+        at(r, c).classList.add("is-start");
+        this.feedback("Ahora toca la última letra de la palabra.", "info");
+        return;
+      }
+      const [r1, c1] = start;
+      at(r1, c1).classList.remove("is-start");
+      start = null;
+      const path = line(r1, c1, r, c);
+      const text = path ? path.map(([rr, cc]) => a.grid[rr][cc]).join("") : "";
+      const match = a.words.find(([label, word]) => !found.has(label) && (word === text || [...word].reverse().join("") === text));
+      if (match) {
+        markWord(path, match[0]);
+        this.feedback(`¡Encontraste «${match[0]}»! (${found.size} de ${a.words.length})`, "success");
+        if (found.size === a.words.length) finish();
+      } else {
+        this.feedback("Esa no es una de las palabras. Toca la primera letra y luego la última.", "error");
+      }
+    };
+    const reveal = h("button", { type: "button", class: "button button-ghost" }, "Ver soluciones");
+    reveal.addEventListener("click", () => {
+      this.firstScore = Math.round((found.size / a.words.length) * 100);
+      revealed = true;
+      a.words.forEach(([label, word]) => !found.has(label) && markWord(locate(word) || [], label));
+      finish();
+    });
+    return [h("p", { class: "instruction" }, a.instruction), h("p", { class: "hint" }, "Toca la primera letra de una palabra y luego la última."),
+      h("div", { class: "ws-wrap" }, grid, list), this.actions(reveal)];
   },
 
   song(a) {
@@ -455,7 +550,8 @@ const RENDERERS = {
       });
       buttons = [save];
     }
-    return [a.instruction ? h("p", { class: "instruction" }, a.instruction) : null, notice, ...images, list, this.actions(...buttons)];
+    const notes = a.notes?.length ? h("ol", { class: "match-notes", lang: "en" }, a.notes.map((note) => h("li", {}, note.replace(/^\d+\.\s*/, "")))) : null;
+    return [a.instruction ? h("p", { class: "instruction" }, a.instruction) : null, notice, ...images, notes, list, this.actions(...buttons)];
   },
 
   fill(a) {
@@ -515,10 +611,11 @@ const RENDERERS = {
   quiz(a) {
     const groups = a.questions.map((question, i) => h("fieldset", { class: "choice" },
       h("legend", { lang: "en" }, `${i + 1}. ${question.q}`),
-      question.options.map((option, j) => h("label", { class: "option" }, h("input", { type: "radio", name: `${a.id}-${i}`, value: String.fromCharCode(65 + j) }), h("span", { class: "letter" }, `${String.fromCharCode(65 + j)} · `), h("span", { lang: "en" }, option)))));
+      question.multi ? h("p", { class: "hint" }, "Puede haber varias respuestas.") : null,
+      question.options.map((option, j) => h("label", { class: "option" }, h("input", { type: question.multi ? "checkbox" : "radio", name: `${a.id}-${i}`, value: String.fromCharCode(65 + j) }), h("span", { class: "letter" }, `${String.fromCharCode(65 + j)} · `), h("span", { lang: "en" }, option)))));
     const save = h("button", { type: "button", class: "button js-complete" }, "Guardar mis respuestas");
     save.addEventListener("click", () => {
-      const answers = groups.map((g) => g.querySelector("input:checked")?.value || "");
+      const answers = groups.map((g) => [...g.querySelectorAll("input:checked")].map((input) => input.value).join(","));
       if (answers.some((v) => !v)) return this.feedback("Responde todas las preguntas.", "error");
       this.complete({ score: null, answers });
     });

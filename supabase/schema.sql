@@ -65,14 +65,20 @@ create table if not exists public.lesson_completions (
 create index if not exists activity_progress_user_idx on public.activity_progress (user_id, lesson_id);
 
 -- ---------------------------------------------------------------- catálogo
--- Unidad 1 ya migrada. Las unidades 2–4 se añaden al migrarlas.
+-- Unidades 1 y 2 migradas. Las unidades 3–4 se añaden al migrarlas.
 insert into public.course_lessons (id, unit, position, title, required_activities) values
   ('u1d1', 1, 1, 'Un cóctel en Nueva York', 12),
   ('u1d2', 1, 2, 'En el trabajo', 13),
   ('u1d3', 1, 3, 'En una calle de Nueva York', 12),
   ('u1d4', 1, 4, 'En el World Trade Center', 12),
   ('u1d5', 1, 5, 'Una entrevista', 11),
-  ('u1r',  1, 6, 'Repaso de la Unidad 1', 18)
+  ('u1r',  1, 6, 'Repaso de la Unidad 1', 18),
+  ('u2d1', 2, 1, 'En el hotel', 13),
+  ('u2d2', 2, 2, 'Un magnate tejano', 12),
+  ('u2d3', 2, 3, 'En el restaurante', 12),
+  ('u2d4', 2, 4, 'De compras', 13),
+  ('u2d5', 2, 5, 'Ocio californiano', 12),
+  ('u2r',  2, 6, 'Repaso de la Unidad 2', 19)
 on conflict (id) do update
   set unit = excluded.unit, position = excluded.position,
       title = excluded.title, required_activities = excluded.required_activities;

@@ -42,6 +42,7 @@ def page(path, title, description, page_type, extra=""):
 page("index.html", "Inicio", "Curso de inglés basado en los libros Inglés Express: diálogos, vocabulario, práctica oral, cultura, XP y avatares.", "home")
 page("pages/units.html", "Curso", "Las cuatro unidades y sus entregas en el orden de los libros.", "course")
 page("pages/progress.html", "Mi progreso", "Tu nivel, tu XP y tus avatares.", "progress")
+page("pages/unit-2.html", "Unidad 2 · Viajes y situaciones sociales", "Unidad 2: hotel, negocios, restaurante, compras y ocio en California.", "unit", ' data-unit="2"')
 page("pages/unit-1.html", "Unidad 1 · Contactos y comunicación", "Unidad 1: saludos, presentaciones, trabajo, direcciones, teléfono y entrevistas.", "unit", ' data-unit="1"')
 
 LESSONS = [
@@ -51,6 +52,12 @@ LESSONS = [
     ("u1d4", "pages/unit-1-delivery-4.html", "En el World Trade Center"),
     ("u1d5", "pages/unit-1-delivery-5.html", "Una entrevista"),
     ("u1r", "pages/unit-1-review.html", "Repaso de la Unidad 1"),
+    ("u2d1", "pages/unit-2-delivery-1.html", "En el hotel"),
+    ("u2d2", "pages/unit-2-delivery-2.html", "Un magnate tejano"),
+    ("u2d3", "pages/unit-2-delivery-3.html", "En el restaurante"),
+    ("u2d4", "pages/unit-2-delivery-4.html", "De compras"),
+    ("u2d5", "pages/unit-2-delivery-5.html", "Ocio californiano"),
+    ("u2r", "pages/unit-2-review.html", "Repaso de la Unidad 2"),
 ]
 for lesson_id, path, title in LESSONS:
-    page(path, title, f"Unidad 1 · {title}. Ejercicios del libro con corrección automática.", "lesson", f' data-lesson="{lesson_id}"')
+    page(path, title, f"Unidad {lesson_id[1]} · {title}. Ejercicios del libro con corrección automática.", "lesson", f' data-lesson="{lesson_id}"')

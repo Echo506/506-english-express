@@ -400,6 +400,23 @@ a.lesson-card:hover { text-decoration: none; transform: translateY(-2px); box-sh
 .data-table thead th { color: var(--muted-2); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
 .suggestion { grid-column: 1 / -1; margin: 0; color: var(--green); font-size: 0.97rem; }
 
+/* sopa de letras, adivinanza, receta */
+.ws-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 200px; gap: 18px; align-items: start; }
+.ws-grid { display: grid; gap: 3px; max-width: 640px; user-select: none; }
+.ws-cell { aspect-ratio: 1; min-width: 0; padding: 0; border: 0; border-radius: 6px; cursor: pointer; font-family: var(--font-display); font-size: clamp(0.62rem, 1.6vw, 0.95rem); font-weight: 700; color: var(--text); background: rgba(87, 245, 255, 0.07); }
+.ws-cell:hover { background: rgba(87, 245, 255, 0.2); }
+.ws-cell.is-start { background: var(--amber); color: #111; }
+.ws-cell.is-found { background: rgba(168, 255, 53, 0.3); color: #eaffd0; }
+.ws-words { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.ws-words li { padding: 4px 10px; border-radius: 8px; background: rgba(255,255,255,0.04); font-weight: 600; }
+.ws-words li.is-found { color: var(--green); text-decoration: line-through; }
+.riddle { font-size: 1.08rem; font-style: italic; }
+textarea { min-height: 90px; resize: vertical; }
+.recipe { display: grid; grid-template-columns: 1fr 1.4fr; gap: 20px; }
+.recipe li { margin-bottom: 4px; }
+.match-notes { margin: 0 0 16px; padding-left: 1.4em; display: grid; gap: 6px; color: #d7f7ff; }
+@media (max-width: 760px) { .ws-wrap, .recipe { grid-template-columns: 1fr; } }
+
 /* fin de entrega */
 .completion-slot:empty { display: none; }
 .completion { margin-top: 18px; text-align: center; box-shadow: 0 0 0 1px rgba(168, 255, 53, 0.5), 0 0 60px rgba(168, 255, 53, 0.12); }
