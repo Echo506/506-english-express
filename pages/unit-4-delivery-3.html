@@ -209,32 +209,6 @@
             <span class="activity-icon" aria-hidden="true">⛈️</span>
           </div>
 
-          <section class="audio-player-card" aria-label="Audio de la tormenta de Nueva Orleans">
-            <div class="audio-player-info">
-              <span class="audio-player-icon" aria-hidden="true">🎧</span>
-              <div>
-                <p class="audio-player-label">Audio del diálogo</p>
-                <h2>La tormenta de Nueva Orleans</h2>
-                <p>Escucha la continuación de la sesión terapéutica.</p>
-              </div>
-            </div>
-
-            <audio id="audio-act2" preload="metadata">
-              <source src="../assets/audio/unit-3/Una%20tormenta%20en%20New%20Orleans.mp3" type="audio/mpeg">
-              Tu navegador no admite la reproducción de audio.
-            </audio>
-
-            <div class="audio-player-controls">
-              <button id="play-btn-2" class="audio-play-button" type="button" aria-label="Reproducir audio">
-                <span id="play-icon-2" aria-hidden="true">▶</span>
-                <span id="play-text-2">Reproducir audio</span>
-              </button>
-              <span id="time-2" class="audio-time">0:00 / 0:00</span>
-            </div>
-
-            <input id="prog-2" class="audio-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Progreso del audio">
-          </section>
-
           <div class="dialogue-box">
             <p><strong>Dr. Klein:</strong> How long has this been going on?</p>
             <p><strong>Barbara:</strong> Well, I was O.K. until I went to New Orleans to work on a jazz documentary. I was staying in a house with the film crew.</p>
@@ -1256,7 +1230,6 @@
 
       // Inicializar ambos reproductores
       setupAudioPlayer("audio-act1", "play-btn-1", "play-icon-1", "play-text-1", "prog-1", "time-1");
-      setupAudioPlayer("audio-act2", "play-btn-2", "play-icon-2", "play-text-2", "prog-2", "time-2");
     });
   </script>
 </body>
