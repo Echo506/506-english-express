@@ -96,7 +96,7 @@ function buildState(user, data) {
     user,
     profile,
     name: displayName(user, profile),
-    photo: profile?.google_avatar || user?.user_metadata?.avatar_url || "",
+    photo: profile?.avatar_url || user?.user_metadata?.avatar_url || "",
     progress,
     completions,
   };

@@ -4,7 +4,7 @@
 -- volver a ejecutar sin perder datos.
 --
 -- Modelo:
---   profiles            perfil del estudiante (nombre, avatar elegido)
+--   profiles            perfil del estudiante (ya existía; se le añade el avatar elegido)
 --   course_lessons      catálogo de entregas y cuántas actividades exige cada una
 --   activity_progress   una fila por actividad completada
 --   lesson_completions  una fila por entrega terminada (validada en el servidor)
@@ -17,15 +17,23 @@
 -- =====================================================================
 
 -- ---------------------------------------------------------------- tablas
+-- profiles ya existía en el proyecto (full_name, email, avatar_url, role, last_seen_at).
+-- Se conserva y solo se le añaden las columnas nuevas.
 create table if not exists public.profiles (
-  id              uuid primary key references auth.users (id) on delete cascade,
-  full_name       text,
-  email           text,
-  google_avatar   text,
-  selected_avatar smallint not null default 1 check (selected_avatar between 1 and 30),
-  created_at      timestamptz not null default now(),
-  updated_at      timestamptz not null default now()
+  id           uuid primary key references auth.users (id) on delete cascade,
+  full_name    text,
+  email        text,
+  avatar_url   text,
+  role         text not null default 'student' check (role in ('student', 'teacher')),
+  created_at   timestamptz not null default now(),
+  last_seen_at timestamptz not null default now()
 );
+alter table public.profiles add column if not exists selected_avatar smallint not null default 1;
+alter table public.profiles add column if not exists updated_at timestamptz not null default now();
+do $$ begin
+  alter table public.profiles add constraint profiles_selected_avatar_check check (selected_avatar between 1 and 30);
+exception when duplicate_object then null;
+end $$;
 
 create table if not exists public.course_lessons (
   id                  text primary key,               -- u1d1 … u4d5, u1r … u4r
@@ -78,18 +86,37 @@ begin
   return new;
 end $$;
 
--- Crea el perfil al registrarse con Google.
+-- Crea o actualiza el perfil al iniciar sesión con Google (misma función que ya usaba el proyecto).
 create or replace function public.handle_new_user() returns trigger
-language plpgsql security definer set search_path = public as $$
+language plpgsql security definer set search_path = '' as $$
 begin
-  insert into public.profiles (id, full_name, email, google_avatar)
+  insert into public.profiles (id, full_name, email, avatar_url)
   values (
     new.id,
     coalesce(new.raw_user_meta_data ->> 'full_name', new.raw_user_meta_data ->> 'name'),
     new.email,
     new.raw_user_meta_data ->> 'avatar_url'
   )
-  on conflict (id) do nothing;
+  on conflict (id) do update
+    set full_name = excluded.full_name,
+        email = excluded.email,
+        avatar_url = excluded.avatar_url,
+        last_seen_at = now();
+  return new;
+end $$;
+
+-- Un estudiante no puede darse a sí mismo el rol de profesor.
+-- (Desde el SQL Editor o el servidor, sin usuario en sesión, sí se puede.)
+create or replace function public.protect_profile_role() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  if auth.uid() is not null then
+    if tg_op = 'INSERT' then
+      new.role := 'student';
+    elsif new.role is distinct from old.role then
+      raise exception 'No se puede cambiar el rol desde la aplicación';
+    end if;
+  end if;
   return new;
 end $$;
 
@@ -188,12 +215,16 @@ drop trigger if exists lesson_completion_check on public.lesson_completions;
 create trigger lesson_completion_check before insert on public.lesson_completions
   for each row execute function public.validate_lesson_completion();
 
+drop trigger if exists profiles_role_guard on public.profiles;
+create trigger profiles_role_guard before insert or update on public.profiles
+  for each row execute function public.protect_profile_role();
+
 drop trigger if exists profiles_avatar_check on public.profiles;
 create trigger profiles_avatar_check before insert or update of selected_avatar on public.profiles
   for each row execute function public.validate_selected_avatar();
 
 -- Perfiles de usuarios que ya existían antes de este esquema.
-insert into public.profiles (id, full_name, email, google_avatar)
+insert into public.profiles (id, full_name, email, avatar_url)
 select id,
        coalesce(raw_user_meta_data ->> 'full_name', raw_user_meta_data ->> 'name'),
        email,
@@ -207,12 +238,16 @@ alter table public.course_lessons     enable row level security;
 alter table public.activity_progress  enable row level security;
 alter table public.lesson_completions enable row level security;
 
-drop policy if exists "perfil propio: leer"       on public.profiles;
-drop policy if exists "perfil propio: actualizar" on public.profiles;
-create policy "perfil propio: leer" on public.profiles
-  for select to authenticated using (id = (select auth.uid()));
-create policy "perfil propio: actualizar" on public.profiles
-  for update to authenticated using (id = (select auth.uid())) with check (id = (select auth.uid()));
+-- profiles: se mantienen las políticas que ya tenía el proyecto (cada usuario solo su perfil).
+drop policy if exists "Users read own profile"   on public.profiles;
+drop policy if exists "Users create own profile" on public.profiles;
+drop policy if exists "Users update own profile" on public.profiles;
+create policy "Users read own profile" on public.profiles
+  for select to authenticated using ((select auth.uid()) = id);
+create policy "Users create own profile" on public.profiles
+  for insert to authenticated with check ((select auth.uid()) = id);
+create policy "Users update own profile" on public.profiles
+  for update to authenticated using ((select auth.uid()) = id) with check ((select auth.uid()) = id);
 
 drop policy if exists "catálogo: leer" on public.course_lessons;
 create policy "catálogo: leer" on public.course_lessons
