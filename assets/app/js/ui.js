@@ -27,7 +27,22 @@ export function escapeHtml(text) {
 }
 
 // ------------------------------------------------------------------ cabecera
+// Fondo animado del sitio original (video + capa + cuadrícula + líneas de escaneo).
+function renderBackground(isHome) {
+  const video = h("video", { autoplay: true, muted: true, loop: true, playsinline: true, preload: "auto" },
+    h("source", { src: `${root}assets/video/${isHome ? "dame_otra.mp4" : "crea_una_animacion_donde_la_ca.mp4"}`, type: "video/mp4" }));
+  video.muted = true; // necesario para que el navegador permita la reproducción automática
+  const layers = h("div", { class: isHome ? "bg-home" : "bg-course", "aria-hidden": "true" },
+    h("div", { class: "video-bg" }, video),
+    isHome ? h("div", { class: "video-overlay" }) : null,
+    h("div", { class: "grid-overlay" }),
+    h("div", { class: "scanlines" }));
+  document.body.prepend(layers);
+  video.play?.().catch(() => {});
+}
+
 export function renderShell(active = "") {
+  renderBackground(document.body.dataset.page === "home");
   const header = h("header", { class: "app-header" },
     h("div", { class: "container header-inner" },
       h("a", { class: "brand", href: `${root}index.html`, "aria-label": "506 English Express, inicio" },
