@@ -1,0 +1,1526 @@
+{
+ "id": "u4r",
+ "unit": 4,
+ "delivery": "R",
+ "book": "Libro 2 · Unidad 4 · págs. 192–196",
+ "title": "Repaso de la Unidad 4",
+ "summary": "Práctica escrita, Para saber más y ¿Cuánto sabe? Complétalo para terminar el curso.",
+ "icon": "🏆",
+ "activities": [
+  {
+   "id": "pe-41",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "4.1 · Complete",
+   "items": [
+    {
+     "text": "Tom's not here. He's {1} for two weeks.",
+     "a": [
+      [
+       "gone away",
+       "away"
+      ]
+     ]
+    },
+    {
+     "text": "He'll {1} on March 12.",
+     "a": [
+      [
+       "get back"
+      ]
+     ]
+    },
+    {
+     "text": "I'll {1} him to {2} you then.",
+     "a": [
+      [
+       "tell"
+      ],
+      [
+       "call"
+      ]
+     ]
+    },
+    {
+     "text": "Yes, he'll {1} you a ring.",
+     "a": [
+      [
+       "give"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete con la forma correcta de uno de estos verbos: to tell, to get back, to call, to give, to go away."
+  },
+  {
+   "id": "pe-41-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "4.1 · Traduzca",
+   "items": [
+    {
+     "q": "You must come to our barbecue on July 4.",
+     "a": [
+      "Tienes que venir a nuestra barbacoa el 4 de julio."
+     ]
+    },
+    {
+     "q": "All the guests are bringing something to eat and drink.",
+     "a": [
+      "Todos los invitados traen algo de comer y de beber."
+     ]
+    },
+    {
+     "q": "Can you bring some cake and some red wine?",
+     "a": [
+      "¿Puedes traer pastel y vino tinto?"
+     ]
+    },
+    {
+     "q": "Call me back and confirm.",
+     "a": [
+      "Vuelve a llamarme para confirmar."
+     ]
+    },
+    {
+     "q": "See you soon!",
+     "a": [
+      "¡Hasta pronto!"
+     ]
+    },
+    {
+     "q": "Acabo de llegar al aeropuerto de Los Ángeles.",
+     "a": [
+      "I've just arrived at Los Angeles airport.",
+      "I have just arrived at the Los Angeles airport."
+     ]
+    },
+    {
+     "q": "Supongo que no ha regresado todavía.",
+     "a": [
+      "I suppose he isn't back yet.",
+      "I suppose she hasn't got back yet."
+     ]
+    },
+    {
+     "q": "¿Puedes llamarme cuando vuelvas?",
+     "a": [
+      "Can you call me when you get back?"
+     ]
+    },
+    {
+     "q": "¡Hasta pronto!",
+     "a": [
+      "See you soon!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-42",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "4.2 · Complete",
+   "items": [
+    {
+     "text": "When you {1} in New Delhi, stay in the Intercontinental. (to arrive)",
+     "a": [
+      [
+       "arrive"
+      ]
+     ]
+    },
+    {
+     "text": "If you {1} their special chicken curry, you {2} it. (to try / not to forget)",
+     "a": [
+      [
+       "try"
+      ],
+      [
+       "won't forget",
+       "will not forget"
+      ]
+     ]
+    },
+    {
+     "text": "It {1} fantastic. (to be)",
+     "a": [
+      [
+       "'s",
+       "is"
+      ]
+     ]
+    },
+    {
+     "text": "Also if you {1} Pan Am, you {2} a 24-hour stopover in London. (to fly / to have)",
+     "a": [
+      [
+       "fly"
+      ],
+      [
+       "'ll have",
+       "will have"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete, poniendo los verbos entre paréntesis en el tiempo correcto."
+  },
+  {
+   "id": "pe-42-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "4.2 · Traduzca",
+   "items": [
+    {
+     "q": "What sort of a trip do you want?",
+     "a": [
+      "¿Qué tipo de viaje desea?"
+     ]
+    },
+    {
+     "q": "This is a bargain at $350.",
+     "a": [
+      "Es una ganga por 350 dólares."
+     ]
+    },
+    {
+     "q": "Why don't you go on a package trip to five cities?",
+     "a": [
+      "¿Por qué no hace un viaje organizado por cinco ciudades?"
+     ]
+    },
+    {
+     "q": "The round trip, including accommodation, only comes to $299.",
+     "a": [
+      "El viaje de ida y vuelta, con alojamiento incluido, sólo cuesta 299 dólares."
+     ]
+    },
+    {
+     "q": "Tomaré vacaciones cuando haya terminado mi trabajo.",
+     "a": [
+      "I'll take a vacation when I've finished my work."
+     ]
+    },
+    {
+     "q": "Primero, iremos en coche hasta Vancouver y luego, pasaremos una semana en Alaska.",
+     "a": [
+      "First, we'll drive to Vancouver and then we'll spend a week in Alaska."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-43",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "4.3 · Complete",
+   "items": [
+    {
+     "text": "He was hiking in the canyon when it {1} to rain. (to start)",
+     "a": [
+      [
+       "started"
+      ]
+     ]
+    },
+    {
+     "text": "He {1} the explosion so he {2} the police. (to see / to call)",
+     "a": [
+      [
+       "saw"
+      ],
+      [
+       "called"
+      ]
+     ]
+    },
+    {
+     "text": "The president {1} in a meeting since 3:30. (to be)",
+     "a": [
+      [
+       "has been",
+       "'s been"
+      ]
+     ]
+    },
+    {
+     "text": "I {1} in Las Vegas from 1985 to 1987. (to live)",
+     "a": [
+      [
+       "lived"
+      ]
+     ]
+    },
+    {
+     "text": "Next year, I {1} to speak good English. (to be able)",
+     "a": [
+      [
+       "'ll be able",
+       "will be able"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete, poniendo los verbos entre paréntesis en uno de los tiempos del pasado. Ejemplo: He (to hike) in the canyon → He was hiking in the canyon."
+  },
+  {
+   "id": "pe-43-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "4.3 · Traduzca",
+   "items": [
+    {
+     "q": "What's the matter with you?",
+     "a": [
+      "¿Qué te pasa?"
+     ]
+    },
+    {
+     "q": "Oh, I'm going through a difficult time at the moment.",
+     "a": [
+      "Oh, estoy pasando una mala racha en este momento."
+     ]
+    },
+    {
+     "q": "I wanted to get a promotion at work, and I didn't get it.",
+     "a": [
+      "Quería un ascenso en el trabajo y no lo conseguí."
+     ]
+    },
+    {
+     "q": "Oh, that's too bad.",
+     "a": [
+      "Oh, qué pena."
+     ]
+    },
+    {
+     "q": "I'm sorry.",
+     "a": [
+      "Lo siento."
+     ]
+    },
+    {
+     "q": "¿Qué pasó?",
+     "a": [
+      "What happened?"
+     ]
+    },
+    {
+     "q": "Estaba caminando por la calle cuando vi un accidente.",
+     "a": [
+      "I was walking down the street when I saw an accident."
+     ]
+    },
+    {
+     "q": "¿Qué hizo usted?",
+     "a": [
+      "What did you do?"
+     ]
+    },
+    {
+     "q": "Llamé en seguida a la policía.",
+     "a": [
+      "I called the police right away.",
+      "I called the police immediately."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-44",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "4.4 · Complete",
+   "items": [
+    {
+     "text": "The president's last budget {1} by Congress. (to reject)",
+     "a": [
+      [
+       "was rejected",
+       "has been rejected"
+      ]
+     ]
+    },
+    {
+     "text": "In Madrid, a bomb {1} in the center of the city. (to explode)",
+     "a": [
+      [
+       "exploded",
+       "has exploded"
+      ]
+     ]
+    },
+    {
+     "text": "Ten people {1} but no one {2}. (to injure / to kill)",
+     "a": [
+      [
+       "were injured",
+       "have been injured"
+      ],
+      [
+       "was killed",
+       "has been killed"
+      ]
+     ]
+    },
+    {
+     "text": "The Best Actress Award {1} to Shirley MacLaine. (to go)",
+     "a": [
+      [
+       "went",
+       "has gone"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete, poniendo el verbo entre paréntesis en la forma activa o pasiva apropiada."
+  },
+  {
+   "id": "pe-44-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "4.4 · Traduzca",
+   "items": [
+    {
+     "q": "I don't know what's wrong with me.",
+     "a": [
+      "No sé qué me pasa."
+     ]
+    },
+    {
+     "q": "I'm fed up with Seattle.",
+     "a": [
+      "Estoy harto de Seattle."
+     ]
+    },
+    {
+     "q": "I keep seeing the same people every weekend.",
+     "a": [
+      "No paro de ver a la misma gente todos los fines de semana."
+     ]
+    },
+    {
+     "q": "I think I might take a coast-to-coast trip to Boston and back.",
+     "a": [
+      "Creo que podría hacer un viaje de costa a costa hasta Boston y volver."
+     ]
+    },
+    {
+     "q": "Si me fuera para Canadá, alquilaría un coche y me iría a lo largo de la costa oeste.",
+     "a": [
+      "If I went to Canada, I'd rent a car and drive along the west coast."
+     ]
+    },
+    {
+     "q": "Si tuviera tiempo, visitaría también Quebec donde podría hablar francés.",
+     "a": [
+      "If I had time, I'd also visit Quebec where I could speak French."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-45",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "4.5 · Complete",
+   "items": [
+    {
+     "text": "This is a beautiful place, {1}?",
+     "a": [
+      [
+       "isn't it"
+      ]
+     ]
+    },
+    {
+     "text": "You've been to the beach, {1}?",
+     "a": [
+      [
+       "haven't you"
+      ]
+     ]
+    },
+    {
+     "text": "You went to Australia in 1980, {1}?",
+     "a": [
+      [
+       "didn't you"
+      ]
+     ]
+    },
+    {
+     "text": "You're not going up on the roof, {1}?",
+     "a": [
+      [
+       "are you"
+      ]
+     ]
+    },
+    {
+     "text": "You didn't tell him I called, {1}?",
+     "a": [
+      [
+       "did you"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete las preguntas siguientes con: isn't it, didn't you, etc."
+  },
+  {
+   "id": "pe-45-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "4.5 · Traduzca",
+   "items": [
+    {
+     "q": "You look fantastic!",
+     "a": [
+      "¡Tienes un aspecto fantástico!"
+     ]
+    },
+    {
+     "q": "Have you had your hair done?",
+     "a": [
+      "¿Has ido a la peluquería?",
+      "¿Te has arreglado el pelo?"
+     ]
+    },
+    {
+     "q": "If you'd spoken fluent Arabic, I'm sure you would have gotten a promotion.",
+     "a": [
+      "Si hubieras hablado árabe con fluidez, estoy seguro de que te habrían ascendido."
+     ]
+    },
+    {
+     "q": "Well, it's good to see you in such a good mood.",
+     "a": [
+      "Bueno, me alegra verte de tan buen humor."
+     ]
+    },
+    {
+     "q": "Acabo de comprar un loft por 900,00 dólares.",
+     "a": [
+      "I've just bought a loft for $900,000.",
+      "I've just bought a $900,000 loft."
+     ]
+    },
+    {
+     "q": "Mire esta foto del exterior, pero no es nada comparada con su interior.",
+     "a": [
+      "Look at this photo of the outside, but it's nothing compared to the inside."
+     ]
+    },
+    {
+     "q": "Mandé rehacer la cocina; es muy bonita, ¿verdad?",
+     "a": [
+      "I had the kitchen redone; it's very nice, isn't it?",
+      "I had the kitchen done up; it's beautiful, isn't it?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saber-mas",
+   "type": "vocabulary",
+   "section": "Para saber más",
+   "title": "Para saber más",
+   "groups": [
+    {
+     "title": "Viajes y turismo",
+     "items": [
+      [
+       "to take a trip",
+       "hacer un viaje"
+      ],
+      [
+       "to go on a business trip",
+       "irse de viaje de negocios"
+      ],
+      [
+       "a round trip",
+       "un viaje de ida y vuelta"
+      ],
+      [
+       "cruise",
+       "crucero"
+      ],
+      [
+       "to drive",
+       "ir en coche"
+      ],
+      [
+       "to fly",
+       "ir en avión"
+      ],
+      [
+       "to take a plane/bus/boat",
+       "coger un avión / autobús / barco"
+      ],
+      [
+       "direct flight",
+       "vuelo directo"
+      ],
+      [
+       "one-night stopover in New York",
+       "estancia de una noche en Nueva York"
+      ],
+      [
+       "stopover",
+       "parada"
+      ],
+      [
+       "two-day stay in a hotel",
+       "estancia de dos días en un hotel"
+      ],
+      [
+       "room and board",
+       "pensión completa"
+      ],
+      [
+       "to go camping",
+       "ir de camping"
+      ],
+      [
+       "ticket",
+       "billete"
+      ],
+      [
+       "visa",
+       "visado"
+      ],
+      [
+       "passport",
+       "pasaporte"
+      ],
+      [
+       "papers",
+       "papeles, documentación"
+      ],
+      [
+       "to plan a trip",
+       "planificar un viaje"
+      ],
+      [
+       "map",
+       "mapa"
+      ],
+      [
+       "roadmap",
+       "mapa de carreteras"
+      ],
+      [
+       "itinerary",
+       "itinerario"
+      ],
+      [
+       "accommodation",
+       "alojamiento"
+      ],
+      [
+       "luxury accommodation",
+       "alojamiento de lujo"
+      ],
+      [
+       "motel",
+       "motel"
+      ]
+     ]
+    },
+    {
+     "title": "Actualidad política",
+     "items": [
+      [
+       "Parliament",
+       "el Parlamento"
+      ],
+      [
+       "Congress",
+       "el Congreso"
+      ],
+      [
+       "the Senate",
+       "el Senado"
+      ],
+      [
+       "election",
+       "elección"
+      ],
+      [
+       "vote",
+       "voto"
+      ],
+      [
+       "summit conference",
+       "conferencia cumbre"
+      ],
+      [
+       "arms deal",
+       "tratado sobre armamento"
+      ],
+      [
+       "political campaign",
+       "campaña política"
+      ],
+      [
+       "party leader",
+       "jefe de partido"
+      ],
+      [
+       "to win/lose an election",
+       "ganar / perder unas elecciones"
+      ],
+      [
+       "senator",
+       "senador"
+      ]
+     ]
+    },
+    {
+     "title": "Coches",
+     "items": [
+      [
+       "tire",
+       "neumático"
+      ],
+      [
+       "flat tire",
+       "rueda pinchada"
+      ],
+      [
+       "tire pressure",
+       "presión de los neumáticos"
+      ],
+      [
+       "headlights",
+       "faros"
+      ],
+      [
+       "brakes",
+       "frenos"
+      ],
+      [
+       "windscreen",
+       "parabrisas"
+      ],
+      [
+       "trunk",
+       "maletero"
+      ],
+      [
+       "steering wheel",
+       "volante"
+      ],
+      [
+       "automatic",
+       "automático"
+      ],
+      [
+       "car registration papers",
+       "documentación del coche"
+      ],
+      [
+       "driving/driver's license",
+       "carnet de conducir"
+      ],
+      [
+       "parking lot",
+       "aparcamiento"
+      ],
+      [
+       "seat belt",
+       "cinturón de seguridad"
+      ],
+      [
+       "seat",
+       "asiento"
+      ],
+      [
+       "car door",
+       "puerta"
+      ],
+      [
+       "dashboard",
+       "tablero de instrumentos"
+      ],
+      [
+       "horn",
+       "claxon"
+      ],
+      [
+       "indicator",
+       "intermitente"
+      ],
+      [
+       "rear-view mirror",
+       "retrovisor"
+      ],
+      [
+       "hand brake",
+       "freno de mano"
+      ],
+      [
+       "windscreen wiper",
+       "limpiaparabrisas"
+      ],
+      [
+       "wing",
+       "ala"
+      ],
+      [
+       "wheel",
+       "rueda, volante"
+      ],
+      [
+       "spare tire",
+       "rueda de recambio"
+      ],
+      [
+       "license plate",
+       "placa de matrícula"
+      ],
+      [
+       "engine",
+       "motor"
+      ],
+      [
+       "battery",
+       "batería"
+      ],
+      [
+       "radiator",
+       "radiador"
+      ],
+      [
+       "gas tank",
+       "depósito de gasolina"
+      ],
+      [
+       "petrol tank (G.B.)",
+       "depósito de gasolina"
+      ],
+      [
+       "clutch",
+       "embrague"
+      ],
+      [
+       "ignition",
+       "encendido"
+      ],
+      [
+       "to start",
+       "arrancar"
+      ],
+      [
+       "to stop",
+       "parar"
+      ],
+      [
+       "to accelerate",
+       "acelerar"
+      ],
+      [
+       "to slow down",
+       "reducir la velocidad"
+      ],
+      [
+       "to skid",
+       "resbalar, deslizarse"
+      ],
+      [
+       "to brake",
+       "frenar"
+      ],
+      [
+       "to pass, to overtake",
+       "adelantar"
+      ],
+      [
+       "crash, accident",
+       "accidente, choque"
+      ],
+      [
+       "to be out of gas",
+       "quedarse sin gasolina"
+      ],
+      [
+       "gallon",
+       "galón: 3,785 l (U.S.), 4,546 l (G.B.)"
+      ],
+      [
+       "liter",
+       "litro"
+      ],
+      [
+       "fill it up!",
+       "¡llénelo!"
+      ],
+      [
+       "to check",
+       "comprobar"
+      ],
+      [
+       "pedestrian crossing",
+       "paso de peatones"
+      ],
+      [
+       "traffic lights",
+       "semáforo"
+      ],
+      [
+       "crossroads",
+       "cruce"
+      ],
+      [
+       "traffic circle, roundabout (G.B.)",
+       "cruce giratorio, glorieta"
+      ],
+      [
+       "highway",
+       "autopista"
+      ],
+      [
+       "freeway",
+       "autopista (sin peaje)"
+      ],
+      [
+       "motorway (G.B.)",
+       "autopista"
+      ],
+      [
+       "lane",
+       "carril"
+      ],
+      [
+       "fast lane",
+       "vía rápida"
+      ],
+      [
+       "slow lane",
+       "carril para vehículos lentos"
+      ]
+     ]
+    },
+    {
+     "title": "Problemas de salud",
+     "items": [
+      [
+       "to be sick, to be ill",
+       "estar enfermo"
+      ],
+      [
+       "to have a toothache",
+       "tener dolor de muelas"
+      ],
+      [
+       "to have a stomachache",
+       "tener dolor de estómago"
+      ],
+      [
+       "to have a backache",
+       "tener dolor de espalda"
+      ],
+      [
+       "to have a headache",
+       "tener dolor de cabeza"
+      ],
+      [
+       "to take pills",
+       "tomar pastillas"
+      ],
+      [
+       "aspirin",
+       "aspirina"
+      ],
+      [
+       "sleeping pills",
+       "somníferos"
+      ],
+      [
+       "to break an arm/a leg",
+       "romperse un brazo / una pierna"
+      ],
+      [
+       "to have a temperature",
+       "tener calentura"
+      ],
+      [
+       "to have a fever",
+       "tener fiebre"
+      ],
+      [
+       "to have diarrhea",
+       "tener diarrea"
+      ],
+      [
+       "to vomit",
+       "vomitar"
+      ],
+      [
+       "to feel faint",
+       "encontrarse mal"
+      ],
+      [
+       "to faint",
+       "desmayarse"
+      ],
+      [
+       "to look pale",
+       "estar pálido"
+      ],
+      [
+       "to go to the hospital",
+       "ir al hospital"
+      ],
+      [
+       "to call a doctor/a nurse",
+       "llamar a un médico / a una enfermera"
+      ],
+      [
+       "drugstore",
+       "farmacia"
+      ],
+      [
+       "to take one's temperature",
+       "tomar la temperatura"
+      ],
+      [
+       "emergency",
+       "urgencia"
+      ],
+      [
+       "bandage",
+       "vendaje"
+      ],
+      [
+       "alcohol",
+       "alcohol"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-1",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "1. Complete las frases con \"could\", \"should\" o \"would\"",
+   "items": [
+    {
+     "text": "What's the matter with you? You look terrible! You {1} go to the doctor.",
+     "a": [
+      [
+       "should"
+      ]
+     ]
+    },
+    {
+     "text": "{1} you get me a Coke when you go to the supermarket?",
+     "a": [
+      [
+       "Could",
+       "Would"
+      ]
+     ]
+    },
+    {
+     "text": "If we went to Australia, we {1} stay with your cousin.",
+     "a": [
+      [
+       "could",
+       "would"
+      ]
+     ]
+    },
+    {
+     "text": "What sort of trip {1} you like to go on?",
+     "a": [
+      [
+       "would"
+      ]
+     ]
+    },
+    {
+     "text": "The president said he {1} try to cut taxes, but no one believed him.",
+     "a": [
+      [
+       "would"
+      ]
+     ]
+    },
+    {
+     "text": "She told me she {1} call me tonight.",
+     "a": [
+      [
+       "would",
+       "could"
+      ]
+     ]
+    },
+    {
+     "text": "When they were younger, they {1} dance a beautiful tango together.",
+     "a": [
+      [
+       "could",
+       "would"
+      ]
+     ]
+    },
+    {
+     "text": "You've been overworking as usual. You {1} take a really relaxing vacation.",
+     "a": [
+      [
+       "should"
+      ]
+     ]
+    },
+    {
+     "text": "If I had a million dollars, I {1} take a round-the-world trip.",
+     "a": [
+      [
+       "would",
+       "could"
+      ]
+     ]
+    },
+    {
+     "text": "If I {1} sing as well as she does, I {2} do it professionally.",
+     "a": [
+      [
+       "could"
+      ],
+      [
+       "would",
+       "could"
+      ]
+     ]
+    }
+   ],
+   "instruction": "¡Cuidado! Puede haber dos respuestas correctas."
+  },
+  {
+   "id": "cs-2",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "2. Entonación",
+   "items": [
+    {
+     "text": "interesting {1} · accommodation {2} · outdoor {3}",
+     "a": [
+      [
+       "1"
+      ],
+      [
+       "4"
+      ],
+      [
+       "1",
+       "2"
+      ]
+     ]
+    },
+    {
+     "text": "variety {1} · agency {2} · adventure {3}",
+     "a": [
+      [
+       "2"
+      ],
+      [
+       "1"
+      ],
+      [
+       "2"
+      ]
+     ]
+    },
+    {
+     "text": "package {1} · actually {2} · expensive {3}",
+     "a": [
+      [
+       "1"
+      ],
+      [
+       "1"
+      ],
+      [
+       "2"
+      ]
+     ]
+    },
+    {
+     "text": "terrible {1} · yesterday {2} · comfortable {3}",
+     "a": [
+      [
+       "1"
+      ],
+      [
+       "1"
+      ],
+      [
+       "1"
+      ]
+     ]
+    },
+    {
+     "text": "promotion {1} · remember {2} · sunny {3}",
+     "a": [
+      [
+       "2"
+      ],
+      [
+       "2"
+      ],
+      [
+       "1"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Ponga 1, 2, 3 o 4 después de cada palabra, según la sílaba en que recae el acento tónico."
+  },
+  {
+   "id": "cs-3",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "3. Complete las frases con \"can\", \"could\", o \"will be able to\"",
+   "items": [
+    {
+     "text": "She's very busy this year, but next year she {1} take more time off work.",
+     "a": [
+      [
+       "'ll be able to",
+       "will be able to"
+      ]
+     ]
+    },
+    {
+     "text": "In the 1960s, you {1} still find quiet beaches in the Mediterranean.",
+     "a": [
+      [
+       "could"
+      ]
+     ]
+    },
+    {
+     "text": "She {1} speak eight languages.",
+     "a": [
+      [
+       "can",
+       "could"
+      ]
+     ]
+    },
+    {
+     "text": "I'm afraid I {1} come to your party next week.",
+     "a": [
+      [
+       "won't be able to",
+       "will not be able to",
+       "can't",
+       "cannot"
+      ]
+     ]
+    },
+    {
+     "text": "I'm sorry I {1} help you with your report. I was away on business.",
+     "a": [
+      [
+       "couldn't",
+       "could not"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-4",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "4. Complete las frases con una de las palabras de la lista",
+   "items": [
+    {
+     "text": "I'd like to get away for a {1} and see different {2} of the United States.",
+     "a": [
+      [
+       "while"
+      ],
+      [
+       "parts"
+      ]
+     ]
+    },
+    {
+     "text": "What {1} of vacation would you like? We have a {2} of {3} in every price {4}.",
+     "a": [
+      [
+       "kind"
+      ],
+      [
+       "variety"
+      ],
+      [
+       "trips",
+       "packages"
+      ],
+      [
+       "range"
+      ]
+     ]
+    },
+    {
+     "text": "I'd like to {1} a night in the mountains, and, if {2}, have an {3} stop in Las Vegas.",
+     "a": [
+      [
+       "spend"
+      ],
+      [
+       "possible"
+      ],
+      [
+       "overnight"
+      ]
+     ]
+    },
+    {
+     "text": "That's no problem. We have a special {1} trip, which {2} to only $999.99, and that includes meals and {3}.",
+     "a": [
+      [
+       "round",
+       "package"
+      ],
+      [
+       "comes"
+      ],
+      [
+       "accommodation"
+      ]
+     ]
+    }
+   ],
+   "instruction": "parts, range, round, while, variety, trip, spend, kind, possible, overnight, accommodation, come, package"
+  },
+  {
+   "id": "cs-5",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "5. Complete los verbos \"go...\" y \"get...\" con una de las palabras de la lista",
+   "items": [
+    {
+     "text": "What time does she get {1} in the morning?",
+     "a": [
+      [
+       "up"
+      ]
+     ]
+    },
+    {
+     "text": "What time does the conference go {1} till?",
+     "a": [
+      [
+       "on"
+      ]
+     ]
+    },
+    {
+     "text": "He's very worried. He's going {1} a difficult time.",
+     "a": [
+      [
+       "through"
+      ]
+     ]
+    },
+    {
+     "text": "I really want to get {1} for a while.",
+     "a": [
+      [
+       "away"
+      ]
+     ]
+    },
+    {
+     "text": "Why don't you go {1} to that man and ask him the way?",
+     "a": [
+      [
+       "up"
+      ]
+     ]
+    },
+    {
+     "text": "How do they get {1}? Oh, they like each other a lot.",
+     "a": [
+      [
+       "along",
+       "on"
+      ]
+     ]
+    },
+    {
+     "text": "Who are you going {1} with tonight?",
+     "a": [
+      [
+       "out"
+      ]
+     ]
+    },
+    {
+     "text": "That's a fantastic project. I'll go {1} with it.",
+     "a": [
+      [
+       "along"
+      ]
+     ]
+    },
+    {
+     "text": "How do you like the book? I can't put it down; I'm really getting {1} it.",
+     "a": [
+      [
+       "into"
+      ]
+     ]
+    },
+    {
+     "text": "I need a vacation. I'm going {1} for two weeks.",
+     "a": [
+      [
+       "away"
+      ]
+     ]
+    }
+   ],
+   "instruction": "along, out, away, up, into, through, on"
+  },
+  {
+   "id": "cs-6",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "6. Complete las frases, poniendo los verbos en el tiempo correcto",
+   "items": [
+    {
+     "text": "The manager {1} in a meeting an hour ago, when he {2} an urgent phone call. (to talk / to get)",
+     "a": [
+      [
+       "was talking"
+      ],
+      [
+       "got"
+      ]
+     ]
+    },
+    {
+     "text": "Tom {1} to China. (to be)",
+     "a": [
+      [
+       "has been",
+       "'s been"
+      ]
+     ]
+    },
+    {
+     "text": "During the Gold Rush, a lot of people {1} a lot of money. (to make)",
+     "a": [
+      [
+       "made"
+      ]
+     ]
+    },
+    {
+     "text": "I {1} in Paris for ten years, then I {2} to New York. (to live / to move)",
+     "a": [
+      [
+       "lived"
+      ],
+      [
+       "moved"
+      ]
+     ]
+    },
+    {
+     "text": "They {1} for the same company since 1985. (to work)",
+     "a": [
+      [
+       "have worked",
+       "'ve worked",
+       "have been working",
+       "'ve been working"
+      ]
+     ]
+    },
+    {
+     "text": "I {1} the news while I {2} from Montreal to Miami. (to hear / to fly)",
+     "a": [
+      [
+       "heard"
+      ],
+      [
+       "was flying"
+      ]
+     ]
+    },
+    {
+     "text": "She just {1} me. She {2} here in five minutes. (to call / to be)",
+     "a": [
+      [
+       "called"
+      ],
+      [
+       "'ll be",
+       "will be"
+      ]
+     ]
+    },
+    {
+     "text": "She {1} me a letter a month ago. (to write)",
+     "a": [
+      [
+       "wrote"
+      ]
+     ]
+    },
+    {
+     "text": "They still {1} about food in restaurants. They just {2} anything. (not to complain / to eat)",
+     "a": [
+      [
+       "don't complain",
+       "do not complain"
+      ],
+      [
+       "eat"
+      ]
+     ]
+    },
+    {
+     "text": "What {1}? He {2} in electronics. (he to do / to work)",
+     "a": [
+      [
+       "does he do"
+      ],
+      [
+       "works"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lectura",
+   "type": "reading",
+   "section": "Lectura",
+   "title": "En busca de Annie Oakley (4)",
+   "paragraphs": [
+    "A la mañana siguiente, mientras el narrador ve «Good Morning America», su jefe lo llama: Charles Johnson ha tenido que volver a Denver y lo espera allí esa misma tarde. Sin el número de Annie, le deja una nota en recepción («Dear Annie, ... Please forgive me but I don't have your number. Do keep in touch.») y se va lamentando no haber explorado más «the Big Apple».",
+    "En Denver lo recibe un joven con un cartel con su nombre y una corbata amarilla de lunares, la «power necktie». Lo lleva hasta un enorme Cadillac negro donde lo espera Mr. Johnson: «Hi, call me Chuck, you're in Colorado; relax.»"
+   ],
+   "expressions": [
+    "Good Morning America",
+    "Do keep in touch",
+    "Warmest regards",
+    "business is business",
+    "power necktie",
+    "Mr. Johnson, I presume?",
+    "call me Chuck"
+   ]
+  }
+ ]
+}

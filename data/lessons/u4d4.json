@@ -1,0 +1,836 @@
+{
+ "id": "u4d4",
+ "unit": 4,
+ "delivery": 4,
+ "book": "Libro 2 · 4.4 · págs. 176–183",
+ "title": "En la autopista",
+ "summary": "Pedir favores y permiso, hablar de situaciones hipotéticas y expresar irritación; la voz pasiva, without doing, keep doing y el condicional.",
+ "icon": "🚗",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "En la autopista",
+   "intro": "Tom y su amigo Mike están viajando por una autopista de Los Ángeles. La radio está encendida. Mike está al volante.",
+   "audio": "assets/En%20la%20autopista.mp4",
+   "lines": [
+    [
+     "Disc jockey (radio)",
+     "This is Radio WXQR bringing you the news headlines at one o'clock."
+    ],
+    [
+     "Newscaster",
+     "The new defense budget has been rejected by Congress. / One person was killed and six were injured when Hurricane Edie swept over Florida last night. / The Oscar for Best Film was won by \"Keep Smiling\" directed by Robert Reelberg. And now, a word from our sponsor:"
+    ],
+    [
+     "Teenage girl",
+     "I don't know what's wrong with me. I keep losing my friends. I'm never asked for a second date..."
+    ],
+    [
+     "Man",
+     "If Debbie used Fresh 'n' Kleen underarm deodorant, she would be really popular. The phone would keep on ringing, and she'd never sit home alone!"
+    ],
+    [
+     "Tom",
+     "Switch that thing off, Mike!"
+    ],
+    [
+     "Mike",
+     "What's the matter with you, Tom? You're very irritable these days."
+    ],
+    [
+     "Tom",
+     "Oh, nothing."
+    ],
+    [
+     "Mike",
+     "How's Jane?"
+    ],
+    [
+     "Tom",
+     "I don't know. She went away without saying goodbye."
+    ],
+    [
+     "Mike",
+     "Oh, I see... How's work going?"
+    ],
+    [
+     "Tom",
+     "Not too well. I'm fed up with L.A. I might go somewhere else."
+    ],
+    [
+     "Mike",
+     "Where would you go?"
+    ],
+    [
+     "Tom",
+     "Well, if I left L.A., I'd go to Chicago, or maybe New York."
+    ],
+    [
+     "Mike",
+     "If I were you, I wouldn't go. If you moved back East, wouldn't you miss sunny California?"
+    ],
+    [
+     "Tom",
+     "Hey, Mike, cut it out. Will you do me a favor and stop asking me so many questions?"
+    ],
+    [
+     "Mike",
+     "Sure, Tom, sure. Do you mind if I switch the radio back on?"
+    ],
+    null,
+    [
+     "Tom",
+     "Hey, Mike, would you do me a big favor, and drive me to the airport?"
+    ],
+    [
+     "Mike",
+     "The airport? What about the Fourth of July barbecue in Santa Monica? Tom, are you feeling O.K.?"
+    ],
+    [
+     "Tom",
+     "Just fine!"
+    ]
+   ],
+   "gist": "La radio da noticias y un anuncio de desodorante. Tom está irritable: Jane se fue sin despedirse, está harto de Los Ángeles y piensa irse a Chicago o Nueva York. Al final le pide a Mike que lo lleve al aeropuerto."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 4.4",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "disc jockey",
+       "discjockey"
+      ],
+      [
+       "radio",
+       "radio"
+      ],
+      [
+       "news",
+       "noticias"
+      ],
+      [
+       "headlines",
+       "titulares"
+      ],
+      [
+       "newscaster",
+       "presentador"
+      ],
+      [
+       "budget",
+       "presupuesto"
+      ],
+      [
+       "Congress",
+       "el Congreso"
+      ],
+      [
+       "hurricane",
+       "huracán"
+      ],
+      [
+       "word",
+       "palabra"
+      ],
+      [
+       "sponsor",
+       "promotor"
+      ],
+      [
+       "date",
+       "cita"
+      ],
+      [
+       "(underarm) deodorant",
+       "desodorante"
+      ],
+      [
+       "thing",
+       "cosa"
+      ],
+      [
+       "favor",
+       "favor"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "popular",
+       "popular"
+      ],
+      [
+       "alone",
+       "solo/a"
+      ],
+      [
+       "irritable",
+       "irascible"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to reject",
+       "rechazar"
+      ],
+      [
+       "to kill",
+       "matar"
+      ],
+      [
+       "to injure",
+       "herir"
+      ],
+      [
+       "to sweep (swept, swept)",
+       "barrer"
+      ],
+      [
+       "to win (won, won)",
+       "ganar"
+      ],
+      [
+       "to direct",
+       "dirigir (película)"
+      ],
+      [
+       "to lose (lost, lost)",
+       "perder"
+      ],
+      [
+       "to ring (rang, rung)",
+       "telefonear"
+      ],
+      [
+       "to sit (sat, sat)",
+       "estar sentado"
+      ],
+      [
+       "to switch off",
+       "apagar, desconectar"
+      ],
+      [
+       "to switch on",
+       "encender, conectar"
+      ],
+      [
+       "to leave (left, left)",
+       "dejar, marcharse"
+      ],
+      [
+       "to move",
+       "mudarse"
+      ],
+      [
+       "to feel (felt, felt)",
+       "sentir(se)"
+      ],
+      "—",
+      [
+       "to turn on",
+       "encender"
+      ],
+      [
+       "to turn off",
+       "apagar"
+      ],
+      [
+       "to go (went, gone) away",
+       "irse"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "by",
+       "por, en"
+      ],
+      [
+       "really",
+       "realmente, muy"
+      ],
+      [
+       "nothing",
+       "nada"
+      ],
+      [
+       "without",
+       "sin"
+      ],
+      [
+       "somewhere else",
+       "en otro sitio"
+      ],
+      [
+       "maybe",
+       "quizás"
+      ],
+      [
+       "cut it out",
+       "ya basta"
+      ],
+      [
+       "will you do me a favor?",
+       "¿Quieres hacerme un favor?"
+      ],
+      [
+       "so many",
+       "tantos"
+      ],
+      [
+       "what about...?",
+       "¿Qué tal...?"
+      ],
+      [
+       "just fine!",
+       "¡Estupendo!"
+      ],
+      [
+       "to be fed up with...",
+       "estar harto de..."
+      ],
+      "—",
+      [
+       "extremely",
+       "extremadamente"
+      ],
+      [
+       "no one",
+       "nadie"
+      ],
+      [
+       "nowhere",
+       "en ninguna parte"
+      ],
+      [
+       "someone else",
+       "otra persona"
+      ],
+      [
+       "so few",
+       "tan pocos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Favores, permiso e irritación",
+   "groups": [
+    {
+     "title": "1. Pedir un favor a alguien",
+     "items": [
+      [
+       "Will you do me a favor?",
+       "¿Puede hacerme un favor?"
+      ],
+      [
+       "Would you do me a big favor?",
+       "¿Podría hacerme un gran favor?"
+      ],
+      [
+       "Would you mind driving me to the airport?",
+       "¿Le importaría llevarme al aeropuerto?"
+      ]
+     ]
+    },
+    {
+     "title": "2. Pedir permiso a alguien",
+     "items": [
+      [
+       "Do you mind if I smoke?",
+       "¿Le importa que fume?"
+      ],
+      [
+       "Is it all right with you if I open the window?",
+       "¿No le importa que abra la ventana?"
+      ],
+      [
+       "Will it disturb you if I listen to music?",
+       "¿Le molesta si escucho música?"
+      ]
+     ]
+    },
+    {
+     "title": "3. Hablar de situaciones hipotéticas",
+     "items": [
+      [
+       "If I left L.A., I'd go to Chicago, or maybe New York",
+       "Si me marchara de L.A., me iría a Chicago o quizás a Nueva York"
+      ],
+      [
+       "I might go somewhere else",
+       "Podría irme a otro sitio"
+      ],
+      [
+       "I often dream about living in another city",
+       "Sueño a menudo con irme a vivir a otra ciudad"
+      ],
+      [
+       "I sometimes think about making a complete change",
+       "Pienso a veces en cambiar de vida por completo"
+      ]
+     ]
+    },
+    {
+     "title": "4. Decir que a uno no le gusta su situación",
+     "items": [
+      [
+       "I'm fed up with L.A.",
+       "Estoy hasta el gorro de L.A."
+      ],
+      [
+       "I've had enough of life in a big city",
+       "Estoy harto de vivir en una gran ciudad"
+      ],
+      [
+       "I can't stand this life-style",
+       "No aguanto este estilo de vida"
+      ]
+     ]
+    },
+    {
+     "title": "5. Expresar su irritación",
+     "items": [
+      [
+       "Cut it out!",
+       "¡Ya basta!"
+      ],
+      [
+       "You're getting on my nerves!",
+       "¡Me estás cansando!"
+      ],
+      [
+       "Can you stop that?",
+       "¿No puedes parar?"
+      ],
+      [
+       "That's really annoying me",
+       "Ya me está molestando mucho"
+      ],
+      [
+       "That's really bugging me! (U.S. fam.)",
+       "Me está fastidiando de verdad"
+      ]
+     ]
+    },
+    {
+     "title": "6. Describir acciones repetitivas",
+     "items": [
+      [
+       "I keep losing my friends",
+       "No paro de perder amigos"
+      ],
+      [
+       "He's always having accidents",
+       "Está teniendo muchos accidentes"
+      ],
+      [
+       "She's lost her credit cards several times",
+       "Ya ha perdido varias veces su tarjeta de crédito"
+      ],
+      [
+       "That happens all the time",
+       "Esto ocurre todo el tiempo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-pasiva",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. La voz pasiva \"was / were done\"",
+   "listen": [],
+   "example": {
+    "q": "The hurricane killed one person",
+    "a": "One person was killed by the hurricane"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "\"Keep Crying\" won the first prize",
+     "a": [
+      "The first prize was won by \"Keep Crying\""
+     ]
+    },
+    {
+     "q": "Alfred Hitchcock directed the film",
+     "a": [
+      "The film was directed by Alfred Hitchcock"
+     ]
+    },
+    {
+     "q": "Mark Twain wrote \"Huckleberry Finn\"",
+     "a": [
+      "\"Huckleberry Finn\" was written by Mark Twain"
+     ]
+    },
+    {
+     "q": "The bomb injured ten people",
+     "a": [
+      "Ten people were injured by the bomb"
+     ]
+    },
+    {
+     "q": "My secretary prepared the report",
+     "a": [
+      "The report was prepared by my secretary"
+     ]
+    }
+   ],
+   "ref": null,
+   "mode": "text"
+  },
+  {
+   "id": "po-pasiva-perfecto",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. La voz pasiva \"have been done\"",
+   "listen": [],
+   "example": {
+    "q": "Congress has rejected the new budget",
+    "a": "The new budget has been rejected by Congress"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Hurricanes have swept Florida many times",
+     "a": [
+      "Florida has been swept by hurricanes many times",
+      "Florida's been swept by hurricanes many times"
+     ]
+    },
+    {
+     "q": "Volunteer doctors and nurses have helped many disaster victims",
+     "a": [
+      "Many disaster victims have been helped by volunteer doctors and nurses"
+     ]
+    },
+    {
+     "q": "The Andersons have bought the house on the corner",
+     "a": [
+      "The house on the corner has been bought by the Andersons",
+      "The house on the corner's been bought by the Andersons"
+     ]
+    },
+    {
+     "q": "WXQR has brought you the six o'clock news",
+     "a": [
+      "The six o'clock news has been brought to you by WXQR",
+      "The six o'clock news's been brought to you by WXQR",
+      "You have been brought the six o'clock news by WXQR"
+     ]
+    },
+    {
+     "q": "Many people have heard the news",
+     "a": [
+      "The news has been heard by many people",
+      "The news's been heard by many people"
+     ]
+    }
+   ],
+   "ref": null,
+   "mode": "text"
+  },
+  {
+   "id": "po-without",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"Without doing\"",
+   "listen": [],
+   "example": {
+    "q": "She went away. She didn't say goodbye",
+    "a": "She went away without saying goodbye"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I drove through New York. I didn't see the Empire State Building",
+     "a": [
+      "I drove through New York without seeing the Empire State Building"
+     ]
+    },
+    {
+     "q": "They've studied French for years. They haven't learned much",
+     "a": [
+      "They've studied French for years without learning much",
+      "They've studied French for years without learning very much"
+     ]
+    },
+    {
+     "q": "Phyllis lived in Los Angeles for five years. She didn't drive a car",
+     "a": [
+      "Phyllis lived in Los Angeles for five years without driving a car"
+     ]
+    }
+   ],
+   "ref": null,
+   "mode": "text"
+  },
+  {
+   "id": "po-keep",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"To keep doing...\"",
+   "listen": [],
+   "example": {
+    "q": "I've lost many friends",
+    "a": "I keep losing my friends"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "He's won a lot of prizes",
+     "a": [
+      "He keeps winning prizes",
+      "He keeps winning a lot of prizes"
+     ]
+    },
+    {
+     "q": "We've lost many tennis matches",
+     "a": [
+      "We keep losing tennis matches",
+      "We keep losing our tennis matches"
+     ]
+    },
+    {
+     "q": "They've moved many times",
+     "a": [
+      "They keep moving"
+     ]
+    },
+    {
+     "q": "We've made a lot of money",
+     "a": [
+      "We keep making money",
+      "We keep making a lot of money"
+     ]
+    },
+    {
+     "q": "I've traveled a lot this year",
+     "a": [
+      "I keep traveling",
+      "I keep travelling",
+      "I keep traveling this year",
+      "I keep travelling this year"
+     ]
+    }
+   ],
+   "ref": null,
+   "mode": "text"
+  },
+  {
+   "id": "po-if-moved",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"If I moved... I'd...\"",
+   "listen": [],
+   "example": {
+    "q": "If I move to Chicago, I'll miss L.A.",
+    "a": "If I moved to Chicago, I'd miss L.A."
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "If you go to San Francisco, you'll see the Golden Gate Bridge",
+     "a": [
+      "If you went to San Francisco, you'd see the Golden Gate Bridge"
+     ]
+    },
+    {
+     "q": "If she leaves without saying goodbye, he'll be angry",
+     "a": [
+      "If she left without saying goodbye, he'd be angry"
+     ]
+    },
+    {
+     "q": "If she laughs more, she'll be more popular",
+     "a": [
+      "If she laughed more, she'd be more popular"
+     ]
+    },
+    {
+     "q": "If the phone doesn't ring, she won't mind",
+     "a": [
+      "If the phone didn't ring, she wouldn't mind"
+     ]
+    }
+   ],
+   "ref": null,
+   "mode": "text"
+  },
+  {
+   "id": "po-entonacion",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "6. Entonación",
+   "text": "Repita las frases siguientes, cuidando mucho la entonación:",
+   "lines": [
+    "Do you mind if I switch on the radio?",
+    "I'm fed up with L.A.",
+    "I might go somewhere else.",
+    "Hey, Mike, please cut it out.",
+    "Could you do me a favor, and stop asking so many questions?",
+    "What about Marilyn's Fourth of July barbecue?"
+   ]
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Publicidad",
+   "paragraphs": [
+    "La publicidad está en todas partes en Estados Unidos: en vallas («billboards»), periódicos, revistas y, sobre todo, en la televisión. Muchos periódicos y revistas dependen más de los anuncios que de su precio de venta. Como decía el presidente Calvin Coolidge: «The business of America is business».",
+    "Los anuncios interrumpen constantemente los programas, y muchos americanos lo aceptan: aprovechan para descansar o preparar algo de comer. Los «copywriters» usan a menudo la bandera y la palabra «America» en sus mensajes, y junto a los eslóganes simples también hay anuncios con humor e ingenio."
+   ],
+   "expressions": [
+    "billboards",
+    "The business of America is business",
+    "commercial",
+    "copywriter",
+    "sponsor"
+   ]
+  },
+  {
+   "id": "dtp-cancion",
+   "type": "song",
+   "section": "De todo un poco",
+   "title": "All the Good Times",
+   "credit": "Canción tradicional (Arreglos Ph. Lombardo)",
+   "stanzas": [
+    [
+     [
+      "I wish to the Lord I'd never been born",
+      "Dios mío, quisiera no haber nacido"
+     ],
+     [
+      "Or died when I was young",
+      "O haber muerto cuando era joven"
+     ],
+     [
+      "I never would have seen your sparkling blue eyes",
+      "No hubiera cruzado nunca tu mirada brillante"
+     ],
+     [
+      "Or heard your lying tongue",
+      "Ni oído tu lengua mentirosa"
+     ]
+    ],
+    [
+     [
+      "All the good times are past and gone",
+      "Los buenos tiempos han pasado"
+     ],
+     [
+      "All the good times are over",
+      "Ya se fueron los buenos tiempos"
+     ],
+     [
+      "All the good times are past and gone",
+      "Los buenos tiempos han pasado"
+     ],
+     [
+      "Darling don't you weep for me",
+      "Mi amor, no llores por mí"
+     ]
+    ],
+    [
+     [
+      "See that lonesome turtle-dove",
+      "Mira esta paloma solitaria"
+     ],
+     [
+      "Come flying from pine to pine",
+      "Que vuela entre los pinos"
+     ],
+     [
+      "He's mourning for his own true love",
+      "Está llorando por su amor perdido"
+     ],
+     [
+      "Just like I mourn for mine",
+      "Como yo lloro por el mío"
+     ]
+    ],
+    [
+     [
+      "Come back, come back my own true love",
+      "Vuelve, vuelve amor mío"
+     ],
+     [
+      "Come and stay a while with me",
+      "Vuelve y quédate un poco conmigo"
+     ],
+     [
+      "For if ever I had a friend in this world",
+      "Pues si alguna vez tuve un amigo"
+     ],
+     [
+      "You've been a friend to me",
+      "Ese amigo fuiste tú"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "dtp-anuncios",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Anuncios",
+   "instruction": "Lea atentamente estos anuncios. Luego, ponga el número de cada uno en la casilla que le corresponda.",
+   "graded": true,
+   "notes": [
+    "1. The most elegant people drink ......",
+    "2. ...... guarantees you a brighter, whiter, cleaner wash!",
+    "3. You don't have to be born blond to be blond! Try ......",
+    "4. ...... gives you perfect time",
+    "5. People who feel sure of themselves — even in moments of stress — are people who use ......",
+    "6. Children love ...... it's the perfect dessert"
+   ],
+   "left": [
+    "A · Watch",
+    "B · Ice cream",
+    "C · Scotch",
+    "D · Deodorant",
+    "E · Hair color",
+    "F · Detergent"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answers": [
+    "4",
+    "6",
+    "1",
+    "5",
+    "3",
+    "2"
+   ]
+  }
+ ]
+}

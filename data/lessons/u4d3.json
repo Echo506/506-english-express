@@ -1,0 +1,701 @@
+{
+ "id": "u4d3",
+ "unit": 4,
+ "delivery": 3,
+ "book": "Libro 2 · 4.3 · págs. 168–175",
+ "title": "En caso de apuro",
+ "summary": "Preguntar qué pasa, hablar de problemas, estar de acuerdo y expresar convencimiento; was doing... did, while, remember/remind, go y get.",
+ "icon": "🛋️",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "En caso de apuro...",
+   "intro": "Bárbara está en Nueva York. Ha ido a ver a su sicoterapeuta...",
+   "audio": "assets/Barbara%20visita%20al%20Dr%20Klein.mp4",
+   "lines": [
+    [
+     "Dr. Klein",
+     "How are you this week?"
+    ],
+    [
+     "Barbara",
+     "Terrible! I've had an awful week."
+    ],
+    [
+     "Dr. Klein",
+     "Do you want to talk about it?"
+    ],
+    [
+     "Barbara",
+     "Well, I don't know what's the matter with me. The other day I was taking a shower when the doorbell rang, and I answered the telephone."
+    ],
+    [
+     "Dr. Klein",
+     "Yes. And...?"
+    ],
+    [
+     "Barbara",
+     "And another time I was walking down the street when my boss came up to me, and I couldn't even remember his name!"
+    ],
+    [
+     "Dr. Klein",
+     "That's not the way to get a promotion, huh?"
+    ],
+    [
+     "Barbara",
+     "You're not kidding! And yesterday I was having dinner with a friend in a restaurant, and suddenly I got up and started clearing the table!"
+    ],
+    [
+     "Dr. Klein",
+     "I'm sure the waiter was pleased."
+    ],
+    [
+     "Barbara",
+     "That's not the point, Doctor! What's the matter with me?"
+    ],
+    [
+     "Dr. Klein",
+     "How long has this been going on?"
+    ],
+    [
+     "Barbara",
+     "Well, I was O.K. until I went to New Orleans to work on a jazz documentary. I was staying in a house with the film crew. Everything was going fine, then one night, while I was listening to some music, a terrible storm broke out. Then the lights went out, and the cameraman walked in, and I got really angry with him, I don't know why..."
+    ],
+    [
+     "Dr. Klein",
+     "This is most interesting. Does this cameraman remind you of your father in any way...? And the music, can you remember exactly which piece it was?"
+    ]
+   ],
+   "gist": "Barbara cuenta a su psicoterapeuta una semana desastrosa llena de despistes. Todo empezó en Nueva Orleans, la noche de la tormenta en que se enfadó con el camarógrafo. El Dr. Klein le pregunta si ese hombre le recuerda a su padre."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 4.3",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "shower",
+       "ducha"
+      ],
+      [
+       "doorbell",
+       "timbre"
+      ],
+      [
+       "promotion",
+       "promoción"
+      ],
+      [
+       "table",
+       "mesa"
+      ],
+      [
+       "waiter",
+       "camarero"
+      ],
+      [
+       "piece",
+       "trozo"
+      ],
+      "—",
+      [
+       "bath",
+       "baño"
+      ],
+      [
+       "bathtub",
+       "bañera"
+      ],
+      [
+       "soap",
+       "jabón"
+      ],
+      [
+       "shampoo",
+       "champú"
+      ],
+      [
+       "front door",
+       "puerta de entrada"
+      ],
+      [
+       "back door",
+       "puerta de detrás"
+      ],
+      [
+       "exit",
+       "salida"
+      ],
+      [
+       "entrance",
+       "entrada"
+      ],
+      [
+       "mistake",
+       "error"
+      ],
+      [
+       "raise, rise (G.-B.)",
+       "subida, aumento"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "awful",
+       "terrible"
+      ],
+      [
+       "pleased",
+       "contento/a"
+      ],
+      [
+       "terrible",
+       "terrible"
+      ],
+      [
+       "angry",
+       "enfadado/a"
+      ],
+      "—",
+      [
+       "furious",
+       "furioso"
+      ],
+      [
+       "clean",
+       "limpio/a"
+      ],
+      [
+       "dirty",
+       "sucio/a"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to take (a shower/bath)",
+       "tomar una ducha, un baño"
+      ],
+      [
+       "to ring (a doorbell)",
+       "tocar el timbre"
+      ],
+      [
+       "to answer",
+       "contestar"
+      ],
+      [
+       "to come up (to someone)",
+       "acercarse a, abordar"
+      ],
+      [
+       "to get up",
+       "levantarse"
+      ],
+      [
+       "to clear the table",
+       "quitar la mesa"
+      ],
+      [
+       "to go on",
+       "continuar"
+      ],
+      [
+       "to break out (a storm)",
+       "estallar (una tormenta)"
+      ],
+      [
+       "to go out (lights)",
+       "apagarse"
+      ],
+      [
+       "to remind (someone of something)",
+       "recordar algo a alguien"
+      ],
+      "—",
+      [
+       "to set the table",
+       "poner la mesa"
+      ],
+      [
+       "to wash",
+       "lavar, lavarse"
+      ],
+      [
+       "to pull",
+       "tirar"
+      ],
+      [
+       "to push",
+       "empujar"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "the other day",
+       "el otro día"
+      ],
+      [
+       "another time",
+       "otra vez"
+      ],
+      [
+       "even",
+       "incluso"
+      ],
+      [
+       "suddenly",
+       "de repente"
+      ],
+      [
+       "while",
+       "mientras"
+      ],
+      [
+       "in any way",
+       "en cierta manera"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Problemas, acuerdos y convencimiento",
+   "groups": [
+    {
+     "title": "1. Preguntar lo que pasa",
+     "items": [
+      [
+       "What's been happening?",
+       "¿Qué ha pasado?"
+      ],
+      [
+       "What's been going on?",
+       "¿Qué está pasando?"
+      ],
+      [
+       "What happened?",
+       "¿Qué pasó?"
+      ],
+      [
+       "What's up?",
+       "¿Qué hay?"
+      ]
+     ]
+    },
+    {
+     "title": "2. Preguntar cuáles son los problemas y hablar de ellos",
+     "items": [
+      [
+       "What's the matter?",
+       "¿Qué pasa?"
+      ],
+      [
+       "What's wrong?",
+       "¿Qué hay de malo?"
+      ],
+      [
+       "What's the matter / What's wrong with him / her?",
+       "¿Qué le pasa (a él, a ella)?"
+      ],
+      [
+       "Are you feeling O.K.?",
+       "¿Se encuentra bien?"
+      ],
+      [
+       "I've had an awful week",
+       "Tuve una semana horrible"
+      ],
+      [
+       "I feel terrible / lousy (fam.)",
+       "Me siento fatal"
+      ],
+      [
+       "I'm having a rough time",
+       "Estoy pasando una mala racha"
+      ]
+     ]
+    },
+    {
+     "title": "3. Estar de acuerdo con alguien",
+     "items": [
+      [
+       "You're not kidding! (fam.) You're not joking! (fam.)",
+       "¡Por supuesto! / ¡Claro!"
+      ],
+      [
+       "Absolutely!",
+       "¡Perfectamente!"
+      ],
+      [
+       "Definitely!",
+       "¡Sin duda alguna!"
+      ]
+     ]
+    },
+    {
+     "title": "4. Expresar su convencimiento",
+     "items": [
+      [
+       "I'm sure",
+       "Estoy seguro"
+      ],
+      [
+       "I'm positive",
+       "Estoy convencido"
+      ],
+      [
+       "I'm absolutely certain",
+       "Estoy perfectamente seguro"
+      ]
+     ]
+    },
+    {
+     "title": "5. Decir que alguien no le ha entendido",
+     "items": [
+      [
+       "That's not the point",
+       "No se trata de eso"
+      ],
+      [
+       "You've missed the point",
+       "No lo ha entendido"
+      ],
+      [
+       "That's got nothing to do with it",
+       "No tiene nada que ver con eso"
+      ],
+      [
+       "That's neither here nor there",
+       "No tiene nada que ver"
+      ],
+      [
+       "That's completely irrelevant",
+       "Está totalmente fuera de contexto"
+      ]
+     ]
+    },
+    {
+     "title": "6. Hablar del porvenir",
+     "items": [
+      [
+       "That's not the way to get a promotion",
+       "Ésta no es manera de obtener una promoción"
+      ],
+      [
+       "That's the way to become rich",
+       "Ésta es la manera de hacerse rico"
+      ],
+      [
+       "You're on the right track / wrong track",
+       "Estás en el buen camino/en el camino equivocado"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-was-doing",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"Was doing... did\"",
+   "listen": [],
+   "example": {
+    "q": "Take a shower. The phone rang",
+    "a": "I was taking a shower when the phone rang"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Walk down the street. My boss came up to me",
+     "a": [
+      "I was walking down the street when my boss came up to me"
+     ]
+    },
+    {
+     "q": "Check in. They announced my flight",
+     "a": [
+      "I was checking in when they announced my flight"
+     ]
+    },
+    {
+     "q": "Give a party. The police arrived",
+     "a": [
+      "I was giving a party when the police arrived"
+     ]
+    },
+    {
+     "q": "Work late at the office. My friend called",
+     "a": [
+      "I was working late at the office when my friend called"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 48.",
+   "mode": "text"
+  },
+  {
+   "id": "po-while",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"While\"",
+   "listen": [],
+   "example": {
+    "q": "We were listening to the radio. The phone rang",
+    "a": "While we were listening to the radio, the phone rang"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "They were listening to some music. I cooked the meal",
+     "a": [
+      "While they were listening to some music, I cooked the meal"
+     ]
+    },
+    {
+     "q": "You were sunbathing on the beach. I stayed at home and worked",
+     "a": [
+      "While you were sunbathing on the beach, I stayed at home and worked"
+     ]
+    },
+    {
+     "q": "You were sleeping. I left for San Diego",
+     "a": [
+      "While you were sleeping, I left for San Diego"
+     ]
+    },
+    {
+     "q": "You were taking a trip. I got the promotion",
+     "a": [
+      "While you were taking a trip, I got the promotion"
+     ]
+    },
+    {
+     "q": "He was taking a shower. I made a phone call",
+     "a": [
+      "While he was taking a shower, I made a phone call"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 25.",
+   "mode": "text"
+  },
+  {
+   "id": "po-remind",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"Remember / remind\"",
+   "listen": [],
+   "example": {
+    "q": "When I see you, I remember your brother",
+    "a": "You remind me of your brother"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "When I listen to that song, I remember you",
+     "a": [
+      "That song reminds me of you"
+     ]
+    },
+    {
+     "q": "When she meets him, she remembers her husband",
+     "a": [
+      "He reminds her of her husband"
+     ]
+    },
+    {
+     "q": "When they sit in that café, they remember Paris",
+     "a": [
+      "That café reminds them of Paris"
+     ]
+    },
+    {
+     "q": "When we see her, we remember Catherine",
+     "a": [
+      "She reminds us of Catherine"
+     ]
+    }
+   ],
+   "ref": null,
+   "mode": "text"
+  },
+  {
+   "id": "po-go",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "4. \"Go\"",
+   "text": "Escuche y repita las frases siguientes, para aprender distintos significados del verbo \"go\":",
+   "lines": [
+    "To go on. How long has this situation been going on?",
+    "To go away. I want to go away on vacation.",
+    "To go up to. I'll go up to that man and ask him the way.",
+    "To go out with. I'm going out with an interesting person tonight.",
+    "To go through. He's going through a very difficult time at the moment.",
+    "To go along with. His idea was great, so I went along with it."
+   ]
+  },
+  {
+   "id": "po-get",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "5. \"Get\"",
+   "text": "Escuche y repita estas frases para conocer otros significados del verbo \"get\":",
+   "lines": [
+    "To become. He's getting very thin.",
+    "To arrive. He gets home very late in the evenings.",
+    "To obtain. I'm getting my visa today.",
+    "To buy. Can you get me a coffee?",
+    "To receive. He gets a check from his father every month.",
+    "To catch. He got the nine o'clock train."
+   ]
+  },
+  {
+   "id": "po-entonacion",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "6. Preguntas y exclamaciones",
+   "text": "Escuche y repita. ¡Cuide la entonación!",
+   "lines": [
+    "How are you this week?",
+    "Do you want to talk about it?",
+    "You must be kidding!",
+    "That's not the point!",
+    "What's the matter?"
+   ]
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Forma física, salud mental",
+   "paragraphs": [
+    "En un país donde se va en coche a todas partes, el deporte ocupa un lugar especial. «To keep in shape» se ha convertido en el credo de los baby-boomers de la «ME generation»: al salir de la oficina la gente corre a gimnasios, piscinas y canchas, y los vídeos de gimnasia de Jane Fonda fueron un gran éxito. También la comida sana se puso de moda, hasta el punto de que la «junk food» ofrece ensaladas.",
+    "Después del «corpore sano», llega la mente: el psicólogo o «shrink» se ha vuelto una figura central de la América moderna, como muestran las películas de Woody Allen. Aun así, para mucha gente basta una cerveza fresca, un buen programa de televisión y una «T.V. dinner» para sentirse bien."
+   ],
+   "expressions": [
+    "to keep in shape",
+    "ME generation",
+    "junk food",
+    "head shrink",
+    "therapist",
+    "T.V. dinner",
+    "The times they are a-changin'"
+   ]
+  },
+  {
+   "id": "dtp-1",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Nº 1 · ¿A quién se dirigen?",
+   "instruction": "Escuche las frases grabadas y adivine a quién se dirigen. Luego, ponga el número correspondiente en cada foto del libro (pág. 174): A, un chico con un ordenador; B, un anciano con bastón; C, una mujer cenando; D, una niña con un tarro de mermelada; E, un bebé.",
+   "listening": true,
+   "graded": false,
+   "left": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "dtp-2",
+   "type": "quiz",
+   "section": "De todo un poco",
+   "title": "Nº 2 · ¿Es usted ambicioso?",
+   "instruction": "Haga la prueba.",
+   "graded": false,
+   "questions": [
+    {
+     "q": "You often dream you are...",
+     "options": [
+      "flying",
+      "going up a mountain",
+      "falling"
+     ]
+    },
+    {
+     "q": "You like to imagine you are...",
+     "options": [
+      "the president of your country",
+      "a pop star",
+      "you don't spend much time imagining things, you're too busy doing them"
+     ]
+    },
+    {
+     "q": "In a few years, you think you will be...",
+     "options": [
+      "doing the same job",
+      "doing your boss's job",
+      "living the life of a millionaire on an island in the Caribbean"
+     ]
+    },
+    {
+     "q": "Which of the following would make you feel happiest?",
+     "options": [
+      "a promotion",
+      "winning $2,000 in a horse race",
+      "going away on your summer vacation"
+     ]
+    },
+    {
+     "q": "You are...",
+     "options": [
+      "the first or only child in your family",
+      "the youngest child in your family",
+      "a middle child"
+     ]
+    },
+    {
+     "q": "Your favorite color is...",
+     "options": [
+      "green",
+      "blue",
+      "red"
+     ]
+    },
+    {
+     "q": "When you are on vacation, you...",
+     "options": [
+      "never think about your work",
+      "worry about what's happening at work during your absence",
+      "plan what you will do when you get back to work"
+     ]
+    },
+    {
+     "q": "In your opinion, the world would be a better place, if...",
+     "options": [
+      "people were friendlier",
+      "people worked harder",
+      "people knew what they wanted in life"
+     ]
+    }
+   ]
+  }
+ ]
+}

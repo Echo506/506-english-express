@@ -1,0 +1,722 @@
+{
+ "id": "u4d5",
+ "unit": 4,
+ "delivery": 5,
+ "book": "Libro 2 · 4.5 · págs. 184–191",
+ "title": "El 4 de Julio",
+ "summary": "Apreciar algo, felicitar por el aspecto, hablar del trabajo que otros han hecho para usted y pedir ayuda; would have done, have something done.",
+ "icon": "🎆",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "El 4 de Julio",
+   "intro": "Es el 4 de Julio. Jeff está dando una fiesta en su casa.",
+   "lines": [
+    [
+     "Pete",
+     "Isn't this a beautiful loft?"
+    ],
+    [
+     "Martha",
+     "Yes, it's an old warehouse. Jeff had it done up. It cost $600,000!"
+    ],
+    [
+     "Pete",
+     "Oh, yeah?"
+    ],
+    [
+     "Jackie",
+     "Hey, Martha. You look terrific. You've had your hair dyed!"
+    ],
+    [
+     "Martha",
+     "Yes. I had it done at Tilda's."
+    ],
+    [
+     "Jackie",
+     "It makes you look a lot younger. You don't look a day over 40."
+    ],
+    [
+     "Martha",
+     "Actually, I'm only 35."
+    ],
+    [
+     "Jackie",
+     "Oh, you don't say!..."
+    ],
+    null,
+    [
+     "Jeff",
+     "Hi, Barbara! You look terrific! That's a great dress you're wearing."
+    ],
+    [
+     "Barbara",
+     "Thanks."
+    ],
+    [
+     "Jeff",
+     "If you'd worn that dress on \"Thirty Minutes\" last week, our audience would have doubled!"
+    ],
+    [
+     "Barbara",
+     "Very funny."
+    ],
+    [
+     "Jeff",
+     "Um... What's the matter with you these days? Why are you in such a bad mood?"
+    ],
+    [
+     "Barbara",
+     "Oh, I don't know. I'm sorry, Jeff."
+    ],
+    [
+     "Jeff",
+     "Look. I'll get you a scotch. I'll be right back."
+    ],
+    [
+     "Nancy",
+     "Barbara! I haven't seen you in ages! How are you doing?"
+    ],
+    [
+     "Barbara",
+     "Fine, just fine. How are you?"
+    ],
+    [
+     "Nancy",
+     "Wonderful! We've just bought an $800,000 house in Maine. You should see it. Wait. I think I have some photos here. Look, here's the garage, but that's nothing compared to the inside. Here, this is the bathroom... isn't it fabulous?"
+    ],
+    [
+     "Barbara",
+     "... Uh-hu..."
+    ],
+    null,
+    [
+     "Jeff",
+     "Here's your scotch."
+    ],
+    [
+     "Barbara",
+     "Thanks... Jeff, rescue me!"
+    ],
+    [
+     "Jeff",
+     "Nancy, will you excuse Barbara a moment? There's someone who's looking for her."
+    ],
+    [
+     "Barbara",
+     "Thanks, Jeff."
+    ],
+    [
+     "Jeff",
+     "Here's someone who's been looking for you. I think you two already know each other."
+    ],
+    [
+     "Tom",
+     "Hi, Barbara. Good to see you again."
+    ],
+    [
+     "Barbara",
+     "Tom! What are you doing here?"
+    ],
+    [
+     "Martha",
+     "Come on, everyone! Let's go up on the roof. The fireworks are starting."
+    ],
+    [
+     "Barbara",
+     "Oh, no. I hate fireworks. They remind me of..."
+    ],
+    [
+     "Tom",
+     "Storms?"
+    ],
+    [
+     "Barbara",
+     "That's right."
+    ],
+    [
+     "Tom",
+     "Well, what do you suggest?"
+    ],
+    [
+     "Barbara",
+     "I know of a nice little jazz bar round the corner..."
+    ]
+   ],
+   "gist": "En la fiesta del 4 de Julio en el loft de Jeff, los invitados presumen de casas y peinados. Barbara está de mal humor hasta que Jeff la rescata de Nancy y le presenta a alguien que la buscaba: Tom. Como a ella no le gustan los fuegos artificiales, se van juntos a un pequeño bar de jazz."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 4.5",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "loft",
+       "loft (taller de artista)"
+      ],
+      [
+       "warehouse",
+       "almacén"
+      ],
+      [
+       "hair",
+       "pelo"
+      ],
+      [
+       "inside",
+       "interior"
+      ],
+      [
+       "roof",
+       "tejado"
+      ],
+      [
+       "fireworks",
+       "fuegos artificiales"
+      ],
+      "—",
+      [
+       "outside",
+       "exterior"
+      ],
+      [
+       "garden",
+       "jardín"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "terrific",
+       "tremendo"
+      ],
+      [
+       "fabulous",
+       "fabuloso"
+      ],
+      [
+       "terrible, horrible",
+       "horrible"
+      ],
+      "—",
+      [
+       "fat",
+       "gordo/a"
+      ],
+      [
+       "thin",
+       "delgado/a"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to do up",
+       "renovar"
+      ],
+      [
+       "to cost",
+       "costar"
+      ],
+      [
+       "to have something done up",
+       "hacer, renovar algo"
+      ],
+      [
+       "to look",
+       "parecer"
+      ],
+      [
+       "to wear (wore, worn)",
+       "llevar puesto"
+      ],
+      [
+       "to dye (hair/clothes)",
+       "teñir (el pelo, la ropa)"
+      ],
+      [
+       "to double",
+       "doblar, aumentar"
+      ],
+      [
+       "to be right back",
+       "volver en seguida"
+      ],
+      [
+       "to start",
+       "empezar"
+      ],
+      "—",
+      [
+       "to triple",
+       "triplicar"
+      ],
+      [
+       "to quadruple",
+       "cuadruplicar"
+      ],
+      [
+       "to save",
+       "salvar"
+      ],
+      [
+       "to finish",
+       "acabar, terminar"
+      ],
+      [
+       "to end",
+       "finalizar"
+      ],
+      [
+       "to close",
+       "cerrar"
+      ],
+      [
+       "to open",
+       "abrir"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "he had it done up",
+       "lo hizo renovar"
+      ],
+      [
+       "at Tilda's *",
+       "en la peluquería de Tilda"
+      ],
+      [
+       "you don't look a day over 40",
+       "no aparentas más de 40"
+      ],
+      [
+       "you don't say!",
+       "¿de verdad?"
+      ],
+      [
+       "I'll be right back",
+       "vuelvo en seguida"
+      ],
+      [
+       "that's nothing compared to",
+       "no es nada comparado con..."
+      ],
+      [
+       "to be in a good/bad mood",
+       "estar de buen humor/de mal humor"
+      ],
+      [
+       "each other",
+       "el uno al otro"
+      ],
+      [
+       "round the corner",
+       "a la esquina de la calle"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Apreciar, felicitar y pedir ayuda",
+   "groups": [
+    {
+     "title": "1. Decir que se aprecia algo",
+     "items": [
+      [
+       "Isn't this a beautiful / wonderful / fabulous place?",
+       "¿No es éste un sitio bonito / maravilloso / fabuloso?"
+      ],
+      [
+       "What a great place!",
+       "¡Qué sitio tan bonito!"
+      ]
+     ]
+    },
+    {
+     "title": "2. Felicitar a alguien por su aspecto",
+     "items": [
+      [
+       "You look terrific!",
+       "Tienes un aspecto fantástico"
+      ],
+      [
+       "That dress really suits you",
+       "Este vestido te queda realmente muy bien"
+      ],
+      [
+       "That suit looks great on you",
+       "Este traje te queda de maravilla"
+      ],
+      [
+       "It does wonders for you",
+       "Hace maravillas (contigo)"
+      ]
+     ]
+    },
+    {
+     "title": "3. Hablar del trabajo que otros han realizado para usted",
+     "items": [
+      [
+       "I had my hair cut",
+       "Fui a cortarme el pelo"
+      ],
+      [
+       "They had the house repainted",
+       "Han hecho pintar la casa otra vez"
+      ],
+      [
+       "He had his car fixed",
+       "Le arreglaron el coche"
+      ],
+      [
+       "She had her apartment renovated",
+       "Le renovaron el apartamento"
+      ]
+     ]
+    },
+    {
+     "title": "4. Hacer preguntas cuando se espera una respuesta positiva",
+     "items": [
+      [
+       "Isn't this a beautiful place?",
+       "¿No es un lugar bonito?"
+      ],
+      [
+       "Didn't you go there last year?",
+       "¿No fueron / fue allí el año pasado?"
+      ],
+      [
+       "Haven't you got two cars?",
+       "¿No tiene usted dos coches?"
+      ],
+      [
+       "Doesn't she work at Telepress?",
+       "¿No trabaja (ella) en Telepress?"
+      ]
+     ]
+    },
+    {
+     "title": "5. Pedir ayuda",
+     "items": [
+      [
+       "Rescue me!",
+       "¡Sálvenme!"
+      ],
+      [
+       "Help!",
+       "¡Socorro!"
+      ],
+      [
+       "Save me!",
+       "¡Sálveme!"
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    "\"At X's\" se emplea para «en casa de»: \"at Mary's\" = en casa de Mary; \"at the Smiths'\" = en casa de los Smith; pero también significa en el comercio de..., como en el diálogo."
+   ]
+  },
+  {
+   "id": "po-would-have",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"Would have done\"",
+   "listen": [],
+   "example": {
+    "q": "I didn't watch television, so I didn't see the news",
+    "a": "If I'd watched television, I'd have seen the news"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "The weather wasn't good, so we didn't go to the beach",
+     "a": [
+      "If the weather had been good, we would have gone to the beach",
+      "If the weather had been good, we'd have gone to the beach"
+     ]
+    },
+    {
+     "q": "The president didn't win the election, so he didn't cut taxes",
+     "a": [
+      "If the president had won the election, he would have cut taxes",
+      "If the president had won the election, he'd have cut taxes"
+     ]
+    },
+    {
+     "q": "The train didn't leave on time, so we didn't arrive on time",
+     "a": [
+      "If the train had left on time, we would have arrived on time",
+      "If the train had left on time, we'd have arrived on time"
+     ]
+    },
+    {
+     "q": "They didn't have enough money, so they didn't buy a bigger house",
+     "a": [
+      "If they had had enough money, they would have bought a bigger house",
+      "If they had had enough money, they'd have bought a bigger house",
+      "If they'd had enough money, they'd have bought a bigger house",
+      "If they'd had enough money, they would have bought a bigger house"
+     ]
+    },
+    {
+     "q": "I didn't phone them, so they didn't meet me at the airport",
+     "a": [
+      "If I had phoned them, they would have met me at the airport",
+      "If I'd phoned them, they'd have met me at the airport",
+      "If I had phoned them, they'd have met me at the airport",
+      "If I'd phoned them, they would have met me at the airport"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 52.",
+   "mode": "text"
+  },
+  {
+   "id": "po-wouldnt-have",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"Wouldn't have done\"",
+   "listen": [],
+   "example": {
+    "q": "I went to the bar, and saw him",
+    "a": "If I hadn't gone to the bar, I wouldn't have seen him"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I drank a lot of whiskey, and felt terrible this morning",
+     "a": [
+      "If I hadn't drunk a lot of whiskey, I wouldn't have felt terrible this morning"
+     ]
+    },
+    {
+     "q": "I spoke good English, so I got the new job",
+     "a": [
+      "If I hadn't spoken good English, I wouldn't have got the new job",
+      "If I hadn't spoken good English, I wouldn't have gotten the new job"
+     ]
+    },
+    {
+     "q": "I spent two years in the U.S., so I learned to speak American",
+     "a": [
+      "If I hadn't spent two years in the U.S., I wouldn't have learned to speak American",
+      "If I hadn't spent two years in the US, I wouldn't have learned to speak American"
+     ]
+    },
+    {
+     "q": "He sold his apartment at a very good price, so he made a lot of money",
+     "a": [
+      "If he hadn't sold his apartment at a very good price, he wouldn't have made a lot of money"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 52.",
+   "mode": "text"
+  },
+  {
+   "id": "po-have-done",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"To have something done\"",
+   "listen": [],
+   "example": {
+    "q": "The car wouldn't start. Repair",
+    "a": "I had my car repaired"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "The electricity didn't work. Fix",
+     "a": [
+      "I had the electricity fixed"
+     ]
+    },
+    {
+     "q": "I didn't like the color of the living room. Paint",
+     "a": [
+      "I had the living room painted"
+     ]
+    },
+    {
+     "q": "I didn't like the way the apartment was decorated. Redecorate",
+     "a": [
+      "I had the apartment redecorated"
+     ]
+    },
+    {
+     "q": "The warehouse was in terrible condition when I bought it. Do up",
+     "a": [
+      "I had the warehouse done up",
+      "I had it done up"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 60.",
+   "mode": "text"
+  },
+  {
+   "id": "po-pronunciacion",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "4. Pronunciación",
+   "text": "Escuche y repita. ¡Cuide la pronunciación, por supuesto!",
+   "lines": [
+    "There are 333 theaters in the center of the city.",
+    "How many houses has Howard got?",
+    "When I live in the country, I leave my problems in the city."
+   ]
+  },
+  {
+   "id": "po-house",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"An $800,000 house\"",
+   "listen": [],
+   "example": {
+    "q": "I bought a house for $800,000",
+    "a": "I bought an $800,000 house"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I bought a dress for $50",
+     "a": [
+      "I bought a $50 dress",
+      "I bought a fifty-dollar dress"
+     ]
+    },
+    {
+     "q": "He has a car with two doors",
+     "a": [
+      "He has a two-door car",
+      "He has a two door car"
+     ]
+    },
+    {
+     "q": "She lives in an apartment that has five rooms",
+     "a": [
+      "She lives in a five-room apartment",
+      "She lives in a five room apartment"
+     ]
+    },
+    {
+     "q": "They've got a van with eight seats",
+     "a": [
+      "They've got an eight-seat van",
+      "They've got an eight seat van",
+      "They've got an eight-seater van"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 18.",
+   "mode": "text"
+  },
+  {
+   "id": "po-entonacion",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "6. Entonación",
+   "text": "Escuche y repita. ¡Cuide mucho la entonación!",
+   "lines": [
+    "Isn't it fabulous?",
+    "You look terrific!",
+    "Isn't this a beautiful place?",
+    "Rescue me!",
+    "I know a little jazz bar round the corner.",
+    "Is this really the end?",
+    "Wow!"
+   ]
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Fiestas",
+   "paragraphs": [
+    "Además de Navidad y fin de año, el calendario americano tiene muchas fiestas: San Valentín (14 de febrero), con tarjetas llenas de corazones; San Patricio, cuando en Boston o Chicago todos se descubren orígenes irlandeses y se sirve cerveza verde; y el 4 de Julio, la fiesta nacional, con desfiles, banderas, fuegos artificiales y barbacoas. El Labor Day, el primer lunes de septiembre, marca el final del verano.",
+    "El 31 de octubre es Halloween: se vacía una calabaza con una vela dentro y los niños, disfrazados de pequeños monstruos, piden «trick or treat» de puerta en puerta; los adultos también se disfrazan. Por último, Thanksgiving, heredado de los «Pilgrims», reúne a toda la familia alrededor de un pavo asado: para el libro, la más noble de las fiestas americanas."
+   ],
+   "expressions": [
+    "Valentine's Day",
+    "St. Patrick's Day",
+    "Fourth of July",
+    "Labor Day",
+    "Halloween",
+    "trick or treat",
+    "Thanksgiving",
+    "Pilgrims"
+   ]
+  },
+  {
+   "id": "dtp-voces",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Imitaciones",
+   "instruction": "Escuche en la grabación las imitaciones de algunas personalidades. ¿Sabe quiénes son? Intente unir voz y foto (pág. 190 del libro).",
+   "listening": true,
+   "graded": false,
+   "left": [
+    "Hedy Lamarr",
+    "Mae West",
+    "J.F. Kennedy",
+    "Frank Capra",
+    "Marilyn Monroe",
+    "Charlie Chaplin"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "id": "maneras",
+   "type": "idioms",
+   "section": "Maneras de hablar",
+   "title": "Maneras de hablar",
+   "items": [
+    [
+     "To make a splash",
+     "(salpicar)",
+     "Impresionar"
+    ],
+    [
+     "To pull strings",
+     "(tirar de las cuerdas)",
+     "Tirar de los hilos"
+    ],
+    [
+     "To paint the town red",
+     "(pintar la ciudad de rojo)",
+     "Divertirse, pasárselo a lo grande"
+    ],
+    [
+     "Tongue-in-cheek",
+     "(con la lengua en la mejilla)",
+     "Hablar en broma"
+    ]
+   ]
+  }
+ ]
+}

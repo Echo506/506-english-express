@@ -1,0 +1,772 @@
+{
+ "id": "u4d1",
+ "unit": 4,
+ "delivery": 1,
+ "book": "Libro 2 · 4.1 · págs. 152–159",
+ "title": "Mensajes telefónicos",
+ "summary": "Pedir a alguien que haga algo, dar consejos, expresar la duda y dejar mensajes; el estilo indirecto, have just done, when, for/since y should.",
+ "icon": "📞",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "Mensajes telefónicos",
+   "intro": "Tom está otra vez en casa. Está escuchando los mensajes en el contestador.",
+   "audio": "assets/Mensajes%20Telefonicos.mp4",
+   "lines": [
+    [
+     "Man",
+     "Hi, Tom. This is Bernie. I'm going away for two weeks, and I'll call you when I get back. Bye."
+    ],
+    [
+     "Woman",
+     "Hi, Tom. This is Sherry. John and I are giving a barbecue on Saturday. You must come. All the guests are bringing a bottle and something to eat. Can you bring the potato salad? Call me back and confirm. See you soon!"
+    ],
+    [
+     "Tom",
+     "Boy! I'm glad I missed that!"
+    ],
+    [
+     "Jane",
+     "Hello, Tom. Jane here. It's Friday afternoon. I suppose you're not back yet. I hope you had a good time in New Orleans. Give me a call soon. Bye."
+    ],
+    [
+     "Man",
+     "Hello. Um... this is Michael Cannon... um. Oh God! I hate these machines."
+    ],
+    [
+     "Frenchman",
+     "Hello. I am a friend of Marie-Thérèse. She said I could telephone you. I have just arrived at the Greyhound bus station in Los Angeles. Er... Marie-Thérèse said that you had a beautiful big house, and er... maybe I could stay with you..."
+    ],
+    [
+     "Tom",
+     "Who the hell is Marie-Thérèse!?"
+    ],
+    [
+     "Jane",
+     "Hello, Tom, this is Jane again. Where are you? It seems that you really like New Orleans! Bye."
+    ],
+    [
+     "Tom's mother",
+     "Hello, Tom. Are you there?... No, I guess not. Annie has just called me: she's been seeing Ronnie for the last two weeks. Isn't that wonderful? I hope they stay together. You should call her sometime: she says she never hears from you and she is your sister, after all. Your father's fine, but he's been overworking as usual. Well, Tom, that's the news. I hope you're eating properly. Take care!"
+    ],
+    [
+     "Tom",
+     "Yes, Mom!"
+    ],
+    [
+     "Jane",
+     "Hello, Tom. This is Jane yet again. I'm going out and I don't have an answering machine!"
+    ],
+    [
+     "Tom",
+     "Oh-oh."
+    ]
+   ],
+   "gist": "Tom escucha su contestador: una invitación a una barbacoa, varias llamadas de Jane que no lo encuentra, un francés desconocido que quiere quedarse en su casa y un mensaje de su madre con noticias de la familia y el consejo de que llame a su hermana."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 4.1",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "barbecue",
+       "barbacoa"
+      ],
+      [
+       "guest",
+       "invitado(a)"
+      ],
+      [
+       "bottle",
+       "botella"
+      ],
+      [
+       "potato salad",
+       "ensalada de patatas"
+      ],
+      [
+       "machine",
+       "máquina"
+      ],
+      [
+       "bus station",
+       "estación de autobuses"
+      ],
+      [
+       "sister",
+       "hermana"
+      ],
+      "—",
+      [
+       "party",
+       "fiesta"
+      ],
+      [
+       "host/hostess",
+       "anfitrión(a)"
+      ],
+      [
+       "glass",
+       "vaso"
+      ],
+      [
+       "plate",
+       "plato"
+      ],
+      [
+       "knife",
+       "cuchillo"
+      ],
+      [
+       "fork",
+       "tenedor"
+      ],
+      [
+       "spoon",
+       "cuchara"
+      ],
+      [
+       "brother",
+       "hermano"
+      ],
+      [
+       "son",
+       "hijo"
+      ],
+      [
+       "daughter",
+       "hija"
+      ],
+      [
+       "uncle",
+       "tío"
+      ],
+      [
+       "aunt",
+       "tía"
+      ],
+      [
+       "cousin",
+       "primo(a)"
+      ],
+      [
+       "grandfather",
+       "abuelo"
+      ],
+      [
+       "grandmother",
+       "abuela"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to go away",
+       "marcharse"
+      ],
+      [
+       "to get back",
+       "regresar"
+      ],
+      [
+       "to give a barbecue",
+       "organizar una barbacoa"
+      ],
+      [
+       "to bring",
+       "traer"
+      ],
+      [
+       "to confirm",
+       "confirmar"
+      ],
+      [
+       "to miss",
+       "perderse (algo)"
+      ],
+      [
+       "to suppose",
+       "suponer"
+      ],
+      [
+       "to have a good time",
+       "pasárselo bien"
+      ],
+      [
+       "to give a call",
+       "dar una llamada"
+      ],
+      [
+       "to hate",
+       "odiar"
+      ],
+      [
+       "to seem",
+       "parecer"
+      ],
+      [
+       "to hear from",
+       "tener noticias de"
+      ],
+      [
+       "to overwork",
+       "trabajar demasiado"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "see you soon!",
+       "¡Hasta pronto!"
+      ],
+      [
+       "boy!",
+       "¡Vaya!"
+      ],
+      [
+       "it seems that",
+       "parece que"
+      ],
+      [
+       "as usual",
+       "como siempre"
+      ],
+      [
+       "after all",
+       "después de todo"
+      ],
+      [
+       "that's the news",
+       "es ésa la noticia"
+      ],
+      [
+       "properly",
+       "correctamente"
+      ],
+      [
+       "yet again",
+       "una vez más"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Pedir, aconsejar, dudar y dejar mensajes",
+   "groups": [
+    {
+     "title": "1. Pedir a alguien que haga algo",
+     "items": [
+      [
+       "Can you bring the potato salad?",
+       "¿Puedes traer la ensalada de patatas?"
+      ],
+      [
+       "Could you open the wine?",
+       "¿Podría abrir el vino?"
+      ],
+      [
+       "Do you think you could put on a record?",
+       "¿Cree que podría poner un disco?"
+      ],
+      [
+       "Will you get me a drink?",
+       "¿Quiere traerme algo de beber?"
+      ]
+     ]
+    },
+    {
+     "title": "2. Expresar su satisfacción",
+     "items": [
+      [
+       "I'm glad that..., I'm pleased that..., I'm happy that...",
+       "Estoy contento / feliz que..."
+      ]
+     ]
+    },
+    {
+     "title": "3. Dar consejos",
+     "items": [
+      [
+       "You should (call her)",
+       "Deberías (llamarla)"
+      ],
+      [
+       "You ought to... (G.B.)",
+       "Debería..."
+      ],
+      [
+       "You'd better...",
+       "Más le valdría..."
+      ],
+      [
+       "If I were you, I'd...",
+       "Si fuera usted, yo..."
+      ]
+     ]
+    },
+    {
+     "title": "4. Expresar la duda",
+     "items": [
+      [
+       "I suppose (you're not back yet)",
+       "Supongo (que no has vuelto todavía)"
+      ],
+      [
+       "I guess...",
+       "Pienso..."
+      ],
+      [
+       "I reckon...",
+       "Creo..."
+      ],
+      [
+       "It seems that (you really like New Orleans)",
+       "Parece que (de verdad le gusta Nueva Orleans)"
+      ],
+      [
+       "You seem to like...",
+       "Parece que te gusta..."
+      ],
+      [
+       "She seems very friendly",
+       "Parece muy simpática"
+      ]
+     ]
+    },
+    {
+     "title": "5. Decir adiós (familiarmente)",
+     "items": [
+      [
+       "Bye",
+       "Adiós"
+      ],
+      [
+       "See you soon",
+       "Hasta pronto"
+      ],
+      [
+       "See you later",
+       "Hasta luego"
+      ],
+      [
+       "Take care",
+       "Cuídate"
+      ]
+     ]
+    },
+    {
+     "title": "6. Dejar mensajes",
+     "items": [
+      [
+       "I'll call you when I get back",
+       "Te llamaré cuando vuelva"
+      ],
+      [
+       "Can you call me when you get back?",
+       "¿Puedes llamarme cuando vuelvas?"
+      ],
+      [
+       "Please call me back and confirm",
+       "Haga el favor de llamar para confirmar"
+      ],
+      [
+       "I'll call you back to fix the time and place",
+       "Te volveré a llamar para fijar la hora y el lugar"
+      ],
+      [
+       "Give me a ring soon",
+       "Llámame pronto"
+      ],
+      [
+       "I'm just calling about...",
+       "Sólo llamaba para..."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-say-that",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"To say that...\"",
+   "listen": [],
+   "example": {
+    "q": "\"I love L.A.\", Jane said",
+    "a": "She said that she loved L.A."
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "\"People have lots of barbecues\", Jane said",
+     "a": [
+      "She said that people had lots of barbecues",
+      "She said people had lots of barbecues"
+     ]
+    },
+    {
+     "q": "\"People are very nice\", Jane said",
+     "a": [
+      "She said that people were very nice",
+      "She said people were very nice"
+     ]
+    },
+    {
+     "q": "\"They work quite hard\", Jane said",
+     "a": [
+      "She said that they worked quite hard",
+      "She said they worked quite hard"
+     ]
+    },
+    {
+     "q": "\"I don't like the pollution\", Jane said",
+     "a": [
+      "She said that she didn't like the pollution",
+      "She said she didn't like the pollution"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 58.",
+   "mode": "text"
+  },
+  {
+   "id": "po-could-would",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"To say... + could / would\"",
+   "listen": [],
+   "example": {
+    "q": "Pat says she can come at 9 o'clock",
+    "a": "Pat said she could come at 9 o'clock"
+   },
+   "instruction": "Haga ahora frases, utilizando \"could\" y \"would\", como en los ejemplos:",
+   "items": [
+    {
+     "q": "Joe says he will visit me in London",
+     "a": [
+      "Joe said he would visit me in London"
+     ]
+    },
+    {
+     "q": "The boys say they can swim",
+     "a": [
+      "The boys said they could swim"
+     ]
+    },
+    {
+     "q": "My parents say they'll come to New York",
+     "a": [
+      "My parents said they would come to New York"
+     ]
+    },
+    {
+     "q": "They say they can't possibly take her by car",
+     "a": [
+      "They said they couldn't possibly take her by car"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 58.",
+   "mode": "text"
+  },
+  {
+   "id": "po-just-done",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"To have just done something\"",
+   "listen": [],
+   "example": {
+    "q": "I arrived at the bus station a few moments ago",
+    "a": "I've just arrived at the bus station"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I called your office a few moments ago",
+     "a": [
+      "I've just called your office"
+     ]
+    },
+    {
+     "q": "Your sister was here a few moments ago",
+     "a": [
+      "Your sister has just been here",
+      "Your sister's just been here"
+     ]
+    },
+    {
+     "q": "The taxi left a few moments ago",
+     "a": [
+      "The taxi has just left",
+      "The taxi's just left"
+     ]
+    },
+    {
+     "q": "They went to the station a few moments ago",
+     "a": [
+      "They've just gone to the station"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 47.",
+   "mode": "text"
+  },
+  {
+   "id": "po-when",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"When\"",
+   "listen": [],
+   "example": {
+    "q": "I'm going to London in February. I'll see you then",
+    "a": "I'll see you when I go to London"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "My boss will know his schedule soon. He'll call you then",
+     "a": [
+      "He'll call you when he knows his schedule"
+     ]
+    },
+    {
+     "q": "You're going away. They'll miss you then",
+     "a": [
+      "They'll miss you when you go away"
+     ]
+    },
+    {
+     "q": "She'll be hungry. She'll eat then",
+     "a": [
+      "She'll eat when she's hungry",
+      "She'll eat when she is hungry"
+     ]
+    },
+    {
+     "q": "I'm going to Athens. I'll see the Parthenon then",
+     "a": [
+      "I'll see the Parthenon when I go to Athens"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 9.",
+   "mode": "text"
+  },
+  {
+   "id": "po-for-since",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"For / since\"",
+   "listen": [],
+   "example": {
+    "q": "She's watching television now. She started watching television three hours ago",
+    "a": "She's been watching television for three hours"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos:",
+   "items": [
+    {
+     "q": "He's listening to the radio now. He started listening to the radio at 6 o'clock",
+     "a": [
+      "He has been listening to the radio since 6 o'clock",
+      "He's been listening to the radio since 6 o'clock",
+      "He has been listening to the radio since six o'clock",
+      "He's been listening to the radio since six o'clock"
+     ]
+    },
+    {
+     "q": "It's raining now. It started raining at 12 o'clock",
+     "a": [
+      "It has been raining since 12 o'clock",
+      "It's been raining since 12 o'clock",
+      "It has been raining since twelve o'clock",
+      "It's been raining since twelve o'clock"
+     ]
+    },
+    {
+     "q": "It's snowing now. It started snowing two days ago",
+     "a": [
+      "It has been snowing for two days",
+      "It's been snowing for two days"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 23.",
+   "mode": "text"
+  },
+  {
+   "id": "po-should",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. \"Should\"",
+   "listen": [],
+   "example": {
+    "q": "Are you ill? Then go to the doctor",
+    "a": "You should go to the doctor"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Are you tired? Then take a vacation",
+     "a": [
+      "You should take a vacation"
+     ]
+    },
+    {
+     "q": "Are you bored? Then go out and meet new people",
+     "a": [
+      "You should go out and meet new people"
+     ]
+    },
+    {
+     "q": "Are you fat? Then start playing tennis",
+     "a": [
+      "You should start playing tennis"
+     ]
+    },
+    {
+     "q": "Don't you like L.A.? Then move to New York",
+     "a": [
+      "You should move to New York"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 55.",
+   "mode": "text"
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Barbacoas, fiestas, cócteles",
+   "paragraphs": [
+    "Cuando se derrite la última nieve, llega la temporada de los «cook outs»: familias y vecinos se reúnen alrededor de la parrilla para asar hamburguesas, hot dogs y pollo con «barbecue sauce», servidos con mostaza, ketchup, «relish» y «buns», con refrescos y cerveza bien fría. El ambiente es sencillo, informal y muy «American Style».",
+    "Los adultos también salen entre semana: los «cocktail parties» de los viernes («Thank God it's Friday») y las «wine and cheese parties», con «dips» para mojar verduras. Las mejores fiestas se hacen en casas con jardín, la cerveza sale de un pequeño barril («keg») y los invitados, en vaqueros y zapatillas, suelen pasar de una fiesta a otra."
+   ],
+   "expressions": [
+    "cook out",
+    "barbecue sauce",
+    "relish",
+    "buns",
+    "Thank God it's Friday",
+    "wine and cheese party",
+    "dips",
+    "keg",
+    "sneakers"
+   ]
+  },
+  {
+   "id": "dtp-1",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Nº 1 · Voces y expresiones",
+   "instruction": "Observe con atención las fotos del libro (pág. 158) y haga corresponder las voces con las expresiones.",
+   "listening": true,
+   "graded": false,
+   "left": [
+    "Surprised",
+    "Happy",
+    "Sad",
+    "Afraid",
+    "Seductive"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "dtp-2",
+   "type": "quiz",
+   "section": "De todo un poco",
+   "title": "Nº 2 · Hollywood Trivial Quiz",
+   "instruction": "Pon a prueba lo que sabes de Hollywood.",
+   "graded": false,
+   "questions": [
+    {
+     "q": "In Casablanca, Humphrey Bogart said the following words to the pianist in the bar:",
+     "options": [
+      "\"Play it again, Sam.\"",
+      "\"You played it for her, you can play it for me... Play it.\"",
+      "\"Why don't you play As Time Goes By?\""
+     ]
+    },
+    {
+     "q": "Which famous child actress went into politics in the state of California?",
+     "options": [
+      "Mary Pickford",
+      "Nancy Reagan",
+      "Shirley Temple"
+     ]
+    },
+    {
+     "q": "Which actor had to leave Hollywood in the 1950s because of his left wing political views?",
+     "options": [
+      "Errol Flynn",
+      "Frank Sinatra",
+      "Charlie Chaplin"
+     ]
+    },
+    {
+     "q": "Which of the following actors never played Dracula?",
+     "options": [
+      "Christopher Lee",
+      "Bela Lugosi",
+      "Boris Karloff"
+     ]
+    },
+    {
+     "q": "Which actress was married eight times, twice to the same man?",
+     "options": [
+      "Bette Davis",
+      "Marilyn Monroe",
+      "Elizabeth Taylor"
+     ]
+    },
+    {
+     "q": "Which actress played Scarlett O'Hara in Gone With the Wind?",
+     "options": [
+      "Margaret Mitchell",
+      "Vivien Leigh",
+      "Elizabeth Taylor"
+     ]
+    },
+    {
+     "q": "Only one of the following actors never played James Bond. Can you name him?",
+     "options": [
+      "David Niven",
+      "Sean Connery",
+      "Roger Moore",
+      "Peter Sellers",
+      "Cary Grant"
+     ]
+    },
+    {
+     "q": "The sign on the Hollywood Hills originally said:",
+     "options": [
+      "Hollywood Park",
+      "Hollywood Land",
+      "Hollywood Farm"
+     ]
+    }
+   ]
+  }
+ ]
+}

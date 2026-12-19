@@ -48,14 +48,15 @@ export const UNITS = [
   {
     number: 4,
     title: "Situaciones reales y cultura",
-    book: "Libro 2",
+    book: "Libro 2 · págs. 152–196",
     color: "amber",
     lessons: [
-      { id: "u4d1", title: "Mensajes telefónicos", icon: "📞" },
-      { id: "u4d2", title: "Una agencia de viajes", icon: "🧳" },
-      { id: "u4d3", title: "En caso de apuro", icon: "🛋️" },
-      { id: "u4d4", title: "En la autopista", icon: "🚗" },
-      { id: "u4d5", title: "El 4 de Julio", icon: "🎆" },
+      { id: "u4d1", title: "Mensajes telefónicos", icon: "📞", activities: 12, engine: true },
+      { id: "u4d2", title: "Una agencia de viajes", icon: "🧳", activities: 12, engine: true },
+      { id: "u4d3", title: "En caso de apuro", icon: "🛋️", activities: 12, engine: true },
+      { id: "u4d4", title: "En la autopista", icon: "🚗", activities: 12, engine: true },
+      { id: "u4d5", title: "El 4 de Julio", icon: "🎆", activities: 12, engine: true },
+      { id: "u4r", title: "Repaso de la Unidad 4", icon: "🏆", activities: 18, engine: true, review: true },
     ],
   },
 ];

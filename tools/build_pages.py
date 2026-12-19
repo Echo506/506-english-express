@@ -44,6 +44,7 @@ page("pages/units.html", "Curso", "Las cuatro unidades y sus entregas en el orde
 page("pages/progress.html", "Mi progreso", "Tu nivel, tu XP y tus avatares.", "progress")
 page("pages/unit-2.html", "Unidad 2 · Viajes y situaciones sociales", "Unidad 2: hotel, negocios, restaurante, compras y ocio en California.", "unit", ' data-unit="2"')
 page("pages/unit-3.html", "Unidad 3 · Experiencias y comunicación", "Unidad 3: teléfono, biografías, Nueva Orleans, jazz y aeropuertos.", "unit", ' data-unit="3"')
+page("pages/unit-4.html", "Unidad 4 · Situaciones reales y cultura", "Unidad 4: mensajes, viajes, terapia, la autopista y el 4 de Julio.", "unit", ' data-unit="4"')
 page("pages/unit-1.html", "Unidad 1 · Contactos y comunicación", "Unidad 1: saludos, presentaciones, trabajo, direcciones, teléfono y entrevistas.", "unit", ' data-unit="1"')
 
 LESSONS = [
@@ -65,6 +66,12 @@ LESSONS = [
     ("u3d4", "pages/unit-3-delivery-4.html", "The Blue Lagoon"),
     ("u3d5", "pages/unit-3-delivery-5.html", "En el aeropuerto"),
     ("u3r", "pages/unit-3-review.html", "Repaso de la Unidad 3"),
+    ("u4d1", "pages/unit-4-delivery-1.html", "Mensajes telefónicos"),
+    ("u4d2", "pages/unit-4-delivery-2.html", "Una agencia de viajes"),
+    ("u4d3", "pages/unit-4-delivery-3.html", "En caso de apuro"),
+    ("u4d4", "pages/unit-4-delivery-4.html", "En la autopista"),
+    ("u4d5", "pages/unit-4-delivery-5.html", "El 4 de Julio"),
+    ("u4r", "pages/unit-4-review.html", "Repaso de la Unidad 4"),
 ]
 for lesson_id, path, title in LESSONS:
     page(path, title, f"Unidad {lesson_id[1]} · {title}. Ejercicios del libro con corrección automática.", "lesson", f' data-lesson="{lesson_id}"')

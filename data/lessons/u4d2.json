@@ -1,0 +1,738 @@
+{
+ "id": "u4d2",
+ "unit": 4,
+ "delivery": 2,
+ "book": "Libro 2 · 4.2 · págs. 160–167",
+ "title": "Una agencia de viajes",
+ "summary": "Preguntar preferencias, describir lo que se ofrece, hablar de precios y de una sucesión de hechos; el condicional real, after/afterwards, get y will be able to.",
+ "icon": "🧳",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "Una agencia de viajes",
+   "intro": "Jane está en una agencia de viajes de Los Ángeles. Quiere visitar los Estados Unidos pero no sabe por dónde empezar.",
+   "audio": "assets/Una%20agencia%20de%20viajes.mp4",
+   "lines": [
+    [
+     "Jane",
+     "Good morning. Can you help me?"
+    ],
+    [
+     "Travel agent",
+     "Yes, certainly."
+    ],
+    [
+     "Jane",
+     "I'd like to get away for a while, and see different parts of the United States."
+    ],
+    [
+     "Travel agent",
+     "What kind of vacation would you like to take?"
+    ],
+    [
+     "Jane",
+     "I'm not sure."
+    ],
+    [
+     "Travel agent",
+     "We have a variety of trips in every price range. We have a two-week coast-to-coast package to ten cities. If you take that, you'll get to see Denver, Chicago, Nashville, Washington..."
+    ],
+    [
+     "Jane",
+     "Actually, I'd rather get away from cities."
+    ],
+    [
+     "Travel agent",
+     "If you take our Western Wander Week, you'll visit an Indian reservation and you'll be able to watch a Navaho rain dance. Then, you'll drive on to the Grand Canyon where you'll spend a night in a log cabin. Afterwards, you can hike down the canyon with a qualified guide. After that, the tour bus will drive you back to Los Angeles, via a ghost town from Gold Rush days. There's an overnight stop in Las Vegas. The round trip, including accommodation, meals and tax, comes to $998.79."
+    ],
+    [
+     "Jane",
+     "That sounds interesting, but do you have anything more... unusual?"
+    ],
+    [
+     "Travel agent",
+     "If you like outdoor life, you'll love our Alaskan Adventure. First, you'll fly to Anchorage, and then our local guides will take you on a ten-day rafting and camping trip. That's really getting away from it all!"
+    ],
+    [
+     "Jane",
+     "That's exactly what I want! How much is it?"
+    ],
+    [
+     "Travel agent",
+     "It's a bargain! It's great value for money at only $1865."
+    ],
+    [
+     "Jane",
+     "That's a bit expensive. But it sounds wonderful! I'd like to go as soon as possible."
+    ]
+   ],
+   "gist": "Jane quiere salir de Los Ángeles y conocer otras partes del país. El agente le ofrece un circuito por diez ciudades y otro por el Oeste (reserva india, Gran Cañón, ciudad fantasma, Las Vegas), pero ella elige la aventura en Alaska: diez días de rafting y camping por 1.865 dólares."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 4.2",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "travel agent",
+       "agente de viajes"
+      ],
+      [
+       "vacation",
+       "vacaciones"
+      ],
+      [
+       "variety",
+       "variedad"
+      ],
+      [
+       "trip",
+       "viaje, circuito"
+      ],
+      [
+       "price range",
+       "lista de precios"
+      ],
+      [
+       "package (tour)",
+       "viaje organizado"
+      ],
+      [
+       "Indian reservation",
+       "reserva de indios"
+      ],
+      [
+       "Navaho rain dance",
+       "baile de la lluvia de los navajos"
+      ],
+      [
+       "log cabin",
+       "cabaña"
+      ],
+      [
+       "canyon",
+       "cañón"
+      ],
+      [
+       "bus/tour bus",
+       "autocar"
+      ],
+      [
+       "ghost town",
+       "ciudad fantasma"
+      ],
+      [
+       "Gold Rush (days)",
+       "(la época de) la carrera por el oro"
+      ],
+      [
+       "overnight stop",
+       "estancia de una noche"
+      ],
+      [
+       "round trip",
+       "viaje de ida y vuelta"
+      ],
+      [
+       "accommodation",
+       "alojamiento"
+      ],
+      [
+       "outdoor life",
+       "vida al aire libre"
+      ],
+      [
+       "adventure",
+       "aventura"
+      ],
+      [
+       "local guide",
+       "guía local"
+      ],
+      [
+       "bargain",
+       "ganga"
+      ],
+      [
+       "value",
+       "valor"
+      ],
+      "—",
+      [
+       "travel agency",
+       "agencia de viajes"
+      ],
+      [
+       "stopover",
+       "escala"
+      ],
+      [
+       "country",
+       "campo"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "different",
+       "diferente"
+      ],
+      [
+       "every",
+       "cada"
+      ],
+      [
+       "two-week",
+       "de dos semanas"
+      ],
+      [
+       "western",
+       "al oeste"
+      ],
+      [
+       "Indian",
+       "indio"
+      ],
+      [
+       "qualified",
+       "cualificado"
+      ],
+      [
+       "outdoor",
+       "al exterior"
+      ],
+      [
+       "Alaskan",
+       "de Alaska"
+      ],
+      [
+       "local",
+       "local, regional"
+      ],
+      [
+       "expensive",
+       "caro(a)"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to get away",
+       "marcharse"
+      ],
+      [
+       "to take (took, taken)",
+       "coger"
+      ],
+      [
+       "to get (to do something)",
+       "lograr, hacer algo"
+      ],
+      [
+       "to be able to",
+       "ser capaz de"
+      ],
+      [
+       "to watch",
+       "observar"
+      ],
+      [
+       "to spend (spent, spent) money/time",
+       "gastar, pasar"
+      ],
+      [
+       "to hike",
+       "ir de excursión"
+      ],
+      [
+       "to come (came, come)",
+       "venir"
+      ],
+      [
+       "to fly (flew, flown)",
+       "volar, viajar en avión"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "coast-to-coast",
+       "de costa a costa"
+      ],
+      [
+       "actually",
+       "de hecho"
+      ],
+      [
+       "via",
+       "por, por vía de"
+      ],
+      [
+       "as soon as possible",
+       "tan pronto como sea posible"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Viajes, precios y planes",
+   "groups": [
+    {
+     "title": "1. Preguntarle a alguien lo que prefiere",
+     "items": [
+      [
+       "What kind of vacation would you like?",
+       "¿Qué clase de vacaciones le gustaría?"
+      ],
+      [
+       "What sort of trip do you want?",
+       "¿Qué tipo de viaje desea?"
+      ],
+      [
+       "What would suit you best?",
+       "¿Qué le convendría más?"
+      ],
+      [
+       "Do you have any special preference?",
+       "¿Tiene alguna preferencia en especial?"
+      ]
+     ]
+    },
+    {
+     "title": "2. Describir lo que se ofrece",
+     "items": [
+      [
+       "We have a variety of trips",
+       "Tenemos varias clases de viajes"
+      ],
+      [
+       "We have many kinds of ice cream",
+       "Tenemos muchas clases de helados"
+      ],
+      [
+       "Our company offers a wide range of products",
+       "Nuestra compañía ofrece gran variedad de productos"
+      ]
+     ]
+    },
+    {
+     "title": "3. Hablar de los precios",
+     "items": [
+      [
+       "It comes to $5.34",
+       "Le costará 5 dólares con 34"
+      ],
+      [
+       "It's $10.40",
+       "Son 10 dólares 40"
+      ],
+      [
+       "There's a wide price range",
+       "Hay gran variedad de precios"
+      ],
+      [
+       "It's a bargain",
+       "Es una ganga"
+      ],
+      [
+       "It's great value for money",
+       "Es de gran calidad por este precio"
+      ],
+      [
+       "That's a bit expensive",
+       "Es un poco caro"
+      ]
+     ]
+    },
+    {
+     "title": "4. Describir una sucesión de hechos",
+     "items": [
+      [
+       "We went to the movies, and then we went to a restaurant",
+       "Fuimos al cine, y luego fuimos al restaurante"
+      ],
+      [
+       "We went to a nightclub and afterwards we went home",
+       "Fuimos a una discoteca y después volvimos a casa"
+      ],
+      [
+       "After the movies, we walked around",
+       "Después del cine, caminamos un poco"
+      ],
+      [
+       "We walked around, and after that we had a Chinese meal",
+       "Caminamos un poco y después comimos en un restaurante chino"
+      ]
+     ]
+    },
+    {
+     "title": "5. Expresar posibilidades",
+     "items": [
+      [
+       "You can go rafting in Alaska",
+       "Puedes/Podéis practicar rafting en Alaska"
+      ],
+      [
+       "You'll be able to go rafting next summer",
+       "Podrá/Podréis practicar rafting el próximo verano"
+      ],
+      [
+       "You could take our coast-to-coast package",
+       "Podría elegir nuestro viaje organizado de costa a costa"
+      ],
+      [
+       "It's possible to go up the Mississippi by boat",
+       "Es posible remontar el Mississippi en barco"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-if-goes",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"If she goes, she'll...\"",
+   "listen": [],
+   "example": {
+    "q": "When Jane went to the United States, she visited the Grand Canyon",
+    "a": "If Jane goes to the United States, she'll visit the Grand Canyon"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "When they took a vacation, they went to Europe",
+     "a": [
+      "If they take a vacation, they'll go to Europe"
+     ]
+    },
+    {
+     "q": "When the dollar went down, many European tourists visited the United States",
+     "a": [
+      "If the dollar goes down, many European tourists will visit the United States"
+     ]
+    },
+    {
+     "q": "When Paul went to London, he bought a cashmere coat",
+     "a": [
+      "If Paul goes to London, he'll buy a cashmere coat"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 50.",
+   "mode": "text"
+  },
+  {
+   "id": "po-if-doesnt",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"If she doesn't go, she won't...\"",
+   "listen": [],
+   "example": {
+    "q": "If Jane goes to San Francisco, she'll see the Golden Gate Bridge",
+    "a": "If Jane doesn't go to San Francisco, she won't see the Golden Gate Bridge"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "If it's sunny tomorrow, we'll go swimming",
+     "a": [
+      "If it isn't sunny tomorrow, we won't go swimming",
+      "If it's not sunny tomorrow, we won't go swimming"
+     ]
+    },
+    {
+     "q": "If we take a vacation this summer, we'll go to Peru",
+     "a": [
+      "If we don't take a vacation this summer, we won't go to Peru"
+     ]
+    },
+    {
+     "q": "If she makes enough money next year, she'll go to college",
+     "a": [
+      "If she doesn't make enough money next year, she won't go to college"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 50.",
+   "mode": "text"
+  },
+  {
+   "id": "po-after",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"After / afterwards\"",
+   "listen": [],
+   "example": {
+    "q": "(...) the movies, we went to see Jeff",
+    "a": "After the movies, we went to see Jeff"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos, utilizando \"after\" o \"afterwards\":",
+   "items": [
+    {
+     "q": "We went to the movies, and (...) we went to see Jeff",
+     "a": [
+      "We went to the movies, and afterwards we went to see Jeff"
+     ]
+    },
+    {
+     "q": "They played tennis, and (...) they went swimming",
+     "a": [
+      "They played tennis, and afterwards they went swimming"
+     ]
+    },
+    {
+     "q": "I'll play squash with you, but (...) I must do some work",
+     "a": [
+      "I'll play squash with you, but afterwards I must do some work",
+      "I'll play squash with you, but after that I must do some work"
+     ]
+    },
+    {
+     "q": "(...) she finished reading her book, she made a cup of coffee",
+     "a": [
+      "After she finished reading her book, she made a cup of coffee"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 21.",
+   "mode": "text"
+  },
+  {
+   "id": "po-get",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "4. \"Get\"",
+   "text": "Escuche y repita las frases siguientes, para aprender distintos significados del verbo \"get\":",
+   "lines": [
+    "To get up. Peter gets up every morning as soon as he hears his alarm clock.",
+    "To get away. She wanted to get away, so she went to Barbados for a week.",
+    "To get along. Margie and her little sister don't agree about anything. They don't get along.",
+    "To get into. I really got into \"Gone With the Wind\". I couldn't stop reading it.",
+    "To get bigger. My company's opening branches in three cities now. It's really gotten bigger."
+   ]
+  },
+  {
+   "id": "po-able-to",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"Can / will be able to\"",
+   "listen": [],
+   "example": {
+    "q": "I can speak English. Next year",
+    "a": "I'll be able to speak English next year"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos, utilizando \"will be able to\" o \"could\":",
+   "items": [
+    {
+     "q": "I can water-ski. Last year",
+     "a": [
+      "I could water-ski last year"
+     ]
+    },
+    {
+     "q": "We can stay out late. Tomorrow",
+     "a": [
+      "We'll be able to stay out late tomorrow"
+     ]
+    },
+    {
+     "q": "She can sing beautifully. When she was young",
+     "a": [
+      "She could sing beautifully when she was young"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 54.",
+   "mode": "text"
+  },
+  {
+   "id": "po-where",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. \"Where\"",
+   "listen": [],
+   "example": {
+    "q": "You'll spend the night in a log cabin. It's very nice",
+    "a": "The log cabin, where you'll spend the night, is very nice"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "She'll have dinner in a restaurant. It has very good food",
+     "a": [
+      "The restaurant, where she'll have dinner, has very good food"
+     ]
+    },
+    {
+     "q": "I went hiking in the mountains. They were magnificent",
+     "a": [
+      "The mountains, where I went hiking, were magnificent"
+     ]
+    },
+    {
+     "q": "We played golf at the club. It was very expensive",
+     "a": [
+      "The club, where we played golf, was very expensive"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 9.",
+   "mode": "text"
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Vacaciones",
+   "paragraphs": [
+    "El americano medio tiene dos semanas de vacaciones al año, y muchos conocen su propio país menos que los turistas. Para sus vacaciones busca mar, campo o montaña con buena temperatura: en invierno, Florida; en verano, Maine o Massachusetts. Las playas de las Carolinas, California y Oregón compiten en belleza.",
+    "A principios de siglo, Theodore Roosevelt impulsó los «National Parks»: Yellowstone, Yosemite, Glacier o el Gran Cañón reciben cada año a millones de visitantes que se alojan en moteles o acampan, vigilados por el «forest ranger». El libro aconseja al visitante extranjero aprender la lengua de Mark Twain, porque el americano medio sigue siendo bastante insular."
+   ],
+   "expressions": [
+    "National Parks",
+    "Teddy Bear",
+    "tip of the iceberg",
+    "forest ranger",
+    "scenic view"
+   ]
+  },
+  {
+   "id": "dtp-cancion",
+   "type": "song",
+   "section": "De todo un poco",
+   "title": "I Ain't Gonna Grieve My Lord No More",
+   "credit": "Canción tradicional (Arreglos Ph. Lombardo)",
+   "stanzas": [
+    [
+     [
+      "I grieve my Lord",
+      "Hiero al Señor"
+     ],
+     [
+      "From day to day",
+      "Día tras día"
+     ],
+     [
+      "I left the straight",
+      "Dejé el camino recto"
+     ],
+     [
+      "And narrow way (bis)",
+      "Y la vía estrecha (bis)"
+     ],
+     [
+      "I ain't gonna grieve my Lord no more",
+      "No volveré a herir a mi Señor"
+     ]
+    ],
+    [
+     [
+      "Oh, the deacon went down",
+      "Oh, el diácono bajó"
+     ],
+     [
+      "To the cellar to pray",
+      "A rezar en la cava"
+     ],
+     [
+      "And he got drunk",
+      "Y se emborrachó"
+     ],
+     [
+      "And stayed all day",
+      "Y se quedó el día entero"
+     ]
+    ],
+    [
+     [
+      "You can't get to heaven",
+      "No se puede ir al Cielo"
+     ],
+     [
+      "On roller skates",
+      "Con patines"
+     ],
+     [
+      "You'll roll right by",
+      "Pues se estropearían"
+     ],
+     [
+      "Those pearly gates",
+      "Sus puertas anacaradas"
+     ]
+    ],
+    [
+     [
+      "You can't get to heaven",
+      "No se puede ir al Cielo"
+     ],
+     [
+      "With powder and paint",
+      "Con polvos y pinturas"
+     ],
+     [
+      "'Cause it makes you look",
+      "Pues le hace parecer"
+     ],
+     [
+      "Like what you ain't",
+      "Lo que uno no es"
+     ],
+     [
+      "I ain't gonna grieve my Lord no more",
+      "No volveré a herir a mi Señor"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "dtp-postales",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Tarjetas postales",
+   "instruction": "Lea estas tarjetas postales y diga de dónde proceden.",
+   "graded": true,
+   "notes": [
+    "1. Dear Mom and Dad, It's fabulous here. I just lie on the beach all day and get browner, and browner, and lazier, and lazier... Don't work too hard! Love, Maggie.",
+    "2. Dear Janet, How's grey old London? I hope it's raining! Here it's warm, relaxed — and everything it should be. Our coast-to-coast trip was wonderful. I just don't want to leave this coast. I've lost five kilos, just walking up and down these hills, and jumping off street cars. Love to all, Caroline.",
+    "3. Dear Ethel and John, A real vacation! We're driving around, just admiring the trees and their colors. Beautiful rolling country, clear skies and green fields. A gentle paradise. Bill & Connie.",
+    "4. My dearest Paula — You'd love it here. Horizons, heat, sun, skies with flaming sunsets and that touch of magical mystery only comes to me in Indian country. I miss you — Englebert."
+   ],
+   "left": [
+    "New Mexico",
+    "Hawaii",
+    "San Francisco",
+    "Massachusetts"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answers": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ]
+  }
+ ]
+}
