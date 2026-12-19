@@ -240,7 +240,7 @@ lessons.append({
     "activities": [
         {"id": "contactos", "type": "dialogue", "section": "Contactos", "title": "En una calle de Nueva York",
          "intro": "Después de visitar algunos lugares neoyorquinos, Tom tiene ahora que dirigirse al World Trade Center para su trabajo.",
-         "audio": None,
+         "audio": AUDIO + "en-una-calle-de-nueva-york.m4a",
          "lines": [
              ["Tom", "Excuse me, please. Can you tell me how to get to the World Trade Center?"],
              ["Woman", "Yes, but it's very far. You go down Fifth Avenue for about five blocks, then you turn left on West Eighth. Then you take the second street..."],
