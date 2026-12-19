@@ -2,9 +2,30 @@
 
 Uso: python3 tools/build_pages.py
 """
+import hashlib
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+JS = ROOT / "assets" / "app" / "js"
+CSS = ROOT / "assets" / "app" / "css" / "app.css"
+IMPORT = re.compile(r'(from |import\()"(\./[\w-]+\.js)(\?v=\w+)?"')
+
+
+def stamp_version():
+    """Versiona los módulos para que el navegador nunca mezcle código viejo y nuevo tras una actualización."""
+    digest = hashlib.sha256()
+    sources = {path: IMPORT.sub(r'\1"\2"', path.read_text(encoding="utf-8")) for path in sorted(JS.glob("*.js"))}
+    for path, text in sources.items():
+        digest.update(path.name.encode() + text.encode())
+    digest.update(CSS.read_bytes())
+    version = digest.hexdigest()[:10]
+    for path, text in sources.items():
+        path.write_text(IMPORT.sub(rf'\1"\2?v={version}"', text), encoding="utf-8")
+    return version
+
+
+VERSION = stamp_version()
 
 TEMPLATE = """<!DOCTYPE html>
 <html lang="es">
@@ -18,8 +39,8 @@ TEMPLATE = """<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Rajdhani:wght@500;600;700&display=swap">
-  <link rel="stylesheet" href="{root}assets/app/css/app.css">
-  <script type="module" src="{root}assets/app/js/main.js"></script>
+  <link rel="stylesheet" href="{root}assets/app/css/app.css?v={version}">
+  <script type="module" src="{root}assets/app/js/main.js?v={version}"></script>
 </head>
 <body data-page="{page}" data-root="{root}"{extra}>
   <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -34,7 +55,7 @@ TEMPLATE = """<!DOCTYPE html>
 
 def page(path, title, description, page_type, extra=""):
     root = "./" if "/" not in path else "../"
-    html = TEMPLATE.format(title=title, description=description, page=page_type, root=root, extra=extra)
+    html = TEMPLATE.format(version=VERSION, title=title, description=description, page=page_type, root=root, extra=extra)
     (ROOT / path).write_text(html, encoding="utf-8")
     print("✓", path)
 

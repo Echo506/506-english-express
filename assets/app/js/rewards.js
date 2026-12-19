@@ -1,8 +1,8 @@
 // Recompensas: XP, niveles y avatares. Funciones puras a partir del estado.
 // Las reglas de avatares coinciden con public.unlocked_avatars() en supabase/schema.sql.
 
-import { XP, LEVELS, TOTAL_AVATARS } from "./config.js";
-import { UNITS } from "./course.js";
+import { XP, LEVELS, TOTAL_AVATARS } from "./config.js?v=8a57b9dd34";
+import { UNITS } from "./course.js?v=8a57b9dd34";
 
 export function avatarSrc(number, root = "../") {
   return `${root}assets/app/img/avatars/avatar-${String(number).padStart(2, "0")}.webp`;

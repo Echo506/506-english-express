@@ -1,8 +1,8 @@
 // Capa de datos: sesión con Google (Supabase Auth) y progreso del estudiante.
 // Toda la app habla con este módulo; nunca con Supabase directamente.
 
-import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, SUPABASE_CDN } from "./config.js";
-import { engineLessons } from "./course.js";
+import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, SUPABASE_CDN } from "./config.js?v=8a57b9dd34";
+import { engineLessons } from "./course.js?v=8a57b9dd34";
 
 const PENDING_KEY = "506ee.v2.pending";
 const listeners = new Set();

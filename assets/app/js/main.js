@@ -1,10 +1,10 @@
 // Punto de entrada común de todas las páginas de la plataforma.
 
-import * as store from "./store.js";
-import { renderShell } from "./ui.js";
-import { renderLessonPage } from "./lesson.js";
-import { renderHome, renderCourse, renderUnit, renderProgress } from "./pages.js";
-import { renderResources } from "./resources.js";
+import * as store from "./store.js?v=8a57b9dd34";
+import { renderShell } from "./ui.js?v=8a57b9dd34";
+import { renderLessonPage } from "./lesson.js?v=8a57b9dd34";
+import { renderHome, renderCourse, renderUnit, renderProgress } from "./pages.js?v=8a57b9dd34";
+import { renderResources } from "./resources.js?v=8a57b9dd34";
 
 const page = document.body.dataset.page;
 const ACTIVE = { home: "home", course: "course", unit: "course", lesson: "course", progress: "progress", resources: "resources" };

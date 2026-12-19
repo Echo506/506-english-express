@@ -1,12 +1,12 @@
 // Páginas: inicio, mapa del curso, unidad y "Mi progreso".
 
-import * as store from "./store.js";
-import { UNITS, lessonUrl, unitUrl } from "./course.js";
-import { lessonStatus, resumeLesson, unitProgress } from "./path.js";
-import { snapshot, avatarSrc, avatarRequirement, unitsCompleted } from "./rewards.js";
-import { LEVELS, TOTAL_AVATARS } from "./config.js";
-import { h, root, toast, googleButton, progressBar, loginGate } from "./ui.js";
-import { homeResources } from "./resources.js";
+import * as store from "./store.js?v=8a57b9dd34";
+import { UNITS, lessonUrl, unitUrl } from "./course.js?v=8a57b9dd34";
+import { lessonStatus, resumeLesson, unitProgress } from "./path.js?v=8a57b9dd34";
+import { snapshot, avatarSrc, avatarRequirement, unitsCompleted } from "./rewards.js?v=8a57b9dd34";
+import { LEVELS, TOTAL_AVATARS } from "./config.js?v=8a57b9dd34";
+import { h, root, toast, googleButton, progressBar, loginGate } from "./ui.js?v=8a57b9dd34";
+import { homeResources } from "./resources.js?v=8a57b9dd34";
 
 const STATUS = {
   complete: { label: "Completada", icon: "✓", cls: "is-complete" },

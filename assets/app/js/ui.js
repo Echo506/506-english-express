@@ -1,7 +1,7 @@
 // Componentes comunes: cabecera, pie, avisos, celebraciones y pantalla de acceso.
 
-import * as store from "./store.js";
-import { snapshot, avatarSrc } from "./rewards.js";
+import * as store from "./store.js?v=8a57b9dd34";
+import { snapshot, avatarSrc } from "./rewards.js?v=8a57b9dd34";
 
 export const root = document.body.dataset.root || "../";
 

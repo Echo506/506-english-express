@@ -1,6 +1,6 @@
 // Recursos fuera del curso: portales de práctica avanzada y herramientas complementarias.
 
-import { h, root } from "./ui.js";
+import { h, root } from "./ui.js?v=8a57b9dd34";
 
 export const PORTALS = [
   {

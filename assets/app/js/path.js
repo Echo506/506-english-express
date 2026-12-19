@@ -1,7 +1,7 @@
 // Ruta de aprendizaje: qué entregas están abiertas, en curso o terminadas.
 // Regla: las entregas se abren una a una, en el orden de los libros.
 
-import { UNITS, engineLessons } from "./course.js";
+import { UNITS, engineLessons } from "./course.js?v=8a57b9dd34";
 
 export function lessonStatus(state, lessonId) {
   const lessons = engineLessons();

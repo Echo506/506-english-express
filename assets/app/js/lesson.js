@@ -1,11 +1,11 @@
 // Motor de entregas: dibuja las actividades del libro y registra el progreso.
 
-import * as store from "./store.js";
-import { findLesson, lessonUrl, unitUrl, parseLessonId } from "./course.js";
-import { lessonStatus, nextLesson, previousLesson } from "./path.js";
-import { isCorrect } from "./grading.js";
-import { h, root, toast, loginGate, lockedPanel, progressBar } from "./ui.js";
-import { XP } from "./config.js";
+import * as store from "./store.js?v=8a57b9dd34";
+import { findLesson, lessonUrl, unitUrl, parseLessonId } from "./course.js?v=8a57b9dd34";
+import { lessonStatus, nextLesson, previousLesson } from "./path.js?v=8a57b9dd34";
+import { isCorrect } from "./grading.js?v=8a57b9dd34";
+import { h, root, toast, loginGate, lockedPanel, progressBar } from "./ui.js?v=8a57b9dd34";
+import { XP } from "./config.js?v=8a57b9dd34";
 
 const TYPE_LABELS = {
   dialogue: "Diálogo", vocabulary: "Vocabulario", phrases: "Expresiones", transform: "Práctica oral",
