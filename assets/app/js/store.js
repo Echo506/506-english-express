@@ -140,11 +140,32 @@ export async function watchAuth() {
   });
 }
 
+// Google siempre vuelve a la portada del sitio (la única dirección permitida en Supabase);
+// desde ahí se lleva al estudiante a la página en la que estaba.
+const NEXT_KEY = "506ee.v2.next";
+
 export async function signIn() {
   const backend = await getBackend();
-  const url = new URL(window.location.href);
-  url.hash = "";
-  await backend.signIn(url.toString());
+  const home = new URL(document.body.dataset.root || "./", window.location.href);
+  home.search = "";
+  home.hash = "";
+  try {
+    sessionStorage.setItem(NEXT_KEY, window.location.href);
+  } catch {
+    /* sin almacenamiento: se queda en la portada */
+  }
+  await backend.signIn(home.toString());
+}
+
+export function takeReturnUrl() {
+  try {
+    const next = sessionStorage.getItem(NEXT_KEY);
+    sessionStorage.removeItem(NEXT_KEY);
+    if (next && new URL(next).origin === window.location.origin && next !== window.location.href) return next;
+  } catch {
+    /* ignorar */
+  }
+  return null;
 }
 
 export async function signOut() {

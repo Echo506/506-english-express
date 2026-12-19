@@ -7,11 +7,11 @@
   window.__E506_BACKEND__ = {
     async getUser() { return read().user; },
     onAuthChange(cb) { listeners.push(cb); },
-    async signIn() {
+    async signIn(redirectTo) {
       const db = read();
       db.user = { id: "test-user", email: "estudiante@example.com", user_metadata: { full_name: "Ana Estudiante" } };
       db.profile = db.profile || { id: "test-user", full_name: "Ana Estudiante", selected_avatar: 1 };
-      write(db); location.reload();
+      write(db); location.href = redirectTo;
     },
     async signOut() { const db = read(); db.user = null; write(db); },
     async fetchAll() { const db = read(); return { profile: db.profile, progress: db.progress, completions: db.completions }; },

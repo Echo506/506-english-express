@@ -22,7 +22,14 @@ async function draw() {
   }
 }
 
-await draw();
+// Al volver de Google: regresar a la página desde la que se inició sesión.
+const initial = await store.load();
+const returnUrl = initial.user ? store.takeReturnUrl() : null;
+if (returnUrl) {
+  window.location.replace(returnUrl);
+} else {
+  await draw();
+}
 
 // Si la sesión cambia (inicio o cierre de sesión en otra pestaña), se vuelve a dibujar.
 let lastUser = store.getState()?.user?.id || null;
