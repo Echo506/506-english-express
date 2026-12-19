@@ -4,14 +4,15 @@ import * as store from "./store.js";
 import { renderShell } from "./ui.js";
 import { renderLessonPage } from "./lesson.js";
 import { renderHome, renderCourse, renderUnit, renderProgress } from "./pages.js";
+import { renderResources } from "./resources.js";
 
 const page = document.body.dataset.page;
-const ACTIVE = { home: "home", course: "course", unit: "course", lesson: "course", progress: "progress" };
+const ACTIVE = { home: "home", course: "course", unit: "course", lesson: "course", progress: "progress", resources: "resources" };
 
 renderShell(ACTIVE[page]);
 const main = document.getElementById("main");
 
-const RENDER = { home: renderHome, course: renderCourse, unit: renderUnit, lesson: renderLessonPage, progress: renderProgress };
+const RENDER = { home: renderHome, course: renderCourse, unit: renderUnit, lesson: renderLessonPage, progress: renderProgress, resources: renderResources };
 
 async function draw() {
   try {

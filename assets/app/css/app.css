@@ -530,3 +530,25 @@ textarea { min-height: 90px; resize: vertical; }
 .doc-card { margin: 14px 0; padding: 14px 18px; border-radius: 12px; background: rgba(255, 255, 255, 0.04); box-shadow: inset 0 0 0 1px var(--line); }
 .doc-card h3 { margin: 0 0 8px; font-family: var(--font-display); font-size: 0.85rem; letter-spacing: 0.12em; color: var(--cyan); }
 .doc-card p { margin: 6px 0; color: var(--muted); }
+
+/* recursos: portales y herramientas */
+.home-resources { margin-top: 48px; }
+.resources-block { margin-top: 36px; }
+.portal-grid { display: grid; gap: 20px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tool-grid { display: grid; gap: 18px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.portal-card, .tool-card { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius); background: var(--panel); box-shadow: var(--glow); color: var(--text); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.portal-card:hover, .tool-card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: 0 0 0 1px var(--line-strong), 0 0 36px rgba(87, 245, 255, 0.16); }
+.portal-card:focus-visible, .tool-card:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.portal-image, .tool-image { aspect-ratio: 16 / 9; overflow: hidden; background: var(--bg-2); }
+.portal-image img, .tool-image img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+.portal-card:hover img, .tool-card:hover img { transform: scale(1.04); }
+.portal-body, .tool-body { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px; flex: 1; }
+.portal-body h3, .tool-body h3 { margin: 0; font-family: var(--font-display); font-size: 1.1rem; }
+.portal-body p, .tool-body p { margin: 0; color: var(--muted); }
+.portal-body .kicker { margin: 4px 0 0; }
+.portal-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.portal-badge { align-self: flex-start; padding: 3px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; color: var(--cyan); background: rgba(87, 245, 255, 0.1); box-shadow: inset 0 0 0 1px var(--line); }
+.portal-link { margin-top: auto; padding-top: 8px; font-weight: 700; color: var(--cyan); }
+.footer-links { display: flex; gap: 18px; }
+@media (max-width: 980px) { .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .portal-grid, .tool-grid { grid-template-columns: 1fr; } .main-nav a { font-size: 0.82rem; padding: 8px 4px; } }

@@ -51,6 +51,7 @@ export function renderShell(active = "") {
       h("nav", { class: "main-nav", "aria-label": "Principal" },
         navLink("Inicio", `${root}index.html`, active === "home"),
         navLink("Curso", `${root}pages/units.html`, active === "course"),
+        navLink("Recursos", `${root}pages/resources.html`, active === "resources"),
         navLink("Mi progreso", `${root}pages/progress.html`, active === "progress")),
       h("div", { class: "user-slot", id: "user-slot" }, h("span", { class: "skeleton-chip" }))));
   document.body.prepend(header);
@@ -59,7 +60,9 @@ export function renderShell(active = "") {
     h("div", { class: "container footer-inner" },
       h("span", {}, "506 English Express"),
       h("span", { class: "muted" }, "Curso basado en los libros Inglés Express 1 y 2"),
-      h("a", { href: `${root}pages/units.html` }, "Ver el curso"))));
+      h("span", { class: "footer-links" },
+        h("a", { href: `${root}pages/units.html` }, "Ver el curso"),
+        h("a", { href: `${root}pages/resources.html` }, "Recursos")))));
 
   document.body.append(h("div", { class: "toast-stack", id: "toast-stack", "aria-live": "polite" }));
 

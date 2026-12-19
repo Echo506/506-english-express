@@ -41,6 +41,7 @@ def page(path, title, description, page_type, extra=""):
 
 page("index.html", "Inicio", "Curso de inglés basado en los libros Inglés Express: diálogos, vocabulario, práctica oral, cultura, XP y avatares.", "home")
 page("pages/units.html", "Curso", "Las cuatro unidades y sus entregas en el orden de los libros.", "course")
+page("pages/resources.html", "Recursos", "From Zero to Hero, la Ruta del MEP y recursos adicionales para practicar fuera del curso.", "resources")
 page("pages/progress.html", "Mi progreso", "Tu nivel, tu XP y tus avatares.", "progress")
 page("pages/unit-2.html", "Unidad 2 · Viajes y situaciones sociales", "Unidad 2: hotel, negocios, restaurante, compras y ocio en California.", "unit", ' data-unit="2"')
 page("pages/unit-3.html", "Unidad 3 · Experiencias y comunicación", "Unidad 3: teléfono, biografías, Nueva Orleans, jazz y aeropuertos.", "unit", ' data-unit="3"')

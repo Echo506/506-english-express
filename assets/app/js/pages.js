@@ -6,6 +6,7 @@ import { lessonStatus, resumeLesson, unitProgress } from "./path.js";
 import { snapshot, avatarSrc, avatarRequirement, unitsCompleted } from "./rewards.js";
 import { LEVELS, TOTAL_AVATARS } from "./config.js";
 import { h, root, toast, googleButton, progressBar, loginGate } from "./ui.js";
+import { homeResources } from "./resources.js";
 
 const STATUS = {
   complete: { label: "Completada", icon: "✓", cls: "is-complete" },
@@ -69,7 +70,7 @@ export async function renderHome(main) {
       howItem("🔓", "Avance por etapas", "Las actividades y las entregas se abren a medida que completas las anteriores."),
       howItem("🏅", "XP y 30 avatares", "Ganas XP con cada actividad, subes de nivel y desbloqueas un avatar por cada entrega terminada.")));
 
-  main.replaceChildren(hero, units, how);
+  main.replaceChildren(hero, units, homeResources(), how);
 }
 
 function howItem(icon, title, text) {
