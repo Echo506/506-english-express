@@ -1,0 +1,913 @@
+{
+ "id": "u3d2",
+ "unit": 3,
+ "delivery": 2,
+ "book": "Libro 2 · 3.2 · págs. 112–119",
+ "title": "Una vida",
+ "summary": "Pedir y dar información sobre la vida de alguien; verbos irregulares, did, ago, for y which.",
+ "icon": "📖",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "Una vida",
+   "intro": "Bárbara está en Nueva Orleans. Está discutiendo con Kevin Ryan. Están hablando de la vida de un gran músico de jazz.",
+   "audio": "assets/audio/unit-3/Una%20vida.mp3",
+   "lines": [
+    [
+     "Kevin",
+     "O.K., Barbara. Where do you want to begin?"
+    ],
+    [
+     "Barbara",
+     "With Marcus Jackson. He was brilliant. I heard him play the saxophone in Chicago. I'll never forget it."
+    ],
+    [
+     "Kevin",
+     "O.K. Let's see... I have his biography here..."
+    ],
+    null,
+    [
+     "Kevin",
+     "Marcus Jackson. He was born in a small town in southern Georgia. He came from a poor family: his father was a farm worker, and Marcus was the youngest of ten children. He had very little schooling, and left home when he was fifteen. Later he went to San Francisco, where he joined the navy."
+    ],
+    [
+     "Barbara",
+     "When did he start playing jazz?"
+    ],
+    [
+     "Kevin",
+     "In the early fifties. He traveled to Japan and lived in Yokohama for four years. He played in a small bar there, and became quite well known. He came back to the States in 1954 and met up with Boots Robinson. They made their first record in 1955, which was a big hit."
+    ],
+    [
+     "Barbara",
+     "Didn't he also play with Bobby Lee for a while?"
+    ],
+    [
+     "Kevin",
+     "Yes, and they got married in 1960. They didn't have any children. They settled here in New Orleans, and then moved to New York, where they lived until Marcus' death in 1963."
+    ],
+    [
+     "Barbara",
+     "Where did he play in New Orleans?"
+    ],
+    [
+     "Kevin",
+     "In a little bar in the French Quarter. It's got a great atmosphere. It's just like it was forty years ago."
+    ],
+    [
+     "Barbara",
+     "Good. I'll go there tomorrow night. Where is it?"
+    ],
+    [
+     "Kevin",
+     "It's in a small alley off Bourbon Street. It's called \"The Blue Lagoon\"."
+    ],
+    [
+     "Barbara",
+     "Great."
+    ],
+    [
+     "Kevin",
+     "Before you go, take these records. Listen to them. I think you'll like them."
+    ]
+   ],
+   "gist": "Kevin repasa con Barbara la biografía del saxofonista Marcus Jackson: nació en Georgia en una familia pobre, se unió a la marina, tocó en Japón, grabó un gran éxito en 1955, se casó con Bobby Lee y murió en 1963. Tocaba en «The Blue Lagoon», un bar del barrio francés al que Barbara irá al día siguiente."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 3.2",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "biography",
+       "biografía"
+      ],
+      [
+       "father",
+       "padre"
+      ],
+      [
+       "farm worker",
+       "trabajador del campo"
+      ],
+      [
+       "schooling",
+       "escolaridad"
+      ],
+      [
+       "navy",
+       "marina"
+      ],
+      [
+       "record",
+       "disco"
+      ],
+      [
+       "hit",
+       "éxito"
+      ],
+      [
+       "death",
+       "muerte"
+      ],
+      [
+       "quarter",
+       "barrio"
+      ],
+      [
+       "atmosphere",
+       "ambiente"
+      ],
+      [
+       "alley",
+       "callejón"
+      ],
+      "—",
+      [
+       "mother",
+       "madre"
+      ],
+      [
+       "farmer",
+       "granjero"
+      ],
+      [
+       "school",
+       "escuela"
+      ],
+      [
+       "rock/folk/classical music",
+       "música rock/folk/clásica"
+      ],
+      [
+       "birth",
+       "nacimiento"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "brilliant",
+       "genial"
+      ],
+      [
+       "southern",
+       "sureño"
+      ],
+      [
+       "little, small",
+       "pequeño(a)"
+      ],
+      [
+       "well known",
+       "conocido"
+      ],
+      "—",
+      [
+       "northern",
+       "norteño"
+      ],
+      [
+       "eastern",
+       "del este"
+      ],
+      [
+       "western",
+       "del oeste"
+      ],
+      [
+       "large",
+       "grande"
+      ],
+      [
+       "famous",
+       "famoso"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to begin",
+       "empezar"
+      ],
+      [
+       "to play",
+       "tocar (un instrumento)"
+      ],
+      [
+       "to remember",
+       "acordarse"
+      ],
+      [
+       "to lead a life",
+       "llevar una vida"
+      ],
+      [
+       "to be born",
+       "nacer"
+      ],
+      [
+       "to join",
+       "unirse a"
+      ],
+      [
+       "to become",
+       "volverse, hacerse"
+      ],
+      [
+       "to meet up with",
+       "conocer a"
+      ],
+      [
+       "to get married",
+       "casarse"
+      ],
+      [
+       "to settle",
+       "instalarse"
+      ],
+      [
+       "to move",
+       "mudarse"
+      ],
+      "—",
+      [
+       "to remind",
+       "recordar"
+      ],
+      [
+       "to die",
+       "morir"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "let's see",
+       "veamos"
+      ],
+      [
+       "to leave home",
+       "marcharse de casa"
+      ],
+      [
+       "for a while",
+       "cierto tiempo"
+      ],
+      [
+       "the early fifties",
+       "el principio de los años 50"
+      ],
+      [
+       "for",
+       "durante"
+      ],
+      [
+       "ago",
+       "hace"
+      ],
+      [
+       "until",
+       "hasta"
+      ],
+      [
+       "which, that",
+       "que"
+      ],
+      [
+       "off",
+       "que desemboca en"
+      ],
+      [
+       "before",
+       "antes"
+      ],
+      "—",
+      [
+       "the mid fifties",
+       "el medio de los años 50"
+      ],
+      [
+       "the late fifties",
+       "el final de los años 50"
+      ],
+      [
+       "after",
+       "después"
+      ],
+      [
+       "afterwards",
+       "luego"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Hablar de la vida de alguien",
+   "groups": [
+    {
+     "title": "1. Pedir información sobre alguien",
+     "items": [
+      [
+       "Tell me about her",
+       "Hábleme de ella"
+      ],
+      [
+       "What do you know about her?",
+       "¿Qué sabe usted de ella?"
+      ]
+     ]
+    },
+    {
+     "title": "2. Pedir información sobre el pasado de alguien",
+     "items": [
+      [
+       "Where did he live?",
+       "¿Dónde vivía?"
+      ],
+      [
+       "When did she die?",
+       "¿Cuándo murió (ella)?"
+      ],
+      [
+       "Did he get married?",
+       "¿Se casó?"
+      ],
+      [
+       "Did he have any children?",
+       "¿Tenía hijos?"
+      ]
+     ]
+    },
+    {
+     "title": "3. Dar detalles sobre la vida de alguien",
+     "items": [
+      [
+       "He was born in Georgia",
+       "Nació en Georgia"
+      ],
+      [
+       "He grew up in New York",
+       "Se crió en Nueva York"
+      ],
+      [
+       "He settled in Florida",
+       "Se instaló en Florida"
+      ],
+      [
+       "He got married in 1968",
+       "Se casó en 1968"
+      ],
+      [
+       "He had three children",
+       "Tuvo 3 hijos"
+      ],
+      [
+       "He died in 1986",
+       "Murió en 1986"
+      ]
+     ]
+    },
+    {
+     "title": "4. Situar una acción en el tiempo",
+     "items": [
+      [
+       "I went to the United States in 1982",
+       "Fui a Estados Unidos en 1982"
+      ],
+      [
+       "I lived in London for five years",
+       "He vivido 5 años en Londres"
+      ],
+      [
+       "I traveled to Japan a long time ago",
+       "Fui a Japón hace mucho tiempo"
+      ]
+     ]
+    },
+    {
+     "title": "5. Expresar sus intenciones",
+     "items": [
+      [
+       "I'll go look at it tomorrow",
+       "Lo veré mañana"
+      ],
+      [
+       "I'll go get some coffee",
+       "Voy por el café"
+      ],
+      [
+       "I'm going to be rich and famous",
+       "Me haré rico y famoso"
+      ]
+     ]
+    },
+    {
+     "title": "6. Expresar su apreciación",
+     "items": [
+      [
+       "I'll never forget it!",
+       "No lo olvidaré nunca"
+      ],
+      [
+       "It's got a great atmosphere",
+       "Hay un ambiente fantástico"
+      ],
+      [
+       "He was brilliant",
+       "Estuvo brillante"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-irregulares",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. Algunos verbos irregulares",
+   "listen": [],
+   "example": {
+    "q": "They're making a record",
+    "a": "They made a record"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "He comes from Georgia",
+     "a": [
+      "He came from Georgia"
+     ]
+    },
+    {
+     "q": "I'm getting married",
+     "a": [
+      "I got married"
+     ]
+    },
+    {
+     "q": "She leads an interesting life",
+     "a": [
+      "She led an interesting life"
+     ]
+    },
+    {
+     "q": "He has three children",
+     "a": [
+      "He had three children"
+     ]
+    },
+    {
+     "q": "I'm leaving Paris",
+     "a": [
+      "I left Paris"
+     ]
+    },
+    {
+     "q": "They're meeting me at the airport",
+     "a": [
+      "They met me at the airport"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 57.",
+   "mode": "text"
+  },
+  {
+   "id": "po-did-i",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"Did I?\"",
+   "listen": [],
+   "example": {
+    "q": "He traveled to Japan",
+    "a": "Did he travel to Japan?"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "He lived in Yokohama",
+     "a": [
+      "Did he live in Yokohama?"
+     ]
+    },
+    {
+     "q": "She got married in 1960",
+     "a": [
+      "Did she get married in 1960?"
+     ]
+    },
+    {
+     "q": "They came back to the States in 1954",
+     "a": [
+      "Did they come back to the States in 1954?"
+     ]
+    },
+    {
+     "q": "She didn't have any children",
+     "a": [
+      "Did she have any children?"
+     ]
+    },
+    {
+     "q": "I moved to New York",
+     "a": [
+      "Did you move to New York?",
+      "Did I move to New York?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 44.",
+   "mode": "text"
+  },
+  {
+   "id": "po-i-didnt",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"I didn't\"",
+   "listen": [],
+   "example": {
+    "q": "I heard him play the saxophone, not the violin",
+    "a": "I didn't hear him play the violin"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I went to Moscow, not to Leningrad",
+     "a": [
+      "I didn't go to Leningrad"
+     ]
+    },
+    {
+     "q": "I came back on Wednesday, not on Thursday",
+     "a": [
+      "I didn't come back on Thursday"
+     ]
+    },
+    {
+     "q": "They met up in Georgia, not in California",
+     "a": [
+      "They didn't meet up in California"
+     ]
+    },
+    {
+     "q": "She made a record, not a video clip",
+     "a": [
+      "She didn't make a video clip"
+     ]
+    },
+    {
+     "q": "I got married in 1985, not in 1987",
+     "a": [
+      "I didn't get married in 1987"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 44.",
+   "mode": "text"
+  },
+  {
+   "id": "po-ago",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"Ago\"",
+   "listen": [],
+   "example": {
+    "q": "I went there at 3:00 p.m. Two hours",
+    "a": "I went there two hours ago"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "She played in a jazz bar in July. Six months",
+     "a": [
+      "She played in a jazz bar six months ago"
+     ]
+    },
+    {
+     "q": "He left the house at 4:15. A quarter of an hour",
+     "a": [
+      "He left the house a quarter of an hour ago"
+     ]
+    },
+    {
+     "q": "They traveled to Miami last week. A week",
+     "a": [
+      "They traveled to Miami a week ago",
+      "They travelled to Miami a week ago"
+     ]
+    },
+    {
+     "q": "We changed our schedule on Tuesday. Four days",
+     "a": [
+      "We changed our schedule four days ago"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 22.",
+   "mode": "text"
+  },
+  {
+   "id": "po-for",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"For\"",
+   "listen": [],
+   "example": {
+    "q": "She lived in the States from '86 to '88. Two years",
+    "a": "She lived in the States for two years"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I worked as a secretary from '78 to '81. Three years",
+     "a": [
+      "I worked as a secretary for three years"
+     ]
+    },
+    {
+     "q": "I watched television from seven to eight o'clock. An hour",
+     "a": [
+      "I watched television for an hour"
+     ]
+    },
+    {
+     "q": "He played in a jazz bar from '65 to '68. Three years",
+     "a": [
+      "He played in a jazz bar for three years"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 22.",
+   "mode": "text"
+  },
+  {
+   "id": "po-which",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. \"Which\"",
+   "listen": [],
+   "example": {
+    "q": "They made a record. It was a big hit",
+    "a": "They made a record which was a big hit"
+   },
+   "instruction": "Haga ahora frases con \"which\". No olvide: en este contexto, \"that\" puede sustituir a \"which\".",
+   "items": [
+    {
+     "q": "They wrote a book. It became a best-seller",
+     "a": [
+      "They wrote a book which became a best-seller",
+      "They wrote a book that became a best-seller"
+     ]
+    },
+    {
+     "q": "They rented a house. It wasn't in a very good part of town",
+     "a": [
+      "They rented a house which wasn't in a very good part of town",
+      "They rented a house that wasn't in a very good part of town"
+     ]
+    },
+    {
+     "q": "They made a film. Millions of people went to see it",
+     "a": [
+      "They made a film which millions of people went to see",
+      "They made a film that millions of people went to see"
+     ]
+    },
+    {
+     "q": "I stopped at the beach. It has the biggest waves in California",
+     "a": [
+      "I stopped at the beach which has the biggest waves in California",
+      "I stopped at the beach that has the biggest waves in California"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 9.",
+   "mode": "text"
+  },
+  {
+   "id": "po-acentos",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "7. Acentos tónicos",
+   "text": "Escuche y repita:",
+   "lines": [
+    "Interesting",
+    "Chicago",
+    "biography",
+    "brilliant",
+    "vacation",
+    "musician",
+    "pedestrian"
+   ]
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Jazz y Nueva Orleans",
+   "paragraphs": [
+    "Es difícil hablar de jazz sin mencionar Nueva Orleans, la perla del Dixieland, donde los músicos negros reinventaron la música clásica del hombre blanco con ritmos sincopados y la sensibilidad de África. Es la ciudad más importante de Luisiana, junto al delta del Mississippi; su barrio francés, con balcones de hierro forjado, recuerda a Sevilla o Granada.",
+    "El Martes de Carnaval llena las calles de disfraces y orquestas de jazz. Al subir a Chicago, el jazz se volvió más urbano, sofisticado y melancólico: Louis Armstrong pasó el testigo a Duke Ellington y este a Miles Davis. Para el libro, el jazz es espontaneidad y exploración continua."
+   ],
+   "expressions": [
+    "Dixieland",
+    "Old South",
+    "French Quarter",
+    "Mardi Gras",
+    "the windy city",
+    "Big Band"
+   ]
+  },
+  {
+   "id": "dtp-cancion",
+   "type": "song",
+   "section": "De todo un poco",
+   "title": "Shortenin' Bread",
+   "credit": "Canción tradicional (Arreglos Ph. Lombardo)",
+   "stanzas": [
+    [
+     [
+      "Put on the skillet",
+      "Coge la sartén"
+     ],
+     [
+      "Put on the lid",
+      "Pon la tapadera"
+     ],
+     [
+      "Mammy's going to make",
+      "Mammy va a hacer una tortita"
+     ],
+     [
+      "A little shortenin' bread",
+      "Y no va a hacer sólo eso"
+     ],
+     [
+      "That ain't all she's going to do",
+      "También hará un cafetito"
+     ],
+     [
+      "Mammy's going to make a little coffee too",
+      ""
+     ]
+    ],
+    [
+     [
+      "CHORUS: Mammy's little baby loves shortenin' shortenin'",
+      "ESTRIBILLO: Al bebé de Mammy le encanta la tortita"
+     ],
+     [
+      "Mammy's little baby loves shortenin' bread (bis)",
+      "Al bebé de Mammy le encanta la tortita (bis)"
+     ]
+    ],
+    [
+     [
+      "Up in the morning",
+      "Por la mañana"
+     ],
+     [
+      "And Mammy said:",
+      "Mammy dijo al levantarse"
+     ],
+     [
+      "\"Why my children",
+      "«¿Por qué están mis niños"
+     ],
+     [
+      "They still in bed?\"",
+      "en la cama todavía?»"
+     ],
+     [
+      "Send for the doctor, the doctor said:",
+      "Mandó buscar al doctor, que dijo:"
+     ],
+     [
+      "\"Feed the children some shortenin' bread!\"",
+      "«Déles a los niños de comer una tortita.»"
+     ]
+    ],
+    [
+     [
+      "(CHORUS)",
+      "(ESTRIBILLO)"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "dtp-cv",
+   "type": "fill",
+   "section": "De todo un poco",
+   "title": "Mary Jackson's Promotion",
+   "instruction": "Utilice la información de este «curriculum vitae» y complete el artículo periodístico que anuncia el nombramiento de Mary Jackson.",
+   "context": [
+    "CURRICULUM VITAE",
+    "NAME: Mary Jackson · AGE: 30 · ADDRESS: 587 Elm Road, San Antonio, Texas",
+    "EDUCATION — 1980-82: Stanford University, California. Master of Business Administration (M.B.A.). 1976-80: University of Nebraska, Lincoln, Nebraska. B.A. Economics. 1972-76: John F. Kennedy High School, Omaha, Nebraska. High School Diploma.",
+    "JOB EXPERIENCE — 1988-present: Banking Corporation, San Antonio, Texas. Regional manager for the Southwest. 1984-88: ATC, Montreal, Canada. Sales Manager. 1982-84: Canadian Trading, Vancouver, Canada. Assistant Export Manager.",
+    "LEISURE TIME ACTIVITIES: Scuba diving, tennis"
+   ],
+   "items": [
+    {
+     "text": "Mary {1}, 30, has been named {2} for the Southwest by San Antonio's Banking Corporation.",
+     "a": [
+      [
+       "Jackson"
+      ],
+      [
+       "regional manager"
+      ]
+     ]
+    },
+    {
+     "text": "Ms. Jackson, who {1} in Omaha, {2}, on December 28, 1958, graduated from John F. Kennedy {3} in Omaha, in {4}.",
+     "a": [
+      [
+       "was born"
+      ],
+      [
+       "Nebraska"
+      ],
+      [
+       "High School"
+      ],
+      [
+       "1976"
+      ]
+     ]
+    },
+    {
+     "text": "She has a B.A. in {1} from the University {2} and an {3} from {4} University.",
+     "a": [
+      [
+       "Economics"
+      ],
+      [
+       "of Nebraska"
+      ],
+      [
+       "M.B.A.",
+       "MBA"
+      ],
+      [
+       "Stanford"
+      ]
+     ]
+    },
+    {
+     "text": "Before moving to {1}, Ms. Jackson lived in {2} for {3} years.",
+     "a": [
+      [
+       "San Antonio"
+      ],
+      [
+       "Canada"
+      ],
+      [
+       "six",
+       "6"
+      ]
+     ]
+    },
+    {
+     "text": "She worked for Canadian Trading in {1} and {2} in Montreal.",
+     "a": [
+      [
+       "Vancouver"
+      ],
+      [
+       "ATC",
+       "for ATC"
+      ]
+     ]
+    },
+    {
+     "text": "In her free time, Ms. Jackson enjoys scuba diving and {1}.",
+     "a": [
+      [
+       "tennis"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

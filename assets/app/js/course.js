@@ -34,14 +34,15 @@ export const UNITS = [
   {
     number: 3,
     title: "Experiencias y comunicación",
-    book: "Libro 2",
+    book: "Libro 2 · págs. 104–148",
     color: "green",
     lessons: [
-      { id: "u3d1", title: "Una cita", icon: "💐" },
-      { id: "u3d2", title: "Una vida", icon: "📖" },
-      { id: "u3d3", title: "Una tormenta en Nueva Orleans", icon: "⛈️" },
-      { id: "u3d4", title: "The Blue Lagoon", icon: "🎷" },
-      { id: "u3d5", title: "En el aeropuerto", icon: "✈️" },
+      { id: "u3d1", title: "Una cita", icon: "💐", activities: 12, engine: true },
+      { id: "u3d2", title: "Una vida", icon: "📖", activities: 13, engine: true },
+      { id: "u3d3", title: "Una tormenta en Nueva Orleans", icon: "⛈️", activities: 13, engine: true },
+      { id: "u3d4", title: "The Blue Lagoon", icon: "🎷", activities: 13, engine: true },
+      { id: "u3d5", title: "En el aeropuerto", icon: "✈️", activities: 12, engine: true },
+      { id: "u3r", title: "Repaso de la Unidad 3", icon: "🏆", activities: 18, engine: true, review: true },
     ],
   },
   {

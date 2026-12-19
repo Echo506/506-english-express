@@ -11,7 +11,7 @@ const TYPE_LABELS = {
   dialogue: "Diálogo", vocabulary: "Vocabulario", phrases: "Expresiones", transform: "Práctica oral",
   respond: "Práctica oral", repeat: "Pronunciación", reading: "Lectura", song: "Canción", match: "Relacionar",
   fill: "Completar", choice: "Elegir", quiz: "Cuestionario", table: "Tabla", translate: "Traducción", idioms: "Expresiones",
-  songref: "Canción", open: "Adivinanza", wordsearch: "Sopa de letras",
+  songref: "Canción", open: "Adivinanza", wordsearch: "Sopa de letras", crossword: "Crucigrama",
 };
 
 // ------------------------------------------------------------------ voz (pronunciación)
@@ -519,6 +519,41 @@ const RENDERERS = {
       h("div", { class: "ws-wrap" }, grid, list), this.actions(reveal)];
   },
 
+  crossword(a) {
+    const width = Math.max(...a.rows.map((row) => row.offset + row.answer.length));
+    const keyCol = a.rows[0].offset;
+    const grid = h("div", { class: "cw-grid", style: `grid-template-columns: 2.2rem repeat(${width}, minmax(0, 1fr))` });
+    const fields = a.rows.map((row, r) => {
+      const cells = [];
+      grid.append(h("span", { class: "cw-num" }, String(row.n)));
+      for (let c = 0; c < width; c++) {
+        const inside = c >= row.offset && c < row.offset + row.answer.length;
+        if (!inside) { grid.append(h("span", { class: "cw-void", "aria-hidden": "true" })); continue; }
+        const cell = h("input", { type: "text", maxlength: "1", class: `cw-cell${c === keyCol ? " is-key" : ""}`, autocomplete: "off", autocapitalize: "characters", spellcheck: "false",
+          "aria-label": `Palabra ${row.n}, letra ${c - row.offset + 1} de ${row.answer.length}` });
+        cell.addEventListener("input", () => {
+          cell.value = cell.value.slice(-1).toUpperCase();
+          if (cell.value) cells[cells.indexOf(cell) + 1]?.focus();
+        });
+        cell.addEventListener("keydown", (event) => {
+          if (event.key === "Backspace" && !cell.value) cells[cells.indexOf(cell) - 1]?.focus();
+        });
+        cells.push(cell);
+        grid.append(cell);
+      }
+      const wrap = { classList: { toggle: (name, on) => cells.forEach((cell) => cell.classList.toggle(name, on)), add: (...names) => cells.forEach((cell) => cell.classList.add(...names)), remove: (...names) => cells.forEach((cell) => cell.classList.remove(...names)) } };
+      const input = {
+        get value() { return cells.every((cell) => cell.value) ? cells.map((cell) => cell.value).join("") : cells.map((cell) => cell.value).join("").trim(); },
+        set value(v) { [...v].forEach((letter, i) => cells[i] && (cells[i].value = letter)); },
+      };
+      return { input, wrap, accepted: [row.answer] };
+    });
+    const clues = h("ol", { class: "cw-clues", lang: "en" }, a.rows.map((row) => h("li", { value: String(row.n) }, row.clue)));
+    const key = h("p", { class: "suggestion", hidden: true }, "Palabra de la columna gris: ", h("strong", { lang: "en" }, a.keyLabel));
+    const [check, reveal] = this.gradedCheck(fields, { onAllCorrect: () => (key.hidden = false), revealLabel: "Ver soluciones" });
+    return [h("p", { class: "instruction" }, a.instruction), h("div", { class: "cw-wrap" }, h("div", { class: "cw-scroll" }, grid), clues), key, this.actions(check, reveal)];
+  },
+
   song(a) {
     return [h("p", { class: "credit" }, a.credit),
       h("div", { class: "song" }, a.stanzas.map((stanza) => h("div", { class: "stanza" }, stanza.map(([en, es]) => h("div", { class: "song-line" }, h("span", { lang: "en" }, en), h("span", { class: "es" }, es)))))),
@@ -586,7 +621,8 @@ const RENDERERS = {
     } else {
       buttons = this.gradedCheck(fields);
     }
-    return [a.instruction ? h("p", { class: "instruction" }, a.instruction) : null, ...images,
+    const context = a.context?.length ? h("aside", { class: "doc-card", lang: "en" }, a.context.map((line, i) => h(i === 0 ? "h3" : "p", {}, line))) : null;
+    return [a.instruction ? h("p", { class: "instruction" }, a.instruction) : null, ...images, context,
       a.graded === false ? h("p", { class: "hint" }, "Las soluciones de este ejercicio están en el anexo del libro: no se califica automáticamente.") : null,
       h("div", { class: "fill-list" }, items), this.actions(...buttons)];
   },
@@ -605,7 +641,7 @@ const RENDERERS = {
         },
       };
     });
-    return [h("div", { class: "choice-list" }, fields.map((f) => f.wrap)), this.actions(...this.gradedCheck(fields))];
+    return [a.instruction ? h("p", { class: "instruction" }, a.instruction) : null, h("div", { class: "choice-list" }, fields.map((f) => f.wrap)), this.actions(...this.gradedCheck(fields))];
   },
 
   quiz(a) {

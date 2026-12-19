@@ -1,0 +1,801 @@
+{
+ "id": "u3d5",
+ "unit": 3,
+ "delivery": 5,
+ "book": "Libro 2 · 3.5 · págs. 136–143",
+ "title": "En el aeropuerto",
+ "summary": "Preferencias, situar las cosas en el tiempo, la obligación y las opiniones; have been, yet, already y el presente continuo con valor de futuro.",
+ "icon": "✈️",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "En el aeropuerto",
+   "intro": "En el mostrador del aeropuerto de New Orleans: Tom regresa a L.A. y Bárbara toma un vuelo para Nueva York.",
+   "audio": "assets/En%20el%20aeropuerto.mp4",
+   "lines": [
+    [
+     "Announcement on the intercom system",
+     "Flight number 503 to Miami is now boarding. Passengers are kindly requested to proceed to Gate Number Six..."
+    ],
+    [
+     "Alpha Airlines check-in clerk",
+     "Are you both on the Alpha Airlines flight to New York?"
+    ],
+    [
+     "Tom",
+     "The lady is; I'm on the L.A. flight. I've already checked in."
+    ],
+    [
+     "Clerk",
+     "That flight's been delayed. It's now leaving at 11:30. Can I have your ticket, Miss? Would you prefer a seat in the smoking or the non-smoking section?"
+    ],
+    [
+     "Barbara",
+     "Smoking, please, and a window seat, if that's possible."
+    ],
+    [
+     "Clerk",
+     "Yes. Here's your boarding card. You have to be at Gate Fourteen twenty minutes before departure. Have a good flight!"
+    ],
+    null,
+    [
+     "Tom",
+     "Well, Barbara, you're on your way back to the Big Apple... You know something, I didn't really like you when I first met you."
+    ],
+    [
+     "Barbara",
+     "I didn't like you either."
+    ],
+    [
+     "Tom",
+     "I hope you've changed your mind!"
+    ],
+    [
+     "Barbara",
+     "Mmmm... maybe. I hope we work together again sometime, and then I'll tell you."
+    ],
+    [
+     "Tom",
+     "Well, the last two weeks have been a lot of fun."
+    ],
+    [
+     "Barbara",
+     "Do you remember the night at \"The Blue Lagoon\"?"
+    ],
+    [
+     "Tom",
+     "Your friend Jack was so funny. I've never laughed so much in my life."
+    ],
+    [
+     "Barbara",
+     "I think we were all a bit drunk."
+    ],
+    [
+     "Tom",
+     "And remember the storm?"
+    ],
+    [
+     "Barbara",
+     "Do you know, I really believed that story about the crocodile!"
+    ],
+    [
+     "Tom",
+     "I swear it was true! It was right there in front of you."
+    ],
+    [
+     "Barbara",
+     "Don't start again!"
+    ],
+    [
+     "Announcement over the intercom system",
+     "Flight Number 352 to New York is now boarding. Passengers are kindly requested to proceed to Gate Fourteen."
+    ],
+    [
+     "Barbara",
+     "Oh, God! That's my flight. I've got to go... I hate saying goodbye."
+    ],
+    [
+     "Tom",
+     "So do I..."
+    ],
+    [
+     "Barbara",
+     "See you sometime. Bye, Tom."
+    ],
+    [
+     "Tom",
+     "Hey, wait a minute! I haven't heard you sing yet! Call me in L.A. and leave a song on my answering machine."
+    ]
+   ],
+   "gist": "En el aeropuerto de Nueva Orleans, Barbara factura para Nueva York y Tom espera su vuelo retrasado a Los Ángeles. Recuerdan las dos semanas juntos —la noche en el «Blue Lagoon» y la tormenta— y reconocen que al principio no se caían bien. Se despiden y Tom le pide que le deje una canción en su contestador."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 3.5",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "announcement",
+       "anuncio"
+      ],
+      [
+       "intercom",
+       "altavoz"
+      ],
+      [
+       "passenger",
+       "pasajero"
+      ],
+      [
+       "gate",
+       "puerta"
+      ],
+      [
+       "airline",
+       "línea aérea"
+      ],
+      [
+       "check-in",
+       "registro"
+      ],
+      [
+       "lady",
+       "señora"
+      ],
+      [
+       "ticket",
+       "billete"
+      ],
+      [
+       "seat",
+       "asiento"
+      ],
+      [
+       "section",
+       "sección"
+      ],
+      [
+       "window",
+       "ventana"
+      ],
+      [
+       "boarding card",
+       "tarjeta de embarque"
+      ],
+      [
+       "departure",
+       "salida"
+      ],
+      [
+       "the Big Apple *",
+       "Nueva York"
+      ],
+      [
+       "mind",
+       "intención"
+      ],
+      [
+       "night",
+       "noche"
+      ],
+      [
+       "story",
+       "cuento"
+      ],
+      [
+       "song",
+       "canción"
+      ],
+      [
+       "answering machine",
+       "contestador"
+      ],
+      "—",
+      [
+       "airport",
+       "aeropuerto"
+      ],
+      [
+       "airplane/plane",
+       "avión"
+      ],
+      [
+       "station",
+       "estación"
+      ],
+      [
+       "platform",
+       "andén"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "delayed",
+       "retrasado"
+      ],
+      [
+       "fun",
+       "divertido/a"
+      ],
+      [
+       "funny",
+       "gracioso/a"
+      ],
+      [
+       "drunk",
+       "bebido, borracho"
+      ],
+      [
+       "true",
+       "verdadero/a"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to board",
+       "embarcar"
+      ],
+      [
+       "to proceed",
+       "dirigirse"
+      ],
+      [
+       "to check in",
+       "registrar"
+      ],
+      [
+       "to meet (met/have met)",
+       "encontrarse"
+      ],
+      [
+       "to change one's mind",
+       "cambiar de idea"
+      ],
+      [
+       "to laugh",
+       "reír"
+      ],
+      [
+       "to tell (told, have told)",
+       "contar"
+      ],
+      [
+       "to swear (swore/have sworn)",
+       "jurar"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "kindly",
+       "amablemente"
+      ],
+      [
+       "both",
+       "ambos"
+      ],
+      [
+       "already",
+       "ya"
+      ],
+      [
+       "on the way",
+       "de camino"
+      ],
+      [
+       "on the way back",
+       "en el camino de vuelta"
+      ],
+      [
+       "really",
+       "realmente"
+      ],
+      [
+       "either",
+       "tampoco (después de una negación)"
+      ],
+      [
+       "sure",
+       "seguramente"
+      ],
+      [
+       "together",
+       "juntos"
+      ],
+      [
+       "again",
+       "otra vez"
+      ],
+      [
+       "sometime",
+       "algún día"
+      ],
+      [
+       "last",
+       "por último"
+      ],
+      [
+       "never",
+       "nunca"
+      ],
+      [
+       "so much",
+       "tanto"
+      ],
+      [
+       "a lot of",
+       "mucho"
+      ],
+      [
+       "a bit",
+       "un poco"
+      ],
+      [
+       "right there",
+       "allí mismo"
+      ],
+      [
+       "yet",
+       "todavía"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Preferencias, tiempo, obligación y opiniones",
+   "groups": [
+    {
+     "title": "1. Preguntar y contestar sobre preferencias",
+     "items": [
+      [
+       "Would you prefer a seat in the smoking or the non-smoking section?",
+       "¿Preferiría un asiento en la sección de fumadores o no-fumadores?"
+      ],
+      [
+       "Do you want a seat in the smoking or in the non-smoking section?",
+       "¿Quiere un sitio en la sección de fumadores o no-fumadores?"
+      ],
+      [
+       "Would you like cake or ice cream?",
+       "¿Quiere pastel o helado?"
+      ],
+      [
+       "I'd like cake",
+       "Me gusta más el pastel"
+      ],
+      [
+       "I prefer ice cream",
+       "Prefiero helado"
+      ],
+      [
+       "I'd like both",
+       "Me gustarían los dos"
+      ],
+      [
+       "I'd rather have cake",
+       "Preferiría pastel"
+      ]
+     ]
+    },
+    {
+     "title": "2. Situar las cosas en el tiempo",
+     "items": [
+      [
+       "I've already checked in",
+       "Ya facturé el equipaje"
+      ],
+      [
+       "The flight's been delayed until (till) 11:30",
+       "El vuelo ha sido retrasado hasta las 11 h 30"
+      ],
+      [
+       "I haven't checked in yet",
+       "Todavía no he facturado el equipaje"
+      ],
+      [
+       "Please go to Gate Fourteen twenty minutes before departure",
+       "Haga el favor de ir a la puerta 14, veinte minutos antes de la salida"
+      ],
+      [
+       "Please come to my house after you take Jane to the airport",
+       "Haga el favor de venir a mi casa después de llevar a Jane al aeropuerto"
+      ],
+      [
+       "I didn't like you when I met you, but I like you now",
+       "No me agradó usted cuando le conocí, pero ahora le aprecio"
+      ],
+      [
+       "I'd like to work with you again",
+       "Me gustaría volver a trabajar con usted"
+      ],
+      [
+       "Have you ever laughed so much in your life?",
+       "¿Ha reído tanto alguna vez en su vida?"
+      ],
+      [
+       "I haven't heard you sing yet",
+       "Todavía no lo he oído cantar"
+      ],
+      [
+       "I've already heard you sing",
+       "Ya lo he oído cantar"
+      ]
+     ]
+    },
+    {
+     "title": "3. Expresar la obligación",
+     "items": [
+      [
+       "You must be at Gate Fourteen in an hour",
+       "Tiene que estar en la Puerta 14 dentro de una hora"
+      ],
+      [
+       "I've got to go / I have to go / I must go",
+       "Tengo que irme / Debo marcharme"
+      ]
+     ]
+    },
+    {
+     "title": "4. Expresar un ruego, una opinión acerca de acontecimientos pasados o futuros",
+     "items": [
+      [
+       "I hope you've changed your mind",
+       "Espero que haya cambiado de opinión"
+      ],
+      [
+       "I hope you change your mind",
+       "Espero que cambie de opinión"
+      ],
+      [
+       "I think you'll change your mind",
+       "Creo que cambiará de opinión"
+      ],
+      [
+       "I think we were all a bit drunk",
+       "Creo que estábamos todos un poco borrachos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-have-come",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"Came / have come\"",
+   "listen": [],
+   "example": {
+    "q": "He went to Tokyo on business last year. Many times",
+    "a": "He's been to Tokyo on business many times"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "The Company made excellent profits in February. Since March",
+     "a": [
+      "The Company's made excellent profits since March",
+      "The Company has made excellent profits since March",
+      "The Company has made excellent profits since March"
+     ]
+    },
+    {
+     "q": "The boss traveled to China on business in July. Often",
+     "a": [
+      "The boss has often traveled to China on business",
+      "The boss has often travelled to China on business",
+      "The boss's often traveled to China on business"
+     ]
+    },
+    {
+     "q": "Jane took a coast-to-coast trip",
+     "a": [
+      "Jane's taken a coast-to-coast trip",
+      "Jane has taken a coast-to-coast trip"
+     ]
+    },
+    {
+     "q": "The company invested a lot last year. Recently",
+     "a": [
+      "The company has invested a lot recently",
+      "The company has recently invested a lot"
+     ]
+    },
+    {
+     "q": "She got very fat during the winter. In the last few months",
+     "a": [
+      "She's got very fat in the last few months",
+      "She has got very fat in the last few months",
+      "She's gotten very fat in the last few months",
+      "She has gotten very fat in the last few months"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 45.",
+   "mode": "text"
+  },
+  {
+   "id": "po-irregulares",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. Algunos verbos irregulares",
+   "listen": [],
+   "example": {
+    "q": "Did Mary sing last night? Yes",
+    "a": "Yes, she sang last night"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Did you meet the Smiths at the party? Yes",
+     "a": [
+      "Yes, I met the Smiths at the party"
+     ]
+    },
+    {
+     "q": "Did you make your sweater? Yes",
+     "a": [
+      "Yes, I made my sweater"
+     ]
+    },
+    {
+     "q": "Did they leave this morning? Yes",
+     "a": [
+      "Yes, they left this morning"
+     ]
+    },
+    {
+     "q": "Did you get me a drink? Yes",
+     "a": [
+      "Yes, I got you a drink"
+     ]
+    },
+    {
+     "q": "Did Susan see her mother? Yes",
+     "a": [
+      "Yes, she saw her mother"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 57.",
+   "mode": "text"
+  },
+  {
+   "id": "po-preferencias",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. Preferencias",
+   "listen": [],
+   "example": {
+    "q": "Chocolate / vanilla ice cream",
+    "a": "Do you prefer chocolate or vanilla ice cream?"
+   },
+   "instruction": "Haga ahora preguntas:",
+   "items": [
+    {
+     "q": "A seat in the smoking / non-smoking section",
+     "a": [
+      "Do you prefer a seat in the smoking or the non-smoking section?"
+     ]
+    },
+    {
+     "q": "A window seat / an aisle seat",
+     "a": [
+      "Do you prefer a window seat or an aisle seat?"
+     ]
+    },
+    {
+     "q": "A fish dish / a meat dish",
+     "a": [
+      "Do you prefer a fish dish or a meat dish?"
+     ]
+    },
+    {
+     "q": "The gray sweater / the red one",
+     "a": [
+      "Do you prefer the gray sweater or the red one?"
+     ]
+    }
+   ],
+   "ref": null,
+   "mode": "text"
+  },
+  {
+   "id": "po-leaving",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"The plane is leaving in...\"",
+   "listen": [],
+   "example": {
+    "q": "The plane left five minutes ago. In ten minutes",
+    "a": "The plane is leaving in ten minutes"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "My mother came to see us last Christmas. Next Christmas",
+     "a": [
+      "My mother is coming to see us next Christmas"
+     ]
+    },
+    {
+     "q": "Jack met Jane outside the theater yesterday. In an hour",
+     "a": [
+      "Jack is meeting Jane outside the theater in an hour"
+     ]
+    },
+    {
+     "q": "We gave Frances a book for her last birthday. Next birthday",
+     "a": [
+      "We're giving Frances a book for her next birthday"
+     ]
+    },
+    {
+     "q": "I traveled around France last summer. This summer",
+     "a": [
+      "I'm traveling around France this summer",
+      "I'm travelling around France this summer"
+     ]
+    },
+    {
+     "q": "They got Pam a record for her birthday last Thursday. Next Saturday",
+     "a": [
+      "They're getting Pam a record for her birthday next Saturday"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 43.",
+   "mode": "text"
+  },
+  {
+   "id": "po-yet-already",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"Yet\" y \"already\"",
+   "listen": [],
+   "example": {
+    "q": "I've already heard you sing",
+    "a": "I haven't heard you sing yet"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos:",
+   "items": [
+    {
+     "q": "He hasn't checked in yet",
+     "a": [
+      "He's already checked in",
+      "He has already checked in"
+     ]
+    },
+    {
+     "q": "They've already gone to Japan",
+     "a": [
+      "They haven't gone to Japan yet"
+     ]
+    },
+    {
+     "q": "We haven't bought our tickets yet",
+     "a": [
+      "We've already bought our tickets",
+      "We have already bought our tickets"
+     ]
+    },
+    {
+     "q": "I've already seen \"Some Like It Hot\"",
+     "a": [
+      "I haven't seen \"Some Like It Hot\" yet"
+     ]
+    },
+    {
+     "q": "Karen hasn't gone on vacation yet",
+     "a": [
+      "Karen has already gone on vacation"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 24.",
+   "mode": "text"
+  },
+  {
+   "id": "po-entonacion",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "6. Pronunciación y entonación",
+   "text": "Escuche atentamente la entonación de la frase y repita. No olvide pronunciar la «h» en «hope» y la «th» en «think».",
+   "lines": [
+    "I hope you know how to scramble eggs!",
+    "I think she sings very well",
+    "They think we're a bit drunk",
+    "I hope Art and Harry have some money.",
+    "I'm broke!",
+    "I think it'll be a sunny day tomorrow",
+    "We hope you've changed your mind about us!"
+   ]
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Transportes",
+   "paragraphs": [
+    "Antes de la Segunda Guerra Mundial, Los Ángeles tenía una buena red de tranvías, que cayó en desuso con la llegada del coche y las autopistas; hoy, con las «freeways» saturadas, se construye un tímido metro. El «subway» de Nueva York funciona las 24 horas, aunque se aconseja evitarlo de madrugada, y en Boston circula el «T», uno de los metros más antiguos.",
+    "El tren perdió terreno frente al avión, mucho más rápido (Washington–Boston: 8 horas en tren, una hora y cuarto en avión), aunque Amtrak intenta recuperar su mística. Los autobuses de larga distancia (Greyhound, Trailways) ofrecen un servicio barato y correcto. Para elegir compañía aérea, el libro recomienda pasar por una agencia de viajes."
+   ],
+   "expressions": [
+    "freeway",
+    "subway",
+    "the T",
+    "Time is money",
+    "Amtrak",
+    "Greyhound"
+   ]
+  },
+  {
+   "id": "dtp-documentos",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Voces y documentos",
+   "instruction": "Busque las voces y las escenas que corresponden a estos documentos y complete las casillas con el número correcto.",
+   "listening": true,
+   "graded": false,
+   "left": [
+    "Manhattan Class Company — Class 1 Acts (Nat Horne Theatre)",
+    "Blue Note — jazz club & restaurant",
+    "Spirit of New York — day & evening cruises",
+    "Mickey Mantle's — restaurant and sports bar",
+    "TWA — boarding pass"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "maneras",
+   "type": "idioms",
+   "section": "Maneras de hablar",
+   "title": "Maneras de hablar",
+   "items": [
+    [
+     "To toot one's horn",
+     "(tocar la trompeta)",
+     "Ser fanfarrón"
+    ],
+    [
+     "To lead a dog's life",
+     "",
+     "Llevar una vida de perro"
+    ],
+    [
+     "To drink like a fish",
+     "(beber como un pez)",
+     "Beber como una esponja"
+    ],
+    [
+     "Cat got your tongue?",
+     "(¿el gato te cogió la lengua?)",
+     "¿Te ha comido la lengua el gato?"
+    ]
+   ]
+  }
+ ]
+}

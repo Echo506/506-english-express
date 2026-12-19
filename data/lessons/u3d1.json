@@ -1,0 +1,831 @@
+{
+ "id": "u3d1",
+ "unit": 3,
+ "delivery": 1,
+ "book": "Libro 2 · 3.1 · págs. 104–111",
+ "title": "Una cita",
+ "summary": "Hablar por teléfono, pedir una cita e informarse sobre alguien; el pasado de to be, el pretérito, who y while.",
+ "icon": "💐",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "Una cita",
+   "intro": "Bárbara vuelve a Nueva York. Llega a la oficina de \"Thirty Minutes\".",
+   "audio": "assets/Una%20cita.mp4",
+   "lines": [
+    [
+     "Barbara",
+     "Hi, everyone!"
+    ],
+    [
+     "Various voices",
+     "Hi, Barbara! How was Houston? What was Ronald Jordan like?"
+    ],
+    [
+     "Barbara",
+     "Houston was fine, but Ronald Jordan was a real bore... Any important messages, Jean?"
+    ],
+    [
+     "Jean",
+     "Yes. There were several calls from the New Orleans office. You have to call Ruth Goldstein, the head researcher there, about the jazz documentary. The number's on your desk."
+    ],
+    null,
+    [
+     "Switchboard operator",
+     "L.T.V., good morning!"
+    ],
+    [
+     "Barbara",
+     "I'd like to speak to Ruth Goldstein, extension 428, please."
+    ],
+    [
+     "Switchboard operator",
+     "I'll put you through... I'm sorry, she's on the line. Can I put you on hold?"
+    ],
+    [
+     "Barbara",
+     "Uh, no. Can I speak to her assistant?"
+    ],
+    [
+     "Switchboard operator",
+     "Yes. I'll put you through to Kevin Ryan."
+    ],
+    null,
+    [
+     "Kevin",
+     "Kevin Ryan."
+    ],
+    [
+     "Barbara",
+     "Hello, Kevin. This is Barbara Rivers speaking. I'm returning Ruth Goldstein's call. She phoned while I was out."
+    ],
+    [
+     "Kevin",
+     "Oh, hi, Barbara. Ruth wanted to make an appointment to discuss the jazz documentary. Can you come to our New Orleans office tomorrow at 3 p.m.?"
+    ],
+    [
+     "Barbara",
+     "Tomorrow?"
+    ],
+    [
+     "Kevin",
+     "Yes, the cameraman is already here."
+    ],
+    [
+     "Barbara",
+     "O.K. Tomorrow at three. See you then. Bye!"
+    ],
+    [
+     "Kevin",
+     "Goodbye, Barbara. Have a good flight!"
+    ],
+    [
+     "Barbara",
+     "Thanks."
+    ],
+    null,
+    [
+     "Jeff",
+     "Hi, Barbara! There's an urgent message..."
+    ],
+    [
+     "Barbara",
+     "I know. I called back. The meeting's tomorrow afternoon."
+    ],
+    [
+     "Jeff",
+     "Yeah. I'm sorry. We changed the schedule."
+    ],
+    [
+     "Barbara",
+     "Oh, well. But I wanted to stay in New York at least for a couple of days."
+    ],
+    [
+     "Jeff",
+     "Oh! and Barbara... There's something else. We won't stay in a hotel this time. We have a big house for the whole crew."
+    ],
+    [
+     "Barbara",
+     "Who's on the crew?"
+    ],
+    [
+     "Jeff",
+     "There's the cameraman who worked with us on the Van der Wildt interview—Tom Ryder, and..."
+    ],
+    [
+     "Barbara",
+     "Oh... great!"
+    ]
+   ],
+   "gist": "De vuelta en Nueva York, Barbara devuelve la llamada de la oficina de Nueva Orleans: le piden ir al día siguiente para hablar del documental sobre jazz. Jeff le cuenta que todo el equipo se alojará en una casa y que el camarógrafo será Tom Ryder."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 3.1",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "voice",
+       "voz"
+      ],
+      [
+       "bore",
+       "un pesado"
+      ],
+      [
+       "message",
+       "mensaje"
+      ],
+      [
+       "office",
+       "oficina"
+      ],
+      [
+       "head researcher",
+       "jefe de investigación"
+      ],
+      [
+       "documentary",
+       "documental"
+      ],
+      [
+       "number",
+       "número"
+      ],
+      [
+       "switchboard operator",
+       "telefonista"
+      ],
+      [
+       "extension",
+       "extensión"
+      ],
+      [
+       "appointment",
+       "cita"
+      ],
+      [
+       "flight",
+       "vuelo"
+      ],
+      [
+       "schedule",
+       "horario, programa"
+      ],
+      [
+       "house",
+       "casa"
+      ],
+      [
+       "crew",
+       "equipo"
+      ],
+      "—",
+      [
+       "letter",
+       "carta"
+      ],
+      [
+       "stamp",
+       "sello"
+      ],
+      [
+       "mail",
+       "correo"
+      ],
+      [
+       "mail box",
+       "buzón"
+      ],
+      [
+       "address",
+       "dirección, señas"
+      ],
+      [
+       "post office",
+       "oficina de correos"
+      ],
+      [
+       "postcard",
+       "tarjeta postal"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "various",
+       "varios, diversos"
+      ],
+      [
+       "several",
+       "varios"
+      ],
+      [
+       "urgent",
+       "urgente"
+      ],
+      [
+       "whole",
+       "entero(a)"
+      ],
+      "—",
+      [
+       "boring",
+       "aburrido"
+      ],
+      [
+       "interesting",
+       "interesante"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to put through",
+       "pasar (una llamada)"
+      ],
+      [
+       "to return (a call)",
+       "volver a llamar"
+      ],
+      [
+       "to phone",
+       "telefonear"
+      ],
+      [
+       "to discuss",
+       "discutir"
+      ],
+      [
+       "to call back",
+       "volver a llamar"
+      ],
+      "—",
+      [
+       "to be busy",
+       "estar atareado, ocupado"
+      ],
+      [
+       "to bore",
+       "aburrir"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "everyone",
+       "todo el mundo"
+      ],
+      [
+       "on the line",
+       "al habla"
+      ],
+      [
+       "on hold",
+       "a la espera"
+      ],
+      [
+       "while",
+       "mientras"
+      ],
+      [
+       "already",
+       "ya"
+      ],
+      [
+       "see you!",
+       "¡Hasta pronto!"
+      ],
+      [
+       "at least",
+       "al menos"
+      ],
+      [
+       "a couple of days",
+       "un par de días"
+      ],
+      [
+       "something",
+       "algo"
+      ],
+      [
+       "this time",
+       "esta vez"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Al teléfono y citas",
+   "groups": [
+    {
+     "title": "1. Identificarse por teléfono / decir por qué se llama",
+     "items": [
+      [
+       "This is Barbara Rivers speaking",
+       "Soy Bárbara Rivers"
+      ],
+      [
+       "I'm calling about the documentary",
+       "Le llamo a propósito del documental"
+      ],
+      [
+       "I'm returning her call",
+       "La vuelvo a llamar"
+      ]
+     ]
+    },
+    {
+     "title": "2. Frases útiles por teléfono",
+     "items": [
+      [
+       "I'll put you through",
+       "Se lo / la paso"
+      ],
+      [
+       "She's on the line",
+       "Está al habla"
+      ],
+      [
+       "Her phone's busy",
+       "Su teléfono suena ocupado"
+      ],
+      [
+       "Can I put you on hold?",
+       "¿Le pongo en espera?"
+      ],
+      [
+       "Do you want to hold for a moment?",
+       "¿Quiere esperar un momento?"
+      ],
+      [
+       "Please hold the line",
+       "Haga el favor de esperar"
+      ],
+      [
+       "He isn't in",
+       "No está"
+      ],
+      [
+       "She's in a meeting",
+       "Está en una reunión"
+      ],
+      [
+       "Can you call back later?",
+       "¿Puede llamar más tarde?"
+      ],
+      [
+       "Can she call you back?",
+       "¿Le puede volver a llamar a usted?"
+      ],
+      [
+       "Can I have your number?",
+       "¿Puede darme su número?"
+      ],
+      [
+       "I'm sorry, I think I have the wrong number",
+       "Lo siento. Creo que me equivoqué de número"
+      ]
+     ]
+    },
+    {
+     "title": "3. Pedir una cita",
+     "items": [
+      [
+       "I want to make an appointment",
+       "Quiero pedir una cita"
+      ],
+      [
+       "I'd like to set up a meeting",
+       "Quisiera organizar una reunión"
+      ],
+      [
+       "Is tomorrow at 3 p.m. O.K.?",
+       "¿Le conviene mañana a las tres de la tarde?"
+      ]
+     ]
+    },
+    {
+     "title": "4. Informarse sobre alguien",
+     "items": [
+      [
+       "Who's on the crew?",
+       "¿Quién está en el equipo?"
+      ],
+      [
+       "What's he like?",
+       "¿Cómo es?"
+      ],
+      [
+       "What does she do?",
+       "¿Qué hace (ella)?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-i-was",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"I was\"",
+   "listen": [
+    "I was, you were, he was/she was/it was, we were, you were, they were"
+   ],
+   "example": {
+    "q": "He's in Tokyo. Last week",
+    "a": "He was in Tokyo last week"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Jack and Diane are in L.A. Last year",
+     "a": [
+      "Jack and Diane were in L.A. last year"
+     ]
+    },
+    {
+     "q": "We're so happy to see you! Yesterday",
+     "a": [
+      "We were so happy to see you yesterday"
+     ]
+    },
+    {
+     "q": "I'm in a coffee shop. At five o'clock",
+     "a": [
+      "I was in a coffee shop at five o'clock"
+     ]
+    },
+    {
+     "q": "Kathy's in New York. On Friday",
+     "a": [
+      "Kathy was in New York on Friday"
+     ]
+    },
+    {
+     "q": "It's sunny. Yesterday",
+     "a": [
+      "It was sunny yesterday"
+     ]
+    },
+    {
+     "q": "The president and vice-president of Texas Oil are in a meeting. Yesterday",
+     "a": [
+      "The president and vice-president of Texas Oil were in a meeting yesterday"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 56.",
+   "mode": "text"
+  },
+  {
+   "id": "po-was-i",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"Was I?\"",
+   "listen": [],
+   "example": {
+    "q": "Was Jane in Europe last summer? Yes",
+    "a": "Yes, she was in Europe last summer"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos:",
+   "items": [
+    {
+     "q": "Were the children in the garden yesterday? No",
+     "a": [
+      "No, they weren't in the garden yesterday"
+     ]
+    },
+    {
+     "q": "Were Jeff's friends happy to see him? Yes",
+     "a": [
+      "Yes, they were happy to see him"
+     ]
+    },
+    {
+     "q": "Was Kathy in Seattle last month? No",
+     "a": [
+      "No, she wasn't in Seattle last month"
+     ]
+    },
+    {
+     "q": "Was the engineer working in Saudi Arabia? Yes",
+     "a": [
+      "Yes, he was working in Saudi Arabia",
+      "Yes, she was working in Saudi Arabia"
+     ]
+    },
+    {
+     "q": "Were your parents in Bermuda last week? No",
+     "a": [
+      "No, they weren't in Bermuda last week"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 56.",
+   "mode": "text"
+  },
+  {
+   "id": "po-preterito",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. El pretérito",
+   "listen": [],
+   "example": {
+    "q": "I always return her calls. Yesterday",
+    "a": "I returned her call yesterday"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "She calls me every day. This morning",
+     "a": [
+      "She called me this morning"
+     ]
+    },
+    {
+     "q": "I want to set up an interview. Yesterday",
+     "a": [
+      "I wanted to set up an interview yesterday"
+     ]
+    },
+    {
+     "q": "Tom's working with us. Last month",
+     "a": [
+      "Tom worked with us last month"
+     ]
+    },
+    {
+     "q": "She's changing her clothes. This afternoon",
+     "a": [
+      "She changed her clothes this afternoon"
+     ]
+    },
+    {
+     "q": "Kevin and Ruth always work a lot. Last week",
+     "a": [
+      "Kevin and Ruth worked a lot last week"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 44.",
+   "mode": "text"
+  },
+  {
+   "id": "po-stop",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"Stop!\"",
+   "listen": [],
+   "example": {
+    "q": "You smoke too much",
+    "a": "Please stop smoking"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "You talk too much",
+     "a": [
+      "Please stop talking"
+     ]
+    },
+    {
+     "q": "You eat too much",
+     "a": [
+      "Please stop eating"
+     ]
+    },
+    {
+     "q": "You drink too much",
+     "a": [
+      "Please stop drinking"
+     ]
+    },
+    {
+     "q": "You work too much",
+     "a": [
+      "Please stop working"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 61.",
+   "mode": "text"
+  },
+  {
+   "id": "po-who",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"Who\"",
+   "listen": [],
+   "example": {
+    "q": "The cameraman is very good. He worked with us yesterday",
+    "a": "The cameraman, who worked with us yesterday, is very good"
+   },
+   "instruction": "Haga ahora frases con \"who\":",
+   "items": [
+    {
+     "q": "The cook is excellent. He prepared dinner yesterday",
+     "a": [
+      "The cook, who prepared dinner yesterday, is excellent"
+     ]
+    },
+    {
+     "q": "The engineers are very good. They worked with us yesterday",
+     "a": [
+      "The engineers, who worked with us yesterday, are very good"
+     ]
+    },
+    {
+     "q": "The new vice-president is really boring. She talked to me yesterday",
+     "a": [
+      "The new vice-president, who talked to me yesterday, is really boring"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 9.",
+   "mode": "text"
+  },
+  {
+   "id": "po-while",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. \"While\"",
+   "listen": [],
+   "example": {
+    "q": "She called. I was out",
+    "a": "She called while I was out"
+   },
+   "instruction": "Haga ahora frases con \"while\":",
+   "items": [
+    {
+     "q": "My mother phoned. I was at the theater",
+     "a": [
+      "My mother phoned while I was at the theater"
+     ]
+    },
+    {
+     "q": "His boss wanted to see him. He was playing golf",
+     "a": [
+      "His boss wanted to see him while he was playing golf"
+     ]
+    },
+    {
+     "q": "Our friends called. We were out",
+     "a": [
+      "Our friends called while we were out"
+     ]
+    },
+    {
+     "q": "Ruth telephoned. Barbara was on a trip",
+     "a": [
+      "Ruth telephoned while Barbara was on a trip"
+     ]
+    },
+    {
+     "q": "Mr. Jackson called. Ms. Sanchez was in a meeting",
+     "a": [
+      "Mr. Jackson called while Ms. Sanchez was in a meeting"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 25.",
+   "mode": "text"
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Teléfono",
+   "paragraphs": [
+    "Según el libro, el teléfono es una de las maravillas de Estados Unidos: basta marcar «0» para que una operadora resuelva el problema, devuelva el dinero de un número equivocado o dé en segundos el número de un abonado. Las facturas detallan cada llamada «long distance», y en el país del «con man» se confía en el cliente.",
+    "Además del «pay phone», existen alternativas: tarjetas de crédito de las compañías (ATT, MCI, Sprint), el «collect call» (a cobro revertido), el «third party call», el «person-to-person call» y la «party line» para hablar a tres. Desde 1982, cuando se rompió el monopolio de «Ma Bell», varias compañías compiten por los clientes de larga distancia."
+   ],
+   "expressions": [
+    "pay phone",
+    "long distance",
+    "collect call",
+    "third party call",
+    "person-to-person call",
+    "party line",
+    "Ma Bell",
+    "Only in America"
+   ]
+  },
+  {
+   "id": "dtp-1",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Nº 1 · Diálogos telefónicos",
+   "instruction": "Señale el dibujo que corresponde a cada diálogo telefónico.",
+   "listening": true,
+   "graded": false,
+   "images": [
+    {
+     "src": "assets/app/img/u3/u3d1-telefono.jpg",
+     "alt": "Cuatro escenas telefónicas: A, B, C y D"
+    }
+   ],
+   "left": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "id": "dtp-2",
+   "type": "quiz",
+   "section": "De todo un poco",
+   "title": "Nº 2 · The Great American Quiz",
+   "instruction": "Pruebe sus conocimientos generales sobre los U.S.A.",
+   "graded": false,
+   "questions": [
+    {
+     "q": "A new McDonald's restaurant opens in the world:",
+     "options": [
+      "every day",
+      "every hour",
+      "every 17 seconds"
+     ]
+    },
+    {
+     "q": "Which U.S. city is called \"the windy city\"?",
+     "options": [
+      "Seattle",
+      "Boston",
+      "Detroit",
+      "Chicago"
+     ]
+    },
+    {
+     "q": "How many buffalo were there in the Wild West?",
+     "options": [
+      "300,000",
+      "none",
+      "3,000,000",
+      "925,000"
+     ]
+    },
+    {
+     "q": "Which American actress married a baseball player and a famous writer?",
+     "options": [
+      "Marilyn Monroe",
+      "Lana Turner",
+      "Jane Russell",
+      "Jean Harlow"
+     ]
+    },
+    {
+     "q": "Which of the following famous people were not American?",
+     "multi": true,
+     "options": [
+      "Alfred Hitchcock",
+      "Charlie Chaplin",
+      "Mae West",
+      "Humphrey Bogart"
+     ]
+    },
+    {
+     "q": "The hamburger originally came from:",
+     "options": [
+      "Ireland",
+      "the Soviet Union",
+      "Japan",
+      "the United States"
+     ]
+    },
+    {
+     "q": "How many states are there in the United States?",
+     "options": [
+      "52",
+      "48",
+      "50",
+      "49"
+     ]
+    }
+   ]
+  }
+ ]
+}

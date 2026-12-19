@@ -1,0 +1,849 @@
+{
+ "id": "u3d4",
+ "unit": 3,
+ "delivery": 4,
+ "book": "Libro 2 · 3.4 · págs. 128–135",
+ "title": "The Blue Lagoon",
+ "summary": "Ofrecer una bebida, pedir un favor, saludar a viejos amigos y hablar de acciones pasadas; el pretérito perfecto, since, for, ever.",
+ "icon": "🎷",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "\"The Blue Lagoon\"",
+   "intro": "Tom y Bárbara están en el «Blue Lagoon».",
+   "audio": "assets/The%20blue%20Lagoon.mp4",
+   "lines": [
+    [
+     "Tom",
+     "Can I get you a drink?"
+    ],
+    [
+     "Barbara",
+     "No, I'll get these. It's my turn. Another Black Russian?"
+    ],
+    [
+     "Tom",
+     "Yeah, thanks."
+    ],
+    [
+     "Barbara",
+     "Miss! A Black Russian and a double scotch on the rocks, please."
+    ],
+    [
+     "Waitress",
+     "Yes, sure. Excuse me, aren't you Barbara Rivers of \"Thirty Minutes\"?"
+    ],
+    [
+     "Barbara",
+     "Yes, that's right."
+    ],
+    [
+     "Waitress",
+     "Could I have your autograph?"
+    ],
+    [
+     "Barbara",
+     "Of course."
+    ],
+    [
+     "Waitress",
+     "Thank you so much!"
+    ],
+    [
+     "Barbara",
+     "You're welcome."
+    ],
+    [
+     "Waitress",
+     "Wow!"
+    ],
+    [
+     "Barbara",
+     "Er... the drinks?"
+    ],
+    [
+     "Waitress",
+     "Oh, sure!"
+    ],
+    null,
+    [
+     "Tom",
+     "Don't you ever get tired of being famous?"
+    ],
+    [
+     "Barbara",
+     "You get used to it. Anyway, you're pretty well known yourself in the film world. How long have you been a cameraman?"
+    ],
+    [
+     "Tom",
+     "Since I moved to L.A."
+    ],
+    [
+     "Barbara",
+     "And how long have you lived in L.A.?"
+    ],
+    [
+     "Tom",
+     "For ten years."
+    ],
+    [
+     "Barbara",
+     "What did you do before that?"
+    ],
+    [
+     "Tom",
+     "Lots of things. I drove a truck, I gave Spanish lessons, I went around the world... Gee! Do you realize you're interviewing me? Let me ask you some questions. Have you always been a TV reporter?"
+    ],
+    [
+     "Barbara",
+     "No, I've done other things too."
+    ],
+    [
+     "Tom",
+     "Like what?"
+    ],
+    [
+     "Barbara",
+     "Oh, it's a long story..."
+    ],
+    [
+     "Jack",
+     "Hey! Aren't you Barbara Rivers?"
+    ],
+    [
+     "Barbara",
+     "Jack!"
+    ],
+    [
+     "Jack",
+     "Where have you been?"
+    ],
+    [
+     "Barbara",
+     "It's great to see you!"
+    ],
+    [
+     "Tom",
+     "Another fan?"
+    ],
+    [
+     "Barbara",
+     "Not exactly. Jack's an old friend. He's also a brilliant jazz pianist."
+    ],
+    [
+     "Jack",
+     "Sure I'm a fan! Barbara's one of the best jazz singers I've ever worked with. She used to be a singer at \"the Happy Hour\"..."
+    ],
+    [
+     "Barbara",
+     "You see, Tom, even TV journalists have their secret pasts..."
+    ],
+    [
+     "Tom",
+     "Hey! I want to know all about it."
+    ],
+    [
+     "Barbara",
+     "Some other time. Let's listen to the music. I love this song..."
+    ]
+   ],
+   "gist": "En el «Blue Lagoon», una camarera reconoce a Barbara y le pide un autógrafo. Barbara pregunta a Tom por su vida: lleva diez años en Los Ángeles y antes condujo un camión, dio clases de español y dio la vuelta al mundo. Aparece Jack, un pianista amigo, que revela que Barbara fue cantante de jazz."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 3.4",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "waitress",
+       "camarera"
+      ],
+      [
+       "autograph",
+       "autógrafo"
+      ],
+      [
+       "truck (U.S.)",
+       "camión"
+      ],
+      [
+       "lesson",
+       "lección"
+      ],
+      [
+       "story",
+       "historia, cuento"
+      ],
+      [
+       "fan",
+       "admirador"
+      ],
+      [
+       "pianist",
+       "pianista"
+      ],
+      [
+       "singer",
+       "cantante"
+      ],
+      [
+       "past",
+       "pasado"
+      ],
+      "—",
+      [
+       "lorry (G.-B.)",
+       "camión"
+      ],
+      [
+       "bus",
+       "autobús"
+      ],
+      [
+       "van",
+       "camioneta"
+      ],
+      [
+       "present",
+       "presente"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "tired",
+       "cansado/a"
+      ],
+      [
+       "famous",
+       "famoso/a"
+      ],
+      [
+       "secret",
+       "secreto/a"
+      ],
+      "—",
+      [
+       "young",
+       "joven"
+      ],
+      [
+       "private",
+       "privado/a"
+      ],
+      [
+       "confidential",
+       "confidencial"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to get (got/have gotten) someone something",
+       "ofrecerle algo a alguien"
+      ],
+      [
+       "to get",
+       "hacerse, volverse"
+      ],
+      [
+       "to get used to",
+       "acostumbrarse a"
+      ],
+      [
+       "to do (did/have done)",
+       "hacer"
+      ],
+      [
+       "to give (gave/have given)",
+       "dar"
+      ],
+      [
+       "to interview",
+       "entrevistar"
+      ],
+      "—",
+      [
+       "to make (made/have made)",
+       "hacer"
+      ],
+      [
+       "to ask",
+       "preguntar"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "it's my turn",
+       "me toca"
+      ],
+      [
+       "on the rocks",
+       "con cubitos de hielo"
+      ],
+      [
+       "pretty (fam.)",
+       "bastante"
+      ],
+      [
+       "you're pretty well known",
+       "te conocen bastante"
+      ],
+      [
+       "of course",
+       "por supuesto"
+      ],
+      [
+       "not exactly",
+       "no exactamente"
+      ],
+      [
+       "another",
+       "otro"
+      ],
+      [
+       "since, for",
+       "desde"
+      ],
+      [
+       "around",
+       "alrededor"
+      ],
+      [
+       "too, also",
+       "también"
+      ],
+      [
+       "even",
+       "incluso"
+      ],
+      "—",
+      [
+       "quite",
+       "bastante"
+      ],
+      [
+       "exactly",
+       "exactamente"
+      ],
+      [
+       "other",
+       "otro/a"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Bebidas, favores y el pasado",
+   "groups": [
+    {
+     "title": "1. Ofrecer una bebida",
+     "items": [
+      [
+       "Can I get you a drink?",
+       "¿Puedo ofrecerle algo?"
+      ],
+      [
+       "I'll get these",
+       "Me toca a mí"
+      ],
+      [
+       "It's my turn / It's my round (G.B.)",
+       "Es mi ronda"
+      ]
+     ]
+    },
+    {
+     "title": "2. Pedir un favor",
+     "items": [
+      [
+       "Could I have your autograph?",
+       "¿Me podría dar su autógrafo?"
+      ],
+      [
+       "Would you mind giving me your autograph?",
+       "¿Le importaría darme su autógrafo?"
+      ]
+     ]
+    },
+    {
+     "title": "3. Contestar al agradecimiento",
+     "items": [
+      [
+       "You're welcome",
+       "Es un placer"
+      ],
+      [
+       "That's all right",
+       "De nada"
+      ]
+     ]
+    },
+    {
+     "title": "4. Saludar a viejos amigos",
+     "items": [
+      [
+       "It's great to see you!",
+       "¡Qué alegría verte!"
+      ],
+      [
+       "Where have you been?",
+       "¿Dónde has estado?"
+      ]
+     ]
+    },
+    {
+     "title": "5. Pedir una aclaración",
+     "items": [
+      [
+       "Like what?",
+       "¿Como qué?"
+      ],
+      [
+       "Like what, for example?",
+       "¿Como qué, por ejemplo?"
+      ],
+      [
+       "Such as...?",
+       "¿Como...?"
+      ],
+      [
+       "What exactly do you mean when you say...?",
+       "¿Qué quieres decir exactamente por...?"
+      ]
+     ]
+    },
+    {
+     "title": "6. Hablar de acciones pasadas que se prolongan en el presente",
+     "items": [
+      [
+       "How long (have you been a cameraman)?",
+       "¿Cuánto tiempo hace (que es usted cameraman)?"
+      ],
+      [
+       "Have you always (been a reporter)?",
+       "¿Siempre ha sido (reportero)?"
+      ],
+      [
+       "Have you ever (seen the Grand Canyon)?",
+       "¿Ha visto alguna vez (el Gran Cañón)?"
+      ],
+      [
+       "I've lived in L.A. for ten years",
+       "Hace 10 años que vivo en L.A."
+      ],
+      [
+       "I've been a cameraman since 1980",
+       "Soy cameraman desde 1980"
+      ],
+      [
+       "I've done a lot of things in my life",
+       "He hecho muchas cosas a lo largo de mi vida"
+      ]
+     ]
+    },
+    {
+     "title": "7. Hablar de acciones pasadas",
+     "items": [
+      [
+       "I lived in L.A. for ten years",
+       "Viví en L.A. durante 10 años"
+      ],
+      [
+       "I was a cameraman for six years",
+       "He sido cameraman durante 6 años"
+      ],
+      [
+       "I used to live in L.A.",
+       "Vivía en L.A."
+      ],
+      [
+       "I used to be a singer",
+       "Era cantante"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-perfecto",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. Práctica del pretérito perfecto",
+   "listen": [],
+   "example": {
+    "q": "I've been to the States. They",
+    "a": "They've been to the States"
+   },
+   "instruction": "Ahora, transforme las frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I've lived in South America. She",
+     "a": [
+      "She's lived in South America",
+      "She has lived in South America"
+     ]
+    },
+    {
+     "q": "She's worked as a waitress. I",
+     "a": [
+      "I've worked as a waitress",
+      "I have worked as a waitress"
+     ]
+    },
+    {
+     "q": "I've been ill for ten days. You",
+     "a": [
+      "You've been ill for ten days",
+      "You have been ill for ten days"
+     ]
+    },
+    {
+     "q": "You've worked very hard this year. We",
+     "a": [
+      "We've worked very hard this year",
+      "We have worked very hard this year"
+     ]
+    },
+    {
+     "q": "We've always wanted to live in France. He",
+     "a": [
+      "He's always wanted to live in France",
+      "He has always wanted to live in France"
+     ]
+    },
+    {
+     "q": "He's always loved her. They",
+     "a": [
+      "They've always loved her",
+      "They have always loved her"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 45.",
+   "mode": "text"
+  },
+  {
+   "id": "po-since-for",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"Since\" y \"for\"",
+   "listen": [],
+   "example": {
+    "q": "How long have you lived in L.A.? 1977",
+    "a": "I've lived in L.A. since 1977"
+   },
+   "instruction": "Conteste ahora a las preguntas con «for» y «since», como en los ejemplos:",
+   "items": [
+    {
+     "q": "How long have they lived in Pittsburgh? 12 years",
+     "a": [
+      "They've lived in Pittsburgh for twelve years",
+      "They have lived in Pittsburgh for twelve years",
+      "They've lived in Pittsburgh for 12 years",
+      "They have lived in Pittsburgh for 12 years"
+     ]
+    },
+    {
+     "q": "How long have you been here? Two o'clock",
+     "a": [
+      "I've been here since two o'clock",
+      "I have been here since two o'clock"
+     ]
+    },
+    {
+     "q": "How long have you worked in television? Ten years",
+     "a": [
+      "I've worked in television for ten years",
+      "I have worked in television for ten years"
+     ]
+    },
+    {
+     "q": "How long have you lived in New York? January",
+     "a": [
+      "I've lived in New York since January",
+      "I have lived in New York since January"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 23.",
+   "mode": "text"
+  },
+  {
+   "id": "po-ago-for",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"Ago\" y \"for\"",
+   "listen": [],
+   "example": {
+    "q": "I started working as a waitress three weeks ago",
+    "a": "I've worked as a waitress for three weeks"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "He started playing tennis six months ago",
+     "a": [
+      "He's played tennis for six months",
+      "He has played tennis for six months",
+      "He's been playing tennis for six months",
+      "He has been playing tennis for six months"
+     ]
+    },
+    {
+     "q": "They started renting a house three years ago",
+     "a": [
+      "They've rented a house for three years",
+      "They have rented a house for three years",
+      "They've been renting a house for three years",
+      "They have been renting a house for three years"
+     ]
+    },
+    {
+     "q": "We started living in Toronto four months ago",
+     "a": [
+      "We've lived in Toronto for four months",
+      "We have lived in Toronto for four months",
+      "We've been living in Toronto for four months",
+      "We have been living in Toronto for four months"
+     ]
+    },
+    {
+     "q": "She started being ill ten days ago",
+     "a": [
+      "She's been ill for ten days",
+      "She has been ill for ten days"
+     ]
+    },
+    {
+     "q": "I started playing the piano ten years ago",
+     "a": [
+      "I've played the piano for ten years",
+      "I have played the piano for ten years",
+      "I've been playing the piano for ten years",
+      "I have been playing the piano for ten years"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 22.",
+   "mode": "text"
+  },
+  {
+   "id": "po-always",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. Preguntas con \"always\"",
+   "listen": [],
+   "example": {
+    "q": "I've always lived in San Francisco",
+    "a": "Have you always lived in San Francisco?"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I've always worked in television",
+     "a": [
+      "Have you always worked in television?"
+     ]
+    },
+    {
+     "q": "I've always been interested in jazz",
+     "a": [
+      "Have you always been interested in jazz?"
+     ]
+    },
+    {
+     "q": "He's always been a good friend",
+     "a": [
+      "Has he always been a good friend?"
+     ]
+    },
+    {
+     "q": "They've always played great rock music",
+     "a": [
+      "Have they always played great rock music?"
+     ]
+    },
+    {
+     "q": "She's always traveled around a lot",
+     "a": [
+      "Has she always traveled around a lot?",
+      "Has she always travelled around a lot?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 15.",
+   "mode": "text"
+  },
+  {
+   "id": "po-ever",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"Ever\"",
+   "listen": [],
+   "example": {
+    "q": "Yes, I've been to China",
+    "a": "Have you ever been to China?"
+   },
+   "instruction": "Haga ahora preguntas con «ever»:",
+   "items": [
+    {
+     "q": "Yes, I've lived in Seattle",
+     "a": [
+      "Have you ever lived in Seattle?"
+     ]
+    },
+    {
+     "q": "Yes, he's worked as a manager",
+     "a": [
+      "Has he ever worked as a manager?"
+     ]
+    },
+    {
+     "q": "Yes, they've been to Germany",
+     "a": [
+      "Have they ever been to Germany?"
+     ]
+    },
+    {
+     "q": "Yes, they've prepared reports",
+     "a": [
+      "Have they ever prepared reports?"
+     ]
+    },
+    {
+     "q": "Yes, she's traveled around",
+     "a": [
+      "Has she ever traveled around?",
+      "Has she ever travelled around?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 24.",
+   "mode": "text"
+  },
+  {
+   "id": "po-could",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. \"Could I...?\"",
+   "listen": [],
+   "example": {
+    "q": "A drink",
+    "a": "Could I have a drink?"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "An ice cream",
+     "a": [
+      "Could I have an ice cream?"
+     ]
+    },
+    {
+     "q": "Some black coffee",
+     "a": [
+      "Could I have some black coffee?"
+     ]
+    },
+    {
+     "q": "Some apple pie",
+     "a": [
+      "Could I have some apple pie?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 54.",
+   "mode": "text"
+  },
+  {
+   "id": "po-entonacion",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "7. Entonación",
+   "text": "Escuche y repita las frases siguientes. ¡Cuide la entonación, por supuesto!",
+   "lines": [
+    "Can I get you a drink?",
+    "Would you mind giving me your autograph?",
+    "Where have you been?",
+    "I'm sorry, I lost my temper."
+   ]
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Bebidas, bares",
+   "paragraphs": [
+    "En los bares americanos los cócteles tienen nombres curiosos: un «screwdriver» (destornillador) es vodka con naranja, un «Vodka 7» lleva vodka y Seven Up, el «Black Russian» se hace con vodka y Kahlúa, y el «White Russian» añade nata. Del otro lado del Río Grande llegan el «Tequila Sunrise» y el «shot» de tequila con sal y limón. El libro aconseja no abusar de las mezclas.",
+    "En los años setenta nacieron los «singles bars», bares para solteros donde al salir de la oficina se busca compañía: hay televisores con partidos, pistas de baile y frases para iniciar la conversación como «Don't I know you from somewhere?». La película «Looking for Mr. Goodbar» mostró su lado menos romántico."
+   ],
+   "expressions": [
+    "screwdriver",
+    "Black Russian",
+    "shot of tequila",
+    "Bloody Mary",
+    "singles bar",
+    "one liner",
+    "Don't I know you from somewhere?"
+   ]
+  },
+  {
+   "id": "dtp-cancion",
+   "type": "songref",
+   "section": "De todo un poco",
+   "title": "Lonely Woman Blues",
+   "credit": "Letra y música de Ph. Lombardo · Letra y traducción en la pág. 134 del libro.",
+   "summary": "Un blues en el que una mujer reprocha a su pareja que se marcha al amanecer y pasa el día fuera; está preocupada día y noche, pide otra copa y sabe que tendrá que dejarlo. Escúchala en el audio del libro y sigue la letra en la pág. 134."
+  },
+  {
+   "id": "dtp-anuncios",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Wanted",
+   "instruction": "Haga corresponder el anuncio con la persona más adecuada para contestar.",
+   "graded": true,
+   "notes": [
+    "1. Help! Moving to Manhattan. Wanted: one-bedroom apartment in Greenwich Village. Reasonable price, please. Ref.: P336.",
+    "2. Native Japanese teacher wanted for Japanese lessons. Please contact: Janet Miller, Export manager, Trading Co., 121 East 23rd Street, NY.",
+    "3. Handsome engineer, 38, non-smoker, seeks attractive, athletic woman, 28-35, interested in a stable relationship. Ref.: X327.",
+    "4. Are you the man I'm looking for? Professional woman, energetic, creative, seeks sensitive, intelligent man, 35-45, with sense of humor. Please send photo. Ref.: Y678."
+   ],
+   "left": [
+    "Margaret Black — 51, American, real estate agent",
+    "Arnold Stone — 41, American, filmmaker",
+    "Yoko Mitzumaki — 22, Japanese, student in international law",
+    "Susan Linnet — 29, Canadian, aerobics instructor"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answers": [
+    "1",
+    "4",
+    "2",
+    "3"
+   ]
+  }
+ ]
+}

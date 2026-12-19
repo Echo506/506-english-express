@@ -1,0 +1,921 @@
+{
+ "id": "u3d3",
+ "unit": 3,
+ "delivery": 3,
+ "book": "Libro 2 · 3.3 · págs. 120–127",
+ "title": "Una tormenta en Nueva Orleans",
+ "summary": "Expresar sorpresa y alivio, preguntar por objetos y personas, dar órdenes y hablar del humor; some/any y pronombres reflexivos.",
+ "icon": "⛈️",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "Una tormenta en Nueva Orleans",
+   "intro": "A la noche siguiente, Bárbara está sola en la casa de Nueva Orleans. Está escuchando los discos que le dio Kevin. Hay una tormenta. De repente, se para la música por un corte de luz.",
+   "audio": "assets/Una%20tormenta%20en%20New%20Orleans.mp4",
+   "lines": [
+    [
+     "Barbara",
+     "Oh, no!... Oh, hell!... Where's the flashlight? I can't see anything... Hello? Who's there?"
+    ],
+    [
+     "Tom",
+     "Is anyone home?"
+    ],
+    [
+     "Barbara",
+     "Who's that? Who is it?"
+    ],
+    [
+     "Tom",
+     "It's only me, Tom. Wow! What a storm! I'm all wet! What happened to the lights?"
+    ],
+    [
+     "Barbara",
+     "There's no electricity."
+    ],
+    [
+     "Tom",
+     "It's because of the storm."
+    ],
+    [
+     "Barbara",
+     "I figured that out, Einstein. I can't find the flashlight. Do you have a lighter?"
+    ],
+    [
+     "Tom",
+     "No. I don't smoke."
+    ],
+    [
+     "Barbara",
+     "Well, don't just stand there! Help me look for the flashlight."
+    ],
+    [
+     "Tom",
+     "I think I saw it in the kitchen."
+    ],
+    [
+     "Barbara",
+     "What's that? Ugh! Something just touched me!"
+    ],
+    [
+     "Tom",
+     "Didn't you hear? A crocodile escaped from the zoo this morning..."
+    ],
+    [
+     "Barbara",
+     "Oh, shut up!"
+    ],
+    [
+     "Tom",
+     "I'm only kidding!"
+    ],
+    [
+     "Barbara",
+     "God! I hate storms! Maybe the flashlight's in this cupboard. Oh, damn!"
+    ],
+    [
+     "Tom",
+     "Did you hurt yourself?"
+    ],
+    [
+     "Barbara",
+     "No! But why don't you come here and do something?"
+    ],
+    [
+     "Tom",
+     "Stop shouting at me, and calm down!"
+    ],
+    [
+     "Barbara",
+     "I AM CALM! AND I'M NOT SHOUTING AT YOU!"
+    ],
+    null,
+    [
+     "Barbara",
+     "Oh... What a relief! Now we can see what we're doing! Oh, God! Do I need a drink!"
+    ],
+    [
+     "Tom",
+     "Yeah! So do I!"
+    ],
+    [
+     "Barbara",
+     "I'm sorry I lost my temper. Storms make me nervous."
+    ],
+    [
+     "Tom",
+     "That's O.K. Let's go out and find a bar."
+    ],
+    [
+     "Barbara",
+     "I know of a nice little jazz bar in the French Quarter. It's called \"The Blue Lagoon\"."
+    ]
+   ],
+   "gist": "Durante una tormenta se va la luz en la casa de Nueva Orleans. Tom llega empapado y bromea con un cocodrilo escapado del zoológico mientras Barbara, nerviosa, busca la linterna. Cuando vuelve la luz, ella se disculpa y deciden ir a «The Blue Lagoon»."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 3.3",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "flashlight",
+       "linterna"
+      ],
+      [
+       "storm",
+       "tormenta"
+      ],
+      [
+       "light",
+       "luz"
+      ],
+      [
+       "lighter",
+       "mechero"
+      ],
+      [
+       "kitchen",
+       "cocina"
+      ],
+      [
+       "crocodile",
+       "cocodrilo"
+      ],
+      [
+       "zoo",
+       "zoológico"
+      ],
+      [
+       "morning",
+       "la mañana"
+      ],
+      [
+       "cupboard",
+       "armario"
+      ],
+      [
+       "electricity",
+       "electricidad"
+      ],
+      "—",
+      [
+       "lamp",
+       "lámpara"
+      ],
+      [
+       "light bulb",
+       "bombilla"
+      ],
+      [
+       "candle",
+       "vela"
+      ],
+      [
+       "evening",
+       "tarde, noche"
+      ],
+      [
+       "animal",
+       "animal"
+      ],
+      [
+       "night",
+       "noche"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "wet",
+       "mojado(a)"
+      ],
+      [
+       "nervous",
+       "nervioso(a)"
+      ],
+      "—",
+      [
+       "dry",
+       "seco(a)"
+      ],
+      [
+       "damp",
+       "húmedo(a)"
+      ],
+      [
+       "calm",
+       "tranquilo(a)"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to happen",
+       "ocurrir"
+      ],
+      [
+       "to figure something out",
+       "adivinar algo"
+      ],
+      [
+       "to find",
+       "encontrar"
+      ],
+      [
+       "to smoke",
+       "fumar"
+      ],
+      [
+       "to stand",
+       "estar de pie"
+      ],
+      [
+       "to look for something",
+       "buscar algo"
+      ],
+      [
+       "to touch",
+       "tocar"
+      ],
+      [
+       "to see (saw)",
+       "ver"
+      ],
+      [
+       "to hear (heard)",
+       "oír"
+      ],
+      [
+       "to escape",
+       "escapar"
+      ],
+      [
+       "to kid",
+       "bromear"
+      ],
+      [
+       "to hurt oneself",
+       "hacerse daño"
+      ],
+      [
+       "to shout",
+       "gritar"
+      ],
+      [
+       "to calm down",
+       "calmarse"
+      ],
+      [
+       "to lose one's temper",
+       "enfadarse"
+      ],
+      [
+       "to go out",
+       "salir"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "anything",
+       "cualquier cosa"
+      ],
+      [
+       "anyone",
+       "cualquiera"
+      ],
+      [
+       "something",
+       "algo"
+      ],
+      [
+       "someone",
+       "alguien"
+      ],
+      [
+       "only",
+       "sólo, solamente"
+      ],
+      "—",
+      [
+       "nothing",
+       "nada"
+      ],
+      [
+       "no one",
+       "nadie"
+      ],
+      [
+       "everything",
+       "todo"
+      ],
+      [
+       "everyone",
+       "todo el mundo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Sorpresa, preguntas, órdenes y humor",
+   "groups": [
+    {
+     "title": "1. Expresar sorpresa, alivio, etc.",
+     "items": [
+      [
+       "What a storm!",
+       "¡Qué tormenta!"
+      ],
+      [
+       "What a relief!",
+       "¡Qué alivio!"
+      ],
+      [
+       "Do I need a drink!",
+       "¡Vaya si necesito un trago!"
+      ]
+     ]
+    },
+    {
+     "title": "2. Hacer preguntas sobre objetos y personas",
+     "items": [
+      [
+       "Where's the flashlight?",
+       "¿Dónde está la linterna?"
+      ],
+      [
+       "Who's there?",
+       "¿Quién está allí?"
+      ],
+      [
+       "What's that?",
+       "¿Qué es eso?"
+      ],
+      [
+       "Is anyone there?",
+       "¿Hay alguien aquí?"
+      ],
+      [
+       "Is anything wrong?",
+       "¿Hay algún problema?"
+      ]
+     ]
+    },
+    {
+     "title": "3. Dar explicaciones",
+     "items": [
+      [
+       "It's because of the storm",
+       "Es por culpa de la tormenta"
+      ],
+      [
+       "Storms make me nervous",
+       "Las tormentas me ponen nervioso(a)"
+      ]
+     ]
+    },
+    {
+     "title": "4. Dar órdenes",
+     "items": [
+      [
+       "Don't just stand there talking!",
+       "¡No te quedes allí hablando!"
+      ],
+      [
+       "Shut up!",
+       "Cállate"
+      ],
+      [
+       "Stop shouting!",
+       "Deja de gritar"
+      ],
+      [
+       "Calm down!",
+       "Cálmate"
+      ]
+     ]
+    },
+    {
+     "title": "5. Hablar sobre el humor de la gente",
+     "items": [
+      [
+       "She lost her temper",
+       "Se enfadó"
+      ],
+      [
+       "They're in a bad mood",
+       "Están de mal humor"
+      ],
+      [
+       "I'm in a good mood",
+       "Estoy de buen humor"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "po-afirmativa",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. La forma afirmativa",
+   "listen": [],
+   "example": {
+    "q": "Barbara won't see Tom tomorrow",
+    "a": "Barbara will see Tom tomorrow"
+   },
+   "instruction": "Ponga ahora las frases en forma afirmativa:",
+   "items": [
+    {
+     "q": "Barbara didn't talk to Tom yesterday",
+     "a": [
+      "Barbara talked to Tom yesterday"
+     ]
+    },
+    {
+     "q": "I didn't go out yesterday",
+     "a": [
+      "I went out yesterday"
+     ]
+    },
+    {
+     "q": "The crocodiles didn't escape from the zoo",
+     "a": [
+      "The crocodiles escaped from the zoo"
+     ]
+    },
+    {
+     "q": "I'm not learning English",
+     "a": [
+      "I'm learning English"
+     ]
+    },
+    {
+     "q": "She doesn't know Jim",
+     "a": [
+      "She knows Jim"
+     ]
+    },
+    {
+     "q": "They won't go to the jazz bar tonight",
+     "a": [
+      "They'll go to the jazz bar tonight"
+     ]
+    },
+    {
+     "q": "I don't like desserts",
+     "a": [
+      "I like desserts"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 31-33-41.",
+   "mode": "text"
+  },
+  {
+   "id": "po-respuestas",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. Respuestas cortas",
+   "listen": [],
+   "example": {
+    "q": "Did the children go out? No",
+    "a": "No, they didn't"
+   },
+   "instruction": "Conteste ahora, como en los ejemplos:",
+   "items": [
+    {
+     "q": "Did your husband call you? Yes",
+     "a": [
+      "Yes, he did"
+     ]
+    },
+    {
+     "q": "Are you going to Montreal tomorrow? No",
+     "a": [
+      "No, I'm not",
+      "No, we aren't"
+     ]
+    },
+    {
+     "q": "Do you think it will rain tomorrow? Yes",
+     "a": [
+      "Yes, I do"
+     ]
+    },
+    {
+     "q": "Will the electricity come back on soon? No",
+     "a": [
+      "No, it won't"
+     ]
+    },
+    {
+     "q": "Is it raining? Yes",
+     "a": [
+      "Yes, it is"
+     ]
+    }
+   ],
+   "ref": null,
+   "mode": "text"
+  },
+  {
+   "id": "po-yourself",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"By yourself\"",
+   "listen": [
+    "myself, yourself, himself / herself / itself, ourselves, yourselves, themselves."
+   ],
+   "example": {
+    "q": "I like working by myself. He",
+    "a": "He likes working by himself"
+   },
+   "instruction": "Transforme ahora el ejemplo: I like working by myself →",
+   "items": [
+    {
+     "q": "They",
+     "a": [
+      "They like working by themselves"
+     ]
+    },
+    {
+     "q": "She",
+     "a": [
+      "She likes working by herself"
+     ]
+    },
+    {
+     "q": "I",
+     "a": [
+      "I like working by myself"
+     ]
+    },
+    {
+     "q": "He",
+     "a": [
+      "He likes working by himself"
+     ]
+    },
+    {
+     "q": "You (singular)",
+     "a": [
+      "You like working by yourself"
+     ]
+    },
+    {
+     "q": "You (plural)",
+     "a": [
+      "You like working by yourselves"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 7.",
+   "mode": "text"
+  },
+  {
+   "id": "po-some-any",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"Some / any\"",
+   "listen": [],
+   "example": {
+    "q": "I don't know anyone",
+    "a": "I know someone"
+   },
+   "instruction": "Haga ahora frases como en los ejemplos:",
+   "items": [
+    {
+     "q": "I can see something",
+     "a": [
+      "I can't see anything"
+     ]
+    },
+    {
+     "q": "I phoned someone last night",
+     "a": [
+      "I didn't phone anyone last night"
+     ]
+    },
+    {
+     "q": "He can't do anything about it",
+     "a": [
+      "He can do something about it"
+     ]
+    },
+    {
+     "q": "We don't know anyone in New York",
+     "a": [
+      "We know someone in New York"
+     ]
+    },
+    {
+     "q": "They know something about science",
+     "a": [
+      "They don't know anything about science"
+     ]
+    },
+    {
+     "q": "You were shouting at someone",
+     "a": [
+      "You weren't shouting at anyone"
+     ]
+    },
+    {
+     "q": "He wasn't doing anything",
+     "a": [
+      "He was doing something"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 20.",
+   "mode": "text"
+  },
+  {
+   "id": "po-make",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"To make\"",
+   "listen": [],
+   "example": {
+    "q": "You make me happy. Nervous",
+    "a": "You make me nervous"
+   },
+   "instruction": "Transforme ahora las frases, cambiando cada vez una palabra de la frase anterior:",
+   "items": [
+    {
+     "q": "Him",
+     "a": [
+      "You make him nervous"
+     ]
+    },
+    {
+     "q": "Angry",
+     "a": [
+      "You make him angry"
+     ]
+    },
+    {
+     "q": "Her",
+     "a": [
+      "You make her angry"
+     ]
+    },
+    {
+     "q": "Happy",
+     "a": [
+      "You make her happy"
+     ]
+    },
+    {
+     "q": "Them",
+     "a": [
+      "You make them happy"
+     ]
+    },
+    {
+     "q": "Sad",
+     "a": [
+      "You make them sad"
+     ]
+    },
+    {
+     "q": "Me",
+     "a": [
+      "You make me sad"
+     ]
+    },
+    {
+     "q": "Glad",
+     "a": [
+      "You make me glad"
+     ]
+    },
+    {
+     "q": "Us",
+     "a": [
+      "You make us glad"
+     ]
+    }
+   ],
+   "ref": null,
+   "mode": "text"
+  },
+  {
+   "id": "po-wh",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. \"When? What? Why? Who? Where? How?\"",
+   "listen": [],
+   "example": {
+    "q": "The restaurant closes at 1:00 a.m. When",
+    "a": "When does the restaurant close?"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "He always goes to a Mexican bar. Which",
+     "a": [
+      "Which bar does he always go to?"
+     ]
+    },
+    {
+     "q": "She never eats dessert because she wants to get thin. Why",
+     "a": [
+      "Why does she never eat dessert?",
+      "Why doesn't she ever eat dessert?"
+     ]
+    },
+    {
+     "q": "She cooks chili con carne very long and slowly. How",
+     "a": [
+      "How does she cook chili con carne?"
+     ]
+    },
+    {
+     "q": "I buy my vegetables at the supermarket. Where",
+     "a": [
+      "Where do you buy your vegetables?",
+      "Where do I buy my vegetables?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 29.",
+   "mode": "text"
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Climas",
+   "paragraphs": [
+    "En gran parte de Estados Unidos, sobre todo en Nueva Inglaterra, las cuatro estaciones siguen «alive and well». En la Costa Este y el Medio Oeste los veranos son calurosos y húmedos (Nueva York y Washington parecen saunas) y los inviernos, muy fríos, ideales para esquiar; la primavera y el otoño, con el «Indian Summer», son más moderados.",
+    "Florida tiene un clima parecido al de las Antillas, con sol casi todo el año pero con huracanes. El sur de California y Arizona disfrutan de una suavidad mediterránea, que se vuelve calor sofocante en los desiertos de Nuevo México, Nevada, Texas y Colorado. Seattle es verde y lluviosa, y Alaska ofrece veranos cortos y largos inviernos de nieve y viento."
+   ],
+   "expressions": [
+    "alive and well",
+    "Indian Summer",
+    "weather watch",
+    "humid and hot",
+    "windy"
+   ]
+  },
+  {
+   "id": "dtp-1",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Nº 1 · El hombre del tiempo",
+   "instruction": "Escuche los partes del hombre del tiempo y encuentre en el mapa los lugares mencionados. Indique en cada casilla el número que corresponde a las noticias. Nota: para pasar de Fahrenheit a Celsius hay que restar 32, multiplicar por 5 y dividir por 9.",
+   "listening": true,
+   "graded": false,
+   "images": [
+    {
+     "src": "assets/app/img/u3/u3d3-mapa.jpg",
+     "alt": "Mapa del tiempo de Estados Unidos"
+    }
+   ],
+   "left": [
+    "Minneapolis",
+    "Boston",
+    "Chicago",
+    "San Francisco",
+    "St. Louis",
+    "Santa Fe"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "id": "dtp-miedo",
+   "type": "reading",
+   "section": "De todo un poco",
+   "title": "Nº 2 · ¿De qué tienen miedo los americanos?",
+   "intro": "Se preguntó a 3.000 americanos lo que más les asustaba. Aquí tiene el resultado de la encuesta.",
+   "lang": "en",
+   "sections": [
+    {
+     "title": "% of people",
+     "lines": [
+      "1. Speaking in front of a group of people — 41",
+      "2. Heights — 32",
+      "3. Insects — 22 · Financial problems — 22 · Deep water — 22",
+      "4. Disease — 19 · Death — 19",
+      "5. Flying — 18",
+      "6. Solitude — 14",
+      "7. Dogs — 11",
+      "8. Traveling by car — 9",
+      "9. Darkness — 8",
+      "10. Elevators — 8",
+      "11. Escalators — 5"
+     ]
+    }
+   ],
+   "expressions": [
+    "heights",
+    "insects",
+    "deep water",
+    "disease",
+    "flying",
+    "solitude",
+    "darkness",
+    "elevators",
+    "escalators"
+   ]
+  },
+  {
+   "id": "dtp-crucigrama",
+   "type": "crossword",
+   "section": "De todo un poco",
+   "title": "Crucigrama · Dentro o alrededor de su casa",
+   "instruction": "Busque las palabras del crucigrama; se trata de lo que podría ver dentro o alrededor de su casa. Cuando lo haya completado, otra palabra aparecerá en la columna gris. Se trata de una casa, por supuesto.",
+   "key": 7,
+   "keyAnswer": "WHITEHOUSE",
+   "keyLabel": "The White House",
+   "rows": [
+    {
+     "n": 1,
+     "clue": "You can't have a view without this.",
+     "answer": "WINDOW",
+     "offset": 7
+    },
+    {
+     "n": 2,
+     "clue": "You want to wash yourself? Then you must have this room.",
+     "answer": "BATHROOM",
+     "offset": 4
+    },
+    {
+     "n": 3,
+     "clue": "All the food goes in here. Cool, man!",
+     "answer": "REFRIGERATOR",
+     "offset": 3
+    },
+    {
+     "n": 4,
+     "clue": "Good cooks adore this place.",
+     "answer": "KITCHEN",
+     "offset": 5
+    },
+    {
+     "n": 5,
+     "clue": "Hello, hello. This is your direct line to the outside world.",
+     "answer": "TELEPHONE",
+     "offset": 6
+    },
+    {
+     "n": 6,
+     "clue": "Not a house, but a...",
+     "answer": "HOME",
+     "offset": 7
+    },
+    {
+     "n": 7,
+     "clue": "You live in this room, literally!",
+     "answer": "LIVINGROOM",
+     "offset": 0
+    },
+    {
+     "n": 8,
+     "clue": "Everything goes in this, but most inhabitants of big cities don't live in one.",
+     "answer": "HOUSE",
+     "offset": 5
+    },
+    {
+     "n": 9,
+     "clue": "Everything goes in this too. It's in the wall.",
+     "answer": "CLOSET",
+     "offset": 4
+    },
+    {
+     "n": 10,
+     "clue": "If you have this and number 8, you're \"as happy as a daisy\" (or you can just sit back and watch the flowers grow!)",
+     "answer": "GARDEN",
+     "offset": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1239 @@
+{
+ "id": "u3r",
+ "unit": 3,
+ "delivery": "R",
+ "book": "Libro 2 · Unidad 3 · págs. 144–148",
+ "title": "Repaso de la Unidad 3",
+ "summary": "Práctica escrita, Para saber más y ¿Cuánto sabe? Complétalo para terminar la unidad.",
+ "icon": "🏆",
+ "activities": [
+  {
+   "id": "pe-31",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "3.1 · Complete",
+   "items": [
+    {
+     "text": "{1} it raining last night? (to be)",
+     "a": [
+      [
+       "Was"
+      ]
+     ]
+    },
+    {
+     "text": "She {1} me in the middle of the night. (to telephone)",
+     "a": [
+      [
+       "telephoned",
+       "phoned"
+      ]
+     ]
+    },
+    {
+     "text": "I {1} at their party on Saturday night. (not to be)",
+     "a": [
+      [
+       "wasn't",
+       "was not"
+      ]
+     ]
+    },
+    {
+     "text": "Gene {1} to go to the movies, but I {2} to go dancing. (to want)",
+     "a": [
+      [
+       "wanted"
+      ],
+      [
+       "wanted"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete las frases, poniendo en pasado los verbos entre paréntesis. Ejemplo: They (to be) happy to see their friends → They were happy to see their friends."
+  },
+  {
+   "id": "pe-31-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "3.1 · Traduzca",
+   "items": [
+    {
+     "q": "The cook who works in this restaurant is very good.",
+     "a": [
+      "El cocinero que trabaja en este restaurante es muy bueno."
+     ]
+    },
+    {
+     "q": "The person who called while you were out didn't leave a message.",
+     "a": [
+      "La persona que llamó mientras usted no estaba no dejó ningún mensaje."
+     ]
+    },
+    {
+     "q": "El señor Jefferson le llamó esta mañana.",
+     "a": [
+      "Mr. Jefferson called you this morning."
+     ]
+    },
+    {
+     "q": "Haga el favor de esperar.",
+     "a": [
+      "Please hold the line.",
+      "Please wait."
+     ]
+    },
+    {
+     "q": "Vuelva a llamar, por favor.",
+     "a": [
+      "Please call back."
+     ]
+    },
+    {
+     "q": "Me gusta jugar al tenis; no me gusta jugar al golf.",
+     "a": [
+      "I like playing tennis; I don't like playing golf."
+     ]
+    },
+    {
+     "q": "Nació en Boston.",
+     "a": [
+      "He was born in Boston.",
+      "She was born in Boston."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-32",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "3.2 · Complete",
+   "items": [
+    {
+     "text": "Amy and Jeff {1} in Italy in 1981. (to meet)",
+     "a": [
+      [
+       "met"
+      ]
+     ]
+    },
+    {
+     "text": "{1} you {2} baseball when you {3} at school? (to play / to be)",
+     "a": [
+      [
+       "Did"
+      ],
+      [
+       "play"
+      ],
+      [
+       "were"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete las frases, poniendo en pasado los verbos entre paréntesis. Ejemplo: Roberta (not to go) to Barbados last Christmas → Roberta didn't go to Barbados last Christmas."
+  },
+  {
+   "id": "pe-32-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "3.2 · Traduzca",
+   "items": [
+    {
+     "q": "I'll never forget it.",
+     "a": [
+      "Nunca lo olvidaré."
+     ]
+    },
+    {
+     "q": "He joined the Navy when he was 18 years old.",
+     "a": [
+      "Entró en la Marina cuando tenía 18 años."
+     ]
+    },
+    {
+     "q": "He played jazz at \"The Blue Lagoon\" for two years.",
+     "a": [
+      "Tocó jazz en «The Blue Lagoon» durante dos años."
+     ]
+    },
+    {
+     "q": "Se casaron hace tres años.",
+     "a": [
+      "They got married three years ago."
+     ]
+    },
+    {
+     "q": "No tienen hijos.",
+     "a": [
+      "They don't have any children.",
+      "They haven't got any children."
+     ]
+    },
+    {
+     "q": "Nació (ella) en 1975.",
+     "a": [
+      "She was born in 1975."
+     ]
+    },
+    {
+     "q": "Viví en París durante 2 años.",
+     "a": [
+      "I lived in Paris for two years."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-33",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "3.3 · Complete",
+   "items": [
+    {
+     "text": "Mary doesn't like going to the movies by {1}",
+     "a": [
+      [
+       "herself"
+      ]
+     ]
+    },
+    {
+     "text": "Jenny and Kevin always go out by {1}",
+     "a": [
+      [
+       "themselves"
+      ]
+     ]
+    },
+    {
+     "text": "Arthur sings better when he sings by {1}",
+     "a": [
+      [
+       "himself"
+      ]
+     ]
+    },
+    {
+     "text": "I like working by {1}",
+     "a": [
+      [
+       "myself"
+      ]
+     ]
+    },
+    {
+     "text": "You shouldn't swim by {1}",
+     "a": [
+      [
+       "yourself",
+       "yourselves"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete, utilizando un pronombre reflexivo."
+  },
+  {
+   "id": "pe-33-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "3.3 · Traduzca",
+   "items": [
+    {
+     "q": "Did he hurt himself?",
+     "a": [
+      "¿Se hizo daño?"
+     ]
+    },
+    {
+     "q": "I figured that out!",
+     "a": [
+      "¡Ya me lo imaginaba!",
+      "¡Eso ya lo había adivinado!"
+     ]
+    },
+    {
+     "q": "They're only kidding.",
+     "a": [
+      "Sólo están bromeando."
+     ]
+    },
+    {
+     "q": "I'm sorry, I lost my temper.",
+     "a": [
+      "Lo siento, me enfadé."
+     ]
+    },
+    {
+     "q": "No conozco a nadie aquí.",
+     "a": [
+      "I don't know anyone here."
+     ]
+    },
+    {
+     "q": "Vámonos al cine.",
+     "a": [
+      "Let's go to the movies."
+     ]
+    },
+    {
+     "q": "¡Haz algo!",
+     "a": [
+      "Do something!"
+     ]
+    },
+    {
+     "q": "Ayúdame.",
+     "a": [
+      "Help me."
+     ]
+    },
+    {
+     "q": "No encuentro nada.",
+     "a": [
+      "I can't find anything."
+     ]
+    },
+    {
+     "q": "Está ella buscando una linterna.",
+     "a": [
+      "She's looking for a flashlight."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-34",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "3.4 · Complete",
+   "items": [
+    {
+     "text": "I started working at I.B.A. two weeks {1}",
+     "a": [
+      [
+       "ago"
+      ]
+     ]
+    },
+    {
+     "text": "They've lived in this house {1} eight years.",
+     "a": [
+      [
+       "for"
+      ]
+     ]
+    },
+    {
+     "text": "They moved here five months {1}",
+     "a": [
+      [
+       "ago"
+      ]
+     ]
+    },
+    {
+     "text": "Janet has been away {1} January.",
+     "a": [
+      [
+       "since"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-34-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "3.4 · Traduzca",
+   "items": [
+    {
+     "q": "How long have you known him?",
+     "a": [
+      "¿Cuánto tiempo hace que lo conoces?"
+     ]
+    },
+    {
+     "q": "Have you ever been to his house?",
+     "a": [
+      "¿Has estado alguna vez en su casa?"
+     ]
+    },
+    {
+     "q": "It's my turn to buy the drinks.",
+     "a": [
+      "Me toca pagar las bebidas.",
+      "Me toca a mí invitar."
+     ]
+    },
+    {
+     "q": "¿Ha ido alguna vez a París?",
+     "a": [
+      "Have you ever been to Paris?"
+     ]
+    },
+    {
+     "q": "Estamos aquí desde las 6 de la tarde.",
+     "a": [
+      "We've been here since six p.m.",
+      "We've been here since 6 p.m."
+     ]
+    },
+    {
+     "q": "Hace tres años que sus amigos (de ellos) viven en Estocolmo.",
+     "a": [
+      "Their friends have lived in Stockholm for three years."
+     ]
+    },
+    {
+     "q": "Se mudaron hace tres años.",
+     "a": [
+      "They moved three years ago."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-35",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "3.5 · Complete",
+   "items": [
+    {
+     "text": "Due to bad weather, the flight to Chicago {1}.",
+     "a": [
+      [
+       "has been delayed",
+       "is delayed",
+       "was delayed"
+      ]
+     ]
+    },
+    {
+     "text": "Hurry! Our flight {1} in ten minutes",
+     "a": [
+      [
+       "'s leaving",
+       "is leaving"
+      ]
+     ]
+    },
+    {
+     "text": "Why is New York {1} the Big Apple?",
+     "a": [
+      [
+       "called"
+      ]
+     ]
+    },
+    {
+     "text": "They {1} a lot when they {2} Barbara's friend Jack.",
+     "a": [
+      [
+       "laughed"
+      ],
+      [
+       "met"
+      ]
+     ]
+    }
+   ],
+   "instruction": "Complete con el verbo apropiado en el tiempo correcto."
+  },
+  {
+   "id": "pe-35-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "3.5 · Traduzca",
+   "items": [
+    {
+     "q": "She never laughed so much in her life.",
+     "a": [
+      "Nunca se rió tanto en su vida."
+     ]
+    },
+    {
+     "q": "I'd like a seat in the non-smoking section.",
+     "a": [
+      "Quisiera un asiento en la sección de no fumadores."
+     ]
+    },
+    {
+     "q": "Please give me my boarding card.",
+     "a": [
+      "Por favor, déme mi tarjeta de embarque."
+     ]
+    },
+    {
+     "q": "¿Se acuerda de la noche en Nueva Orleans?",
+     "a": [
+      "Do you remember the night in New Orleans?"
+     ]
+    },
+    {
+     "q": "Los dos trabajamos en la misma compañía.",
+     "a": [
+      "We both work for the same company.",
+      "We both work in the same company."
+     ]
+    },
+    {
+     "q": "Espero que haya cambiado (ella) de opinión.",
+     "a": [
+      "I hope she's changed her mind."
+     ]
+    },
+    {
+     "q": "Está un poco borracho.",
+     "a": [
+      "He's a bit drunk."
+     ]
+    },
+    {
+     "q": "Tengo que irme.",
+     "a": [
+      "I've got to go.",
+      "I have to go.",
+      "I must go."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saber-mas",
+   "type": "vocabulary",
+   "section": "Para saber más",
+   "title": "Para saber más",
+   "groups": [
+    {
+     "title": "Tiempo",
+     "items": [
+      [
+       "to be postponed",
+       "ser aplazado"
+      ],
+      [
+       "to be early",
+       "llegar pronto"
+      ],
+      [
+       "to be late",
+       "llegar tarde"
+      ],
+      [
+       "to be on time",
+       "llegar a tiempo"
+      ],
+      [
+       "until, till",
+       "hasta"
+      ],
+      [
+       "after",
+       "después"
+      ],
+      [
+       "first/at first",
+       "primero"
+      ],
+      [
+       "last",
+       "por último"
+      ],
+      [
+       "then",
+       "entonces, luego"
+      ],
+      [
+       "later",
+       "más tarde"
+      ],
+      [
+       "never",
+       "nunca"
+      ],
+      [
+       "ever",
+       "alguna vez"
+      ],
+      [
+       "yet",
+       "todavía"
+      ]
+     ]
+    },
+    {
+     "title": "Aeropuertos",
+     "items": [
+      [
+       "plane",
+       "avión"
+      ],
+      [
+       "flight attendant",
+       "azafata/steward"
+      ],
+      [
+       "pilot",
+       "piloto"
+      ],
+      [
+       "to arrive",
+       "llegar"
+      ],
+      [
+       "arrivals",
+       "llegadas"
+      ],
+      [
+       "departure lounge",
+       "sala de embarque"
+      ],
+      [
+       "smoking/non-smoking section",
+       "sección de fumadores / no-fumadores"
+      ],
+      [
+       "window/aisle seat",
+       "asiento al lado de la ventana/del pasillo"
+      ],
+      [
+       "to announce",
+       "anunciar"
+      ]
+     ]
+    },
+    {
+     "title": "Demandas de empleo",
+     "items": [
+      [
+       "work experience",
+       "experiencia profesional"
+      ],
+      [
+       "to get a job",
+       "encontrar trabajo"
+      ],
+      [
+       "to look for a job",
+       "buscar trabajo"
+      ],
+      [
+       "to apply for a job",
+       "solicitar un empleo"
+      ],
+      [
+       "to have a good/bad salary",
+       "tener un buen salario/un salario malo"
+      ],
+      [
+       "to work in a field",
+       "trabajar en un campo"
+      ],
+      [
+       "school",
+       "escuela"
+      ],
+      [
+       "high school",
+       "instituto"
+      ],
+      [
+       "college",
+       "universidad (primer ciclo)"
+      ],
+      [
+       "university",
+       "universidad"
+      ],
+      [
+       "graduate school",
+       "universidad de segundo ciclo"
+      ]
+     ]
+    },
+    {
+     "title": "La vida",
+     "items": [
+      [
+       "to be married",
+       "estar casado"
+      ],
+      [
+       "to get divorced",
+       "divorciarse"
+      ],
+      [
+       "to be divorced",
+       "estar divorciado"
+      ],
+      [
+       "husband",
+       "marido"
+      ],
+      [
+       "former husband",
+       "marido anterior"
+      ],
+      [
+       "ex-husband",
+       "ex-marido"
+      ],
+      [
+       "wife",
+       "mujer, esposa"
+      ],
+      [
+       "former wife",
+       "esposa anterior"
+      ],
+      [
+       "ex-wife",
+       "ex-mujer"
+      ],
+      [
+       "single person",
+       "soltero/a"
+      ],
+      [
+       "widow, widower",
+       "viuda, viudo"
+      ],
+      [
+       "to have a family",
+       "tener una familia"
+      ],
+      [
+       "to grow up",
+       "crecer"
+      ],
+      [
+       "childhood",
+       "infancia"
+      ],
+      [
+       "youth",
+       "juventud"
+      ],
+      [
+       "a teenager",
+       "un adolescente"
+      ],
+      [
+       "middle age",
+       "la edad madura"
+      ],
+      [
+       "old age",
+       "la vejez"
+      ],
+      [
+       "mid twenties",
+       "a los 25 (o: hacia 1925)"
+      ],
+      [
+       "early thirties",
+       "acabando de cumplir los 30 (o: a principios de los años 30)"
+      ],
+      [
+       "late forties",
+       "a punto de cumplir los 40 (o: el final de los años 40)"
+      ]
+     ]
+    },
+    {
+     "title": "Bares y bebidas",
+     "items": [
+      [
+       "alcohol",
+       "alcohol"
+      ],
+      [
+       "wine",
+       "vino"
+      ],
+      [
+       "beer",
+       "cerveza"
+      ],
+      [
+       "spirits",
+       "licores"
+      ],
+      [
+       "fruit juice",
+       "zumo de fruta"
+      ],
+      [
+       "alcoholic/non-alcoholic drinks",
+       "bebidas alcohólicas/sin alcohol"
+      ],
+      [
+       "mineral water",
+       "agua mineral"
+      ],
+      [
+       "with a twist of lemon",
+       "con una rodaja de limón"
+      ],
+      [
+       "with water/soda/ice/neat",
+       "con agua/soda/hielo/solo"
+      ],
+      [
+       "on the rocks",
+       "con cubitos de hielo"
+      ],
+      [
+       "a scotch",
+       "un scotch, un güisqui"
+      ],
+      [
+       "a bourbon",
+       "un burbón"
+      ],
+      [
+       "a gin and tonic",
+       "un gin tonic"
+      ],
+      [
+       "a double...",
+       "un doble..."
+      ],
+      [
+       "strong",
+       "fuerte"
+      ],
+      [
+       "weak",
+       "suave"
+      ],
+      [
+       "sweet (wine)",
+       "(vino) dulce"
+      ],
+      [
+       "dry (wine)",
+       "(vino) seco"
+      ],
+      [
+       "medium dry (wine)",
+       "(vino) semi-seco"
+      ],
+      [
+       "medium sweet (wine)",
+       "(vino) semi-dulce"
+      ],
+      [
+       "white wine",
+       "vino blanco"
+      ],
+      [
+       "red wine",
+       "vino tinto"
+      ],
+      [
+       "short drink",
+       "bebida corta"
+      ],
+      [
+       "long/tall drink",
+       "bebida larga"
+      ],
+      [
+       "soft drinks",
+       "refrescos"
+      ],
+      [
+       "hard",
+       "bebida alcohólica fuerte (excepto vino y cerveza)"
+      ],
+      [
+       "sparkling wine",
+       "vino espumoso"
+      ],
+      [
+       "flat/sparkling water",
+       "agua sin gas/con gas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-1",
+   "type": "choice",
+   "section": "¿Cuánto sabe?",
+   "title": "1. Tache la forma incorrecta",
+   "instruction": "Elija la forma correcta.",
+   "items": [
+    {
+     "q": "I ___ here before.",
+     "options": [
+      "am",
+      "have been"
+     ],
+     "a": 1
+    },
+    {
+     "q": "He ___ to New York three years ago.",
+     "options": [
+      "went",
+      "has gone"
+     ],
+     "a": 0
+    },
+    {
+     "q": "She ___ in South America when she was a child.",
+     "options": [
+      "lived",
+      "has lived"
+     ],
+     "a": 0
+    },
+    {
+     "q": "They ___ tennis in an hour.",
+     "options": [
+      "play",
+      "are playing"
+     ],
+     "a": 1
+    },
+    {
+     "q": "We ___ at this job since 1987.",
+     "options": [
+      "worked",
+      "have worked"
+     ],
+     "a": 1
+    },
+    {
+     "q": "You ___ Jane yet.",
+     "options": [
+      "have met",
+      "haven't met"
+     ],
+     "a": 1
+    },
+    {
+     "q": "The Smiths ___ any children.",
+     "options": [
+      "don't have",
+      "don't had"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where ___?",
+     "options": [
+      "did he born",
+      "was he born"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "cs-2",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "2. Rellene los espacios en blanco con la palabra necesaria",
+   "items": [
+    {
+     "text": "{1} much is this dress?",
+     "a": [
+      [
+       "How"
+      ]
+     ]
+    },
+    {
+     "text": "The boys, {1} are playing in the garden, should be in school.",
+     "a": [
+      [
+       "who"
+      ]
+     ]
+    },
+    {
+     "text": "Your friends called {1} you were out.",
+     "a": [
+      [
+       "while"
+      ]
+     ]
+    },
+    {
+     "text": "The shoes {1} are under the bed aren't mine.",
+     "a": [
+      [
+       "which",
+       "that"
+      ]
+     ]
+    },
+    {
+     "text": "{1} are you going for your vacation?",
+     "a": [
+      [
+       "Where"
+      ]
+     ]
+    }
+   ],
+   "instruction": "WHICH · WHILE · WHO · WHERE · HOW"
+  },
+  {
+   "id": "cs-3",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "3. Ponga los verbos siguientes en la forma conveniente",
+   "items": [
+    {
+     "text": "She {1} very well last night. (to sing)",
+     "a": [
+      [
+       "sang"
+      ]
+     ]
+    },
+    {
+     "text": "I {1} my wife at a cocktail party two years ago. (to meet)",
+     "a": [
+      [
+       "met"
+      ]
+     ]
+    },
+    {
+     "text": "I {1} an excellent book last week. (to read)",
+     "a": [
+      [
+       "read"
+      ]
+     ]
+    },
+    {
+     "text": "They {1} to Washington very often. (to go)",
+     "a": [
+      [
+       "go"
+      ]
+     ]
+    },
+    {
+     "text": "We {1} too much at lunch. (to eat)",
+     "a": [
+      [
+       "ate",
+       "eat"
+      ]
+     ]
+    },
+    {
+     "text": "I {1} cooking when I was younger. (to hate)",
+     "a": [
+      [
+       "hated"
+      ]
+     ]
+    },
+    {
+     "text": "Look! It {1} (to snow)",
+     "a": [
+      [
+       "'s snowing",
+       "is snowing"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-4",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "4. Rellene los espacios con \"for\", \"since\", \"ago\"",
+   "items": [
+    {
+     "text": "I got married five years {1}.",
+     "a": [
+      [
+       "ago"
+      ]
+     ]
+    },
+    {
+     "text": "I have been married {1} five years.",
+     "a": [
+      [
+       "for"
+      ]
+     ]
+    },
+    {
+     "text": "She's loved dancing ever {1} she was a child.",
+     "a": [
+      [
+       "since"
+      ]
+     ]
+    },
+    {
+     "text": "They've lived in the United States {1} the end of World War II.",
+     "a": [
+      [
+       "since"
+      ]
+     ]
+    },
+    {
+     "text": "Their first child was born three years {1}.",
+     "a": [
+      [
+       "ago"
+      ]
+     ]
+    },
+    {
+     "text": "It hasn't stopped raining {1} two days.",
+     "a": [
+      [
+       "for"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-5",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "5. Complete con \"some\" o \"any\"",
+   "items": [
+    {
+     "text": "I hope to see you again {1} time.",
+     "a": [
+      [
+       "some"
+      ]
+     ]
+    },
+    {
+     "text": "Amy doesn't know {1} one at her new school.",
+     "a": [
+      [
+       "any"
+      ]
+     ]
+    },
+    {
+     "text": "Isn't there {1} salt?",
+     "a": [
+      [
+       "any"
+      ]
+     ]
+    },
+    {
+     "text": "There are {1} eggs in the refrigerator.",
+     "a": [
+      [
+       "some"
+      ]
+     ]
+    },
+    {
+     "text": "I don't think we're going {1} where tonight.",
+     "a": [
+      [
+       "any"
+      ]
+     ]
+    },
+    {
+     "text": "They don't have {1} children.",
+     "a": [
+      [
+       "any"
+      ]
+     ]
+    },
+    {
+     "text": "I think there's {1} one in the house.",
+     "a": [
+      [
+       "some"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-6",
+   "type": "match",
+   "section": "¿Cuánto sabe?",
+   "title": "6. Diga lo contrario",
+   "graded": true,
+   "left": [
+    "1. small",
+    "2. wet",
+    "3. boring",
+    "4. nervous",
+    "5. famous",
+    "6. rich",
+    "7. old",
+    "8. true",
+    "9. over",
+    "10. happy"
+   ],
+   "options": [
+    "A. young",
+    "B. sad",
+    "C. under",
+    "D. dry",
+    "E. poor",
+    "F. big",
+    "G. unknown",
+    "H. calm",
+    "I. interesting",
+    "J. false"
+   ],
+   "answers": [
+    "F. big",
+    "D. dry",
+    "I. interesting",
+    "H. calm",
+    "G. unknown",
+    "E. poor",
+    "A. young",
+    "J. false",
+    "C. under",
+    "B. sad"
+   ]
+  },
+  {
+   "id": "lectura",
+   "type": "reading",
+   "section": "Lectura",
+   "title": "En busca de Annie Oakley (3)",
+   "paragraphs": [
+    "En el hotel, el narrador enciende «the idiot box» y recorre una docena de canales hasta quedarse con una reposición de «Star Trek», interrumpida por anuncios en los que las marcas atacan abiertamente a la competencia. Se le hace tarde y, como la puntualidad es sagrada, se lanza a pie entre la multitud: alguien le grita «Crazy white dude, always in a hurry».",
+    "Llega al hotel Algonquin, que conserva vestigios del pasado entre torres de cristal y acero. Allí lo espera Annie: «Ah, there you are, Armand; you're thirteen minutes late. Not too bad for a Frenchman.» Se saludan con alegría: «Long time no see.»"
+   ],
+   "expressions": [
+    "the idiot box",
+    "Crazy white dude, always in a hurry",
+    "you're thirteen minutes late",
+    "I just came off the plane!",
+    "I'm only kidding",
+    "Long time no see"
+   ]
+  }
+ ]
+}

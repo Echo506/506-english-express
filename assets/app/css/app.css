@@ -510,3 +510,23 @@ textarea { min-height: 90px; resize: vertical; }
   .main-nav { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; margin: 0; padding: 8px; gap: 4px; justify-content: space-around; background: rgba(5, 9, 20, 0.95); border-top: 1px solid var(--line); backdrop-filter: blur(12px); }
   .main-nav a { flex: 1; text-align: center; font-size: 0.9rem; }
 }
+
+/* crucigrama */
+.cw-wrap { display: grid; gap: 20px; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: start; }
+.cw-scroll { overflow-x: auto; }
+.cw-grid { display: grid; gap: 3px; min-width: 420px; }
+.cw-num { align-self: center; font-family: var(--font-display); font-size: 0.75rem; color: var(--muted); text-align: right; padding-right: 6px; }
+.cw-void { aspect-ratio: 1; }
+.cw-cell { aspect-ratio: 1; width: 100%; min-width: 0; padding: 0; border: 0; border-radius: 5px; text-align: center; text-transform: uppercase; font-family: var(--font-display); font-weight: 700; font-size: clamp(0.7rem, 1.6vw, 1rem); color: var(--text); background: rgba(87, 245, 255, 0.08); box-shadow: inset 0 0 0 1px var(--line); }
+.cw-cell:focus { outline: 2px solid var(--cyan); outline-offset: 1px; }
+.cw-cell.is-key { background: rgba(169, 196, 216, 0.28); }
+.cw-cell.is-correct { box-shadow: inset 0 0 0 2px var(--green); }
+.cw-cell.is-wrong { box-shadow: inset 0 0 0 2px var(--red); }
+.cw-cell.is-revealed { box-shadow: inset 0 0 0 2px var(--amber); color: var(--amber); }
+.cw-clues { margin: 0; padding-left: 1.6em; display: grid; gap: 6px; color: var(--muted); }
+@media (max-width: 760px) { .cw-wrap { grid-template-columns: 1fr; } .cw-grid { min-width: 0; } }
+
+/* ficha de documento (p. ej. currículum) */
+.doc-card { margin: 14px 0; padding: 14px 18px; border-radius: 12px; background: rgba(255, 255, 255, 0.04); box-shadow: inset 0 0 0 1px var(--line); }
+.doc-card h3 { margin: 0 0 8px; font-family: var(--font-display); font-size: 0.85rem; letter-spacing: 0.12em; color: var(--cyan); }
+.doc-card p { margin: 6px 0; color: var(--muted); }
