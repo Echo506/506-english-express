@@ -1,0 +1,1502 @@
+{
+ "id": "u1r",
+ "unit": 1,
+ "delivery": "R",
+ "book": "Libro 1 · Unidad 1 · págs. 48–53",
+ "title": "Repaso de la Unidad 1",
+ "summary": "Práctica escrita, Para saber más y ¿Cuánto sabe? Complétalo para terminar la unidad.",
+ "icon": "🏆",
+ "activities": [
+  {
+   "id": "pe-11",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "1.1 · Complete",
+   "items": [
+    {
+     "text": "I'{1} Australian",
+     "a": [
+      [
+       "m"
+      ]
+     ]
+    },
+    {
+     "text": "{1} they German?",
+     "a": [
+      [
+       "Are"
+      ]
+     ]
+    },
+    {
+     "text": "{1} he sad? No, he {2} sad.",
+     "a": [
+      [
+       "Is"
+      ],
+      [
+       "isn't",
+       "is not",
+       "'s not"
+      ]
+     ]
+    },
+    {
+     "text": "He'{1} happy",
+     "a": [
+      [
+       "s"
+      ]
+     ]
+    },
+    {
+     "text": "{1} you American? No, I'{2} American, I'{3} Canadian.",
+     "a": [
+      [
+       "Are"
+      ],
+      [
+       "m not"
+      ],
+      [
+       "m"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-11-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "1.1 · Traduzca",
+   "items": [
+    {
+     "q": "Is it new?",
+     "a": [
+      "¿Es nuevo?",
+      "¿Es nueva?"
+     ]
+    },
+    {
+     "q": "I'm sorry",
+     "a": [
+      "Lo siento"
+     ]
+    },
+    {
+     "q": "My name's Barbara",
+     "a": [
+      "Me llamo Bárbara",
+      "Mi nombre es Bárbara"
+     ]
+    },
+    {
+     "q": "She isn't from Miami",
+     "a": [
+      "No es de Miami",
+      "Ella no es de Miami"
+     ]
+    },
+    {
+     "q": "She's a reporter",
+     "a": [
+      "Es reportera",
+      "Ella es reportera"
+     ]
+    },
+    {
+     "q": "They aren't American.",
+     "a": [
+      "No son americanos",
+      "No son estadounidenses"
+     ]
+    },
+    {
+     "q": "Soy feliz",
+     "a": [
+      "I'm happy"
+     ]
+    },
+    {
+     "q": "Es músico",
+     "a": [
+      "He's a musician",
+      "She's a musician"
+     ]
+    },
+    {
+     "q": "Son francesas",
+     "a": [
+      "They're French"
+     ]
+    },
+    {
+     "q": "Se llama Tom",
+     "a": [
+      "His name's Tom",
+      "His name is Tom"
+     ]
+    },
+    {
+     "q": "Me llamo Bárbara",
+     "a": [
+      "My name's Barbara",
+      "My name is Barbara"
+     ]
+    },
+    {
+     "q": "(Ella) es ingeniero.",
+     "a": [
+      "She's an engineer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-12",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "1.2 · Complete",
+   "items": [
+    {
+     "text": "Profits {1} falling",
+     "a": [
+      [
+       "are",
+       "'re"
+      ]
+     ]
+    },
+    {
+     "text": "I'{1} working",
+     "a": [
+      [
+       "m"
+      ]
+     ]
+    },
+    {
+     "text": "Tom'{1} watching TV",
+     "a": [
+      [
+       "s"
+      ]
+     ]
+    },
+    {
+     "text": "It'{1} raining",
+     "a": [
+      [
+       "s"
+      ]
+     ]
+    },
+    {
+     "text": "{1} you staying in London?",
+     "a": [
+      [
+       "Are"
+      ]
+     ]
+    },
+    {
+     "text": "They'{1} coming to the World Trade Convention.",
+     "a": [
+      [
+       "re"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-12-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "1.2 · Traduzca",
+   "items": [
+    {
+     "q": "Let's go to the movies",
+     "a": [
+      "Vamos al cine"
+     ]
+    },
+    {
+     "q": "Who is he?",
+     "a": [
+      "¿Quién es?",
+      "¿Quién es él?"
+     ]
+    },
+    {
+     "q": "He's a powerful man",
+     "a": [
+      "Es un hombre poderoso"
+     ]
+    },
+    {
+     "q": "She's a rich woman",
+     "a": [
+      "Es una mujer rica"
+     ]
+    },
+    {
+     "q": "They're watching a film",
+     "a": [
+      "Están viendo una película",
+      "Están mirando una película"
+     ]
+    },
+    {
+     "q": "He's talking to the new engineer.",
+     "a": [
+      "Está hablando con el nuevo ingeniero"
+     ]
+    },
+    {
+     "q": "Tiene usted un nombre difícil",
+     "a": [
+      "You've got a difficult name",
+      "You have a difficult name"
+     ]
+    },
+    {
+     "q": "¿Cómo lo deletrea?",
+     "a": [
+      "How do you spell it?"
+     ]
+    },
+    {
+     "q": "Es nuestra nueva película",
+     "a": [
+      "It's our new film",
+      "It's our new movie"
+     ]
+    },
+    {
+     "q": "¿Qué hace?",
+     "a": [
+      "What does he do?",
+      "What does she do?",
+      "What's he doing?",
+      "What's she doing?"
+     ]
+    },
+    {
+     "q": "¿Dónde están (ellas)?",
+     "a": [
+      "Where are they?"
+     ]
+    },
+    {
+     "q": "Es médico",
+     "a": [
+      "He's a doctor",
+      "She's a doctor"
+     ]
+    },
+    {
+     "q": "Es el nuevo médico.",
+     "a": [
+      "He's the new doctor",
+      "She's the new doctor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-13",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "1.3 · Complete",
+   "items": [
+    {
+     "text": "She'{1} in Chicago",
+     "a": [
+      [
+       "s"
+      ]
+     ]
+    },
+    {
+     "text": "They {1} in an office",
+     "a": [
+      [
+       "work",
+       "are"
+      ]
+     ]
+    },
+    {
+     "text": "{1} she speak French? No, she doesn't {2} French, but she {3} Spanish.",
+     "a": [
+      [
+       "Does"
+      ],
+      [
+       "speak"
+      ],
+      [
+       "speaks"
+      ]
+     ]
+    },
+    {
+     "text": "I leave work {1} six o'clock.",
+     "a": [
+      [
+       "at"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-13-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "1.3 · Traduzca",
+   "items": [
+    {
+     "q": "Take the second left, and go down Main Street for six blocks.",
+     "a": [
+      "Tome la segunda a la izquierda y baje Main Street seis cuadras"
+     ]
+    },
+    {
+     "q": "It's five o'clock.",
+     "a": [
+      "Son las cinco"
+     ]
+    },
+    {
+     "q": "It's three p.m.",
+     "a": [
+      "Son las tres de la tarde"
+     ]
+    },
+    {
+     "q": "Is it far?",
+     "a": [
+      "¿Está lejos?"
+     ]
+    },
+    {
+     "q": "How do I get to Central Park?",
+     "a": [
+      "¿Cómo llego a Central Park?"
+     ]
+    },
+    {
+     "q": "Keep the change.",
+     "a": [
+      "Quédese con el cambio"
+     ]
+    },
+    {
+     "q": "¿Cuánto es?",
+     "a": [
+      "How much is it?",
+      "How much is that?"
+     ]
+    },
+    {
+     "q": "¿Habla español?",
+     "a": [
+      "Do you speak Spanish?"
+     ]
+    },
+    {
+     "q": "Son las 6 de la tarde",
+     "a": [
+      "It's six p.m.",
+      "It's 6 p.m."
+     ]
+    },
+    {
+     "q": "Son las siete y media",
+     "a": [
+      "It's seven thirty",
+      "It's half past seven"
+     ]
+    },
+    {
+     "q": "Mi madre vive en Boston",
+     "a": [
+      "My mother lives in Boston"
+     ]
+    },
+    {
+     "q": "Hay mucho tráfico hoy.",
+     "a": [
+      "There's a lot of traffic today"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-14",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "1.4 · Complete",
+   "items": [
+    {
+     "text": "{1} Mr. and Mrs. Smith coming in their car? No, {2}.",
+     "a": [
+      [
+       "Are"
+      ],
+      [
+       "they aren't",
+       "they're not",
+       "they are not"
+      ]
+     ]
+    },
+    {
+     "text": "{1} Sandy like New York? Yes, {2}.",
+     "a": [
+      [
+       "Does"
+      ],
+      [
+       "she does"
+      ]
+     ]
+    },
+    {
+     "text": "{1} I late? No, {2}.",
+     "a": [
+      [
+       "Am"
+      ],
+      [
+       "you aren't",
+       "you're not",
+       "you are not"
+      ]
+     ]
+    },
+    {
+     "text": "{1} Jack playing tennis? Yes, {2}.",
+     "a": [
+      [
+       "Is"
+      ],
+      [
+       "he is"
+      ]
+     ]
+    },
+    {
+     "text": "{1} you play golf? No, {2}.",
+     "a": [
+      [
+       "Do"
+      ],
+      [
+       "I don't",
+       "I do not",
+       "we don't"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-14-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "1.4 · Traduzca",
+   "items": [
+    {
+     "q": "It's for you, Margaret.",
+     "a": [
+      "Es para ti, Margaret"
+     ]
+    },
+    {
+     "q": "Who is it?",
+     "a": [
+      "¿Quién es?"
+     ]
+    },
+    {
+     "q": "It's Anne.",
+     "a": [
+      "Es Anne",
+      "Soy Anne"
+     ]
+    },
+    {
+     "q": "I'm sorry I'm late",
+     "a": [
+      "Siento llegar tarde"
+     ]
+    },
+    {
+     "q": "We're waiting for our friends.",
+     "a": [
+      "Estamos esperando a nuestros amigos"
+     ]
+    },
+    {
+     "q": "Jane is often early.",
+     "a": [
+      "Jane llega pronto a menudo"
+     ]
+    },
+    {
+     "q": "Where are the children?",
+     "a": [
+      "¿Dónde están los niños?"
+     ]
+    },
+    {
+     "q": "What do you usually drink?",
+     "a": [
+      "¿Qué bebes normalmente?"
+     ]
+    },
+    {
+     "q": "Toma siempre un taxi cuando va al aeropuerto",
+     "a": [
+      "He always takes a taxi when he goes to the airport",
+      "She always takes a taxi when she goes to the airport"
+     ]
+    },
+    {
+     "q": "Llegamos siempre a tiempo",
+     "a": [
+      "We're always on time",
+      "We always arrive on time"
+     ]
+    },
+    {
+     "q": "La cena no está lista",
+     "a": [
+      "Dinner isn't ready",
+      "The dinner isn't ready"
+     ]
+    },
+    {
+     "q": "¿Cuándo empieza (ella) su trabajo?",
+     "a": [
+      "When does she start work?",
+      "When does she start her work?"
+     ]
+    },
+    {
+     "q": "Date prisa, todo el mundo te está esperando",
+     "a": [
+      "Hurry up, everybody's waiting for you",
+      "Hurry up, everyone is waiting for you"
+     ]
+    },
+    {
+     "q": "Está siempre contenta cuando va a Los Angeles.",
+     "a": [
+      "She's always happy when she goes to Los Angeles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-15",
+   "type": "fill",
+   "section": "Práctica escrita",
+   "title": "1.5 · Complete",
+   "items": [
+    {
+     "text": "What are you talking {1}?",
+     "a": [
+      [
+       "about"
+      ]
+     ]
+    },
+    {
+     "text": "She's {1} the hotel lobby {2} her husband.",
+     "a": [
+      [
+       "in"
+      ],
+      [
+       "with"
+      ]
+     ]
+    },
+    {
+     "text": "They're getting {1} their car.",
+     "a": [
+      [
+       "into",
+       "in"
+      ]
+     ]
+    },
+    {
+     "text": "Thank you {1} a very interesting interview",
+     "a": [
+      [
+       "for"
+      ]
+     ]
+    },
+    {
+     "text": "I'd like to talk {1} Cindy.",
+     "a": [
+      [
+       "to",
+       "with"
+      ]
+     ]
+    },
+    {
+     "text": "I don't know {1} you mean.",
+     "a": [
+      [
+       "what"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pe-15-traduzca",
+   "type": "translate",
+   "section": "Práctica escrita",
+   "title": "1.5 · Traduzca",
+   "items": [
+    {
+     "q": "Can you repeat that, please?",
+     "a": [
+      "¿Puede repetir eso, por favor?"
+     ]
+    },
+    {
+     "q": "I don't know his wife.",
+     "a": [
+      "No conozco a su mujer",
+      "No conozco a su esposa"
+     ]
+    },
+    {
+     "q": "Please come here.",
+     "a": [
+      "Venga aquí, por favor"
+     ]
+    },
+    {
+     "q": "I don't understand what he's saying.",
+     "a": [
+      "No entiendo lo que dice",
+      "No entiendo lo que está diciendo"
+     ]
+    },
+    {
+     "q": "Are you sure about that?",
+     "a": [
+      "¿Está seguro de eso?"
+     ]
+    },
+    {
+     "q": "Does your company have an office in Japan?",
+     "a": [
+      "¿Su empresa tiene una oficina en Japón?"
+     ]
+    },
+    {
+     "q": "Su hija (de ellos) es muy simpática",
+     "a": [
+      "Their daughter is very nice",
+      "Their daughter is very friendly"
+     ]
+    },
+    {
+     "q": "Su madre (la de John) es española",
+     "a": [
+      "His mother is Spanish",
+      "John's mother is Spanish"
+     ]
+    },
+    {
+     "q": "Su hija (la de Janet) vive en Los Angeles",
+     "a": [
+      "Her daughter lives in Los Angeles",
+      "Janet's daughter lives in Los Angeles"
+     ]
+    },
+    {
+     "q": "Nuestros hijos están en el parque",
+     "a": [
+      "Our children are in the park"
+     ]
+    },
+    {
+     "q": "Tu entrevista no es muy interesante.",
+     "a": [
+      "Your interview isn't very interesting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saber-mas",
+   "type": "vocabulary",
+   "section": "Para saber más",
+   "title": "Para saber más",
+   "groups": [
+    {
+     "title": "Profesiones",
+     "items": [
+      [
+       "accountant",
+       "contable"
+      ],
+      [
+       "architect",
+       "arquitecto"
+      ],
+      [
+       "assistant",
+       "ayudante"
+      ],
+      [
+       "associate",
+       "socio"
+      ],
+      [
+       "auditor",
+       "experto contable"
+      ],
+      [
+       "computer engineer",
+       "ingeniero en computadoras"
+      ],
+      [
+       "computer programmer",
+       "programador"
+      ],
+      [
+       "dentist",
+       "dentista"
+      ],
+      [
+       "doctor",
+       "médico"
+      ],
+      [
+       "economist",
+       "economista"
+      ],
+      [
+       "electrician",
+       "electricista"
+      ],
+      [
+       "electronics engineer",
+       "ingeniero en electrónica"
+      ],
+      [
+       "engineer",
+       "ingeniero"
+      ],
+      [
+       "factory worker",
+       "obrero"
+      ],
+      [
+       "farmer",
+       "granjero"
+      ],
+      [
+       "financial analyst",
+       "analista financiero"
+      ],
+      [
+       "foreman",
+       "capataz"
+      ],
+      [
+       "hairdresser",
+       "peluquero/a"
+      ],
+      [
+       "journalist",
+       "periodista"
+      ],
+      [
+       "judge",
+       "juez"
+      ],
+      [
+       "lawyer",
+       "abogado"
+      ],
+      [
+       "manager",
+       "director"
+      ],
+      [
+       "nurse",
+       "enfermera"
+      ],
+      [
+       "plumber",
+       "fontanero"
+      ],
+      [
+       "rancher",
+       "ranchero"
+      ],
+      [
+       "real estate agent",
+       "agente inmobiliario"
+      ],
+      [
+       "sales representative",
+       "representante"
+      ],
+      [
+       "software engineer",
+       "ingeniero en computadoras"
+      ],
+      [
+       "surgeon",
+       "cirujano"
+      ],
+      [
+       "teacher",
+       "profesor/a"
+      ],
+      [
+       "technician",
+       "técnico"
+      ],
+      [
+       "typist",
+       "mecanógrafa"
+      ],
+      [
+       "writer",
+       "escritor"
+      ],
+      [
+       "to be unemployed",
+       "estar en paro"
+      ]
+     ]
+    },
+    {
+     "title": "Telefonear",
+     "items": [
+      [
+       "telephone number",
+       "número de teléfono"
+      ],
+      [
+       "switchboard",
+       "centralita"
+      ],
+      [
+       "area code",
+       "código"
+      ],
+      [
+       "directory",
+       "guía telefónica"
+      ],
+      [
+       "to return a call",
+       "volver a llamar"
+      ],
+      [
+       "to pick up the phone/the receiver",
+       "descolgar el teléfono"
+      ],
+      [
+       "to hang up",
+       "colgar"
+      ],
+      [
+       "person-to-person call",
+       "aviso de llamada"
+      ],
+      [
+       "to have a wrong number",
+       "marcar un número equivocado"
+      ],
+      [
+       "collect call",
+       "llamada a cobro revertido"
+      ]
+     ]
+    },
+    {
+     "title": "Casa y muebles",
+     "items": [
+      [
+       "armchair",
+       "sillón"
+      ],
+      [
+       "bathroom",
+       "cuarto de baño"
+      ],
+      [
+       "bed",
+       "cama"
+      ],
+      [
+       "bedroom",
+       "habitación"
+      ],
+      [
+       "building",
+       "edificio"
+      ],
+      [
+       "carpet",
+       "alfombra"
+      ],
+      [
+       "chair",
+       "silla"
+      ],
+      [
+       "closet",
+       "armario empotrado"
+      ],
+      [
+       "desk",
+       "escritorio"
+      ],
+      [
+       "dining room",
+       "comedor"
+      ],
+      [
+       "doorman",
+       "portero"
+      ],
+      [
+       "key",
+       "llave"
+      ],
+      [
+       "elevator",
+       "ascensor"
+      ],
+      [
+       "home",
+       "casa (hogar)"
+      ],
+      [
+       "house",
+       "casa (edificada)"
+      ],
+      [
+       "janitor",
+       "guardián de edificio"
+      ],
+      [
+       "superintendent",
+       "guardián"
+      ],
+      [
+       "kitchen",
+       "cocina"
+      ],
+      [
+       "living room",
+       "sala de estar"
+      ],
+      [
+       "lobby",
+       "hall, vestíbulo"
+      ],
+      [
+       "rug",
+       "alfombrita"
+      ],
+      [
+       "sofa",
+       "sofá"
+      ],
+      [
+       "staircase",
+       "escalera"
+      ],
+      [
+       "table",
+       "mesa"
+      ],
+      [
+       "refrigerator",
+       "nevera"
+      ],
+      [
+       "garden",
+       "jardín"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-1",
+   "type": "choice",
+   "section": "¿Cuánto sabe?",
+   "title": "1. Elija y escriba la forma correcta",
+   "items": [
+    {
+     "q": "He is ___",
+     "options": [
+      "lawyer",
+      "a lawyer"
+     ],
+     "a": 1
+    },
+    {
+     "q": "She ___ in Washington",
+     "options": [
+      "live",
+      "lives"
+     ],
+     "a": 1
+    },
+    {
+     "q": "___ father lives in Texas",
+     "options": [
+      "Their",
+      "There"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Can you please spell ___ name?",
+     "options": [
+      "your",
+      "you're"
+     ],
+     "a": 0
+    },
+    {
+     "q": "___ company has an office in Houston",
+     "options": [
+      "He's",
+      "His"
+     ],
+     "a": 1
+    },
+    {
+     "q": "I'm ___ Ohio",
+     "options": [
+      "from",
+      "for"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What are you talking ___?",
+     "options": [
+      "about",
+      "on"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "cs-2",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "2. Ponga el verbo en el tiempo que convenga",
+   "items": [
+    {
+     "text": "She often {1} to the movies (to go)",
+     "a": [
+      [
+       "goes"
+      ]
+     ]
+    },
+    {
+     "text": "He {1} to his boss now (to talk)",
+     "a": [
+      [
+       "'s talking",
+       "is talking"
+      ]
+     ]
+    },
+    {
+     "text": "I {1} about my friends in Australia (to think)",
+     "a": [
+      [
+       "'m thinking",
+       "am thinking",
+       "think"
+      ]
+     ]
+    },
+    {
+     "text": "We often {1} meetings on Fridays (to have)",
+     "a": [
+      [
+       "have"
+      ]
+     ]
+    },
+    {
+     "text": "You never {1} about your work (to talk)",
+     "a": [
+      [
+       "talk"
+      ]
+     ]
+    },
+    {
+     "text": "They {1} New York (to like)",
+     "a": [
+      [
+       "like"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-3",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "3. Rellene los espacios en blanco",
+   "items": [
+    {
+     "text": "Margie lives {1} Denver",
+     "a": [
+      [
+       "in"
+      ]
+     ]
+    },
+    {
+     "text": "{1} they English?",
+     "a": [
+      [
+       "Are"
+      ]
+     ]
+    },
+    {
+     "text": "I'm {1} Toronto",
+     "a": [
+      [
+       "from",
+       "in"
+      ]
+     ]
+    },
+    {
+     "text": "She {1} American",
+     "a": [
+      [
+       "'s",
+       "is",
+       "isn't",
+       "is not"
+      ]
+     ]
+    },
+    {
+     "text": "{1} you speak English?",
+     "a": [
+      [
+       "Do",
+       "Can"
+      ]
+     ]
+    },
+    {
+     "text": "{1} I help you?",
+     "a": [
+      [
+       "Can",
+       "May"
+      ]
+     ]
+    },
+    {
+     "text": "{1} she work very hard?",
+     "a": [
+      [
+       "Does"
+      ]
+     ]
+    },
+    {
+     "text": "{1} it raining?",
+     "a": [
+      [
+       "Is"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-4",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "4. Ponga la forma posesiva correcta",
+   "items": [
+    {
+     "text": "{1} car is red. (I)",
+     "a": [
+      [
+       "My"
+      ]
+     ]
+    },
+    {
+     "text": "This is {1} sister. (she)",
+     "a": [
+      [
+       "her"
+      ]
+     ]
+    },
+    {
+     "text": "These are {1} profits. (the company)",
+     "a": [
+      [
+       "the company's"
+      ]
+     ]
+    },
+    {
+     "text": "Where is {1} house? (you)",
+     "a": [
+      [
+       "your"
+      ]
+     ]
+    },
+    {
+     "text": "Is this {1} book? (he)",
+     "a": [
+      [
+       "his"
+      ]
+     ]
+    },
+    {
+     "text": "Do you like {1} new car? (they)",
+     "a": [
+      [
+       "their"
+      ]
+     ]
+    },
+    {
+     "text": "{1} house is on Pine Street. (we)",
+     "a": [
+      [
+       "Our"
+      ]
+     ]
+    },
+    {
+     "text": "{1} house is on Main Street. (the Smiths)",
+     "a": [
+      [
+       "The Smiths'",
+       "The Smiths's"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-5",
+   "type": "fill",
+   "section": "¿Cuánto sabe?",
+   "title": "5. Escriba las fechas siguientes de forma completa",
+   "instruction": "No olvide que en los Estados Unidos 5.6.88 se lee: May 6, 1988 y no 5 June 1988.",
+   "items": [
+    {
+     "text": "11.2.63 → {1}",
+     "a": [
+      [
+       "November 2, 1963",
+       "November 2 1963"
+      ]
+     ]
+    },
+    {
+     "text": "8.14.36 → {1}",
+     "a": [
+      [
+       "August 14, 1936",
+       "August 14 1936"
+      ]
+     ]
+    },
+    {
+     "text": "1.8.90 → {1}",
+     "a": [
+      [
+       "January 8, 1990",
+       "January 8 1990"
+      ]
+     ]
+    },
+    {
+     "text": "4.30.71 → {1}",
+     "a": [
+      [
+       "April 30, 1971",
+       "April 30 1971"
+      ]
+     ]
+    },
+    {
+     "text": "5.1.51 → {1}",
+     "a": [
+      [
+       "May 1, 1951",
+       "May 1 1951"
+      ]
+     ]
+    },
+    {
+     "text": "3.12.84 → {1}",
+     "a": [
+      [
+       "March 12, 1984",
+       "March 12 1984"
+      ]
+     ]
+    },
+    {
+     "text": "7.27.69 → {1}",
+     "a": [
+      [
+       "July 27, 1969",
+       "July 27 1969"
+      ]
+     ]
+    },
+    {
+     "text": "6.6.66 → {1}",
+     "a": [
+      [
+       "June 6, 1966",
+       "June 6 1966"
+      ]
+     ]
+    },
+    {
+     "text": "2.3.78 → {1}",
+     "a": [
+      [
+       "February 3, 1978",
+       "February 3 1978"
+      ]
+     ]
+    },
+    {
+     "text": "12.23.81 → {1}",
+     "a": [
+      [
+       "December 23, 1981",
+       "December 23 1981"
+      ]
+     ]
+    },
+    {
+     "text": "10.25.43 → {1}",
+     "a": [
+      [
+       "October 25, 1943",
+       "October 25 1943"
+      ]
+     ]
+    },
+    {
+     "text": "9.11.91 → {1}",
+     "a": [
+      [
+       "September 11, 1991",
+       "September 11 1991"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cs-6",
+   "type": "match",
+   "section": "¿Cuánto sabe?",
+   "title": "6. Haga corresponder las respuestas con las preguntas",
+   "graded": true,
+   "left": [
+    "1. Miami",
+    "2. $15.87",
+    "3. He's the president of our company",
+    "4. I'm sorry",
+    "5. Nice to meet you",
+    "6. I'm watching TV",
+    "7. No, she doesn't",
+    "8. No, but they're almost ready",
+    "9. It's nine p.m.",
+    "10. Fine, thanks"
+   ],
+   "options": [
+    "A. Who is he?",
+    "B. What time is it?",
+    "C. Where are you from?",
+    "D. What are you doing?",
+    "E. Does she speak English?",
+    "F. How are you?",
+    "G. Are they ready?",
+    "H. You're late!",
+    "I. How much is it?",
+    "J. This is Robin MacGregor"
+   ],
+   "answers": [
+    "C. Where are you from?",
+    "I. How much is it?",
+    "A. Who is he?",
+    "H. You're late!",
+    "J. This is Robin MacGregor",
+    "D. What are you doing?",
+    "E. Does she speak English?",
+    "G. Are they ready?",
+    "B. What time is it?",
+    "F. How are you?"
+   ]
+  },
+  {
+   "id": "lectura",
+   "type": "reading",
+   "section": "Lectura",
+   "title": "En busca de Annie Oakley (1)",
+   "paragraphs": [
+    "El narrador, un parisino aficionado a los westerns, encuentra en un puesto de libros viejos junto al Sena un ejemplar de cuero rojo sobre Annie Oakley, la tiradora del Far West, y lo compra sin pensarlo. Ya en casa, con un vaso de cola con hielo «American style», la chica del grabado cobra vida y le habla: «Hello, how are you? My name is Annie Oakley. Who are you? What's your name?»",
+    "Ella le advierte que tiene que aprender a hablar como ella: «First of all, relax, pretend you are American». En ese momento suena el teléfono: su jefe lo envía al día siguiente a Nueva York. Para celebrarlo cena en un restaurante, donde, casi sin darse cuenta, conversa en inglés con una estudiante de Maryland. Continuará en la Unidad 2."
+   ],
+   "expressions": [
+    "Hello, how are you?",
+    "What's your name?",
+    "pretend you are American",
+    "If you can't beat them, join them",
+    "Where are you from?",
+    "Anything from the bar, Sir?"
+   ]
+  }
+ ]
+}

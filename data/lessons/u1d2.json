@@ -1,0 +1,877 @@
+{
+ "id": "u1d2",
+ "unit": 1,
+ "delivery": 2,
+ "book": "Libro 1 · 1.2 · págs. 16–23",
+ "title": "En el trabajo",
+ "summary": "El presente progresivo, describir a la gente, deletrear y los adjetivos posesivos.",
+ "icon": "🎬",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "En el trabajo",
+   "intro": "Bárbara está en su oficina. Suena el teléfono.",
+   "audio": "assets/audio/unit-1/unit-1-delivery-2.mp3",
+   "lines": [
+    [
+     "Barbara",
+     "Barbara Rivers."
+    ],
+    [
+     "Jeff",
+     "Hi, Barbara, it's Jeff. Where are you? We're in the studio. We're watching the film on the World Trade Convention. What are you doing? Are you coming?"
+    ],
+    [
+     "Barbara",
+     "Well... I'm busy right now. I'm preparing the Van der Wildt interview for tomorrow."
+    ],
+    [
+     "Jeff",
+     "This is important. Van der Wildt's in the film. He's talking about the E.G.I. group."
+    ],
+    [
+     "Barbara",
+     "O.K. I'm coming."
+    ],
+    null,
+    [
+     "Barbara",
+     "Come on, Jean, let's go to the studio. Jeff's watching a film on Van der Wildt."
+    ],
+    [
+     "Jean",
+     "Who's Van der Wildt anyway?"
+    ],
+    [
+     "Barbara",
+     "He's a very powerful businessman. He's also very rich."
+    ],
+    [
+     "Jean",
+     "He's got a difficult name. How do you spell it?"
+    ],
+    [
+     "Barbara",
+     "V-A-N D-E-R W-I-L-D-T."
+    ],
+    null,
+    [
+     null,
+     "(Barbara is now in the studio with Jeff. They're watching a video film.)"
+    ],
+    [
+     "Jeff",
+     "Hi, Barbara. Now listen to this."
+    ],
+    [
+     "Mr. Van der Wildt (on the video screen)",
+     "All the companies in the E.G.I. group are doing very well this year. Our profits are rising..."
+    ],
+    [
+     "Barbara",
+     "Wow! This is brilliant! I'm not staying for this, Jeff. This is just a publicity film."
+    ],
+    [
+     "Jeff",
+     "Well, he's a persuasive man. That's the main reason for his fantastic success."
+    ]
+   ],
+   "gist": "Jeff llama a Barbara para que vaya al estudio a ver una película sobre la Convención Mundial de Comercio, en la que aparece Van der Wildt. Barbara le explica a Jean quién es ese hombre de negocios y deletrea su nombre. En el estudio, Barbara se da cuenta de que es solo una película publicitaria."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 1.2",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "film",
+       "película"
+      ],
+      [
+       "World Trade Convention",
+       "Convención mundial de Comercio"
+      ],
+      [
+       "interview",
+       "entrevista"
+      ],
+      [
+       "studio",
+       "estudio"
+      ],
+      [
+       "video screen",
+       "pantalla de vídeo"
+      ],
+      [
+       "company(ies)",
+       "compañía(s)"
+      ],
+      [
+       "year",
+       "año"
+      ],
+      [
+       "profit",
+       "beneficio"
+      ],
+      [
+       "publicity film",
+       "película publicitaria"
+      ],
+      [
+       "reason",
+       "razón"
+      ],
+      [
+       "success",
+       "éxito"
+      ],
+      "—",
+      [
+       "movie (U.S.)",
+       "película"
+      ],
+      [
+       "the movies",
+       "el cine"
+      ],
+      [
+       "day",
+       "día"
+      ],
+      [
+       "week",
+       "semana"
+      ],
+      [
+       "month",
+       "mes"
+      ],
+      [
+       "loss(es)",
+       "pérdida(s)"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "busy",
+       "ocupado, atareado"
+      ],
+      [
+       "important",
+       "importante"
+      ],
+      [
+       "powerful",
+       "poderoso"
+      ],
+      [
+       "rich",
+       "rico"
+      ],
+      [
+       "difficult",
+       "difícil"
+      ],
+      [
+       "brilliant",
+       "brillante, muy inteligente"
+      ],
+      [
+       "persuasive",
+       "persuasivo"
+      ],
+      [
+       "main",
+       "principal"
+      ],
+      [
+       "fantastic",
+       "fantástico"
+      ],
+      "—",
+      [
+       "ambitious",
+       "ambicioso"
+      ],
+      [
+       "poor",
+       "pobre"
+      ],
+      [
+       "bad",
+       "malo"
+      ],
+      [
+       "easy",
+       "fácil"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to watch",
+       "mirar"
+      ],
+      [
+       "to do",
+       "hacer"
+      ],
+      [
+       "to prepare",
+       "preparar"
+      ],
+      [
+       "to spell",
+       "deletrear"
+      ],
+      [
+       "to listen",
+       "escuchar"
+      ],
+      [
+       "to rise",
+       "subir"
+      ],
+      [
+       "to stay",
+       "quedarse"
+      ],
+      "—",
+      [
+       "to look",
+       "mirar"
+      ],
+      [
+       "to hear",
+       "oír"
+      ],
+      [
+       "to fall",
+       "caer(se)"
+      ],
+      [
+       "to continue",
+       "continuar"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "right now",
+       "ahora mismo"
+      ],
+      [
+       "tomorrow",
+       "mañana"
+      ],
+      [
+       "to talk about",
+       "hablar de"
+      ],
+      [
+       "let's go",
+       "vamos"
+      ],
+      [
+       "anyway",
+       "de todas formas"
+      ],
+      [
+       "very",
+       "muy"
+      ],
+      [
+       "also",
+       "también"
+      ],
+      [
+       "wow",
+       "exclamación de sorpresa"
+      ],
+      [
+       "just",
+       "sólo"
+      ],
+      "—",
+      [
+       "today",
+       "hoy"
+      ],
+      [
+       "yesterday",
+       "ayer"
+      ],
+      [
+       "midnight",
+       "medianoche"
+      ],
+      [
+       "noon",
+       "mediodía"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Teléfono, actividades y descripciones",
+   "groups": [
+    {
+     "title": "1. Presentarse por teléfono",
+     "items": [
+      [
+       "Barbara Rivers (1)",
+       "Soy Bárbara Rivers"
+      ],
+      [
+       "It's Jeff",
+       "Soy Jeff"
+      ]
+     ]
+    },
+    {
+     "title": "2. Informarse sobre otra persona",
+     "items": [
+      [
+       "What are you doing? (2)",
+       "¿Qué haces / hace usted?"
+      ],
+      [
+       "Where are you?",
+       "¿Dónde estás / está usted?"
+      ],
+      [
+       "Who's Van der Wildt?",
+       "¿Quién es Van der Wildt?"
+      ]
+     ]
+    },
+    {
+     "title": "3. Decir lo que uno está haciendo",
+     "items": [
+      [
+       "I'm busy",
+       "Estoy ocupado"
+      ],
+      [
+       "I'm preparing",
+       "Estoy preparando"
+      ],
+      [
+       "He's talking",
+       "(Él) está hablando"
+      ],
+      [
+       "He's in the film",
+       "(Él) está en la película"
+      ],
+      [
+       "I'm coming",
+       "Ya voy"
+      ],
+      [
+       "We're in the studio",
+       "Estamos en el estudio"
+      ]
+     ]
+    },
+    {
+     "title": "4. Describir a la gente",
+     "items": [
+      [
+       "He's a very powerful businessman",
+       "Es un hombre de negocios muy poderoso"
+      ],
+      [
+       "He's very rich",
+       "(Él) es muy rico"
+      ],
+      [
+       "He's a persuasive man",
+       "(Él) es un hombre persuasivo"
+      ],
+      [
+       "He's a happy person",
+       "(Él) es una persona feliz"
+      ],
+      [
+       "They're clever",
+       "Son listos"
+      ],
+      [
+       "He's a poor man",
+       "Es un hombre pobre"
+      ],
+      [
+       "He's a strong / weak man",
+       "Es un hombre fuerte / débil"
+      ],
+      [
+       "She's a beautiful / ugly woman",
+       "Es una mujer guapa / fea"
+      ],
+      [
+       "He's a handsome / ugly man",
+       "Es un hombre guapo / feo"
+      ],
+      [
+       "They're shy",
+       "Son tímidos"
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    "(1) Al descolgar, puede presentarse dando simplemente su nombre (sobre todo en el trabajo) o su número de teléfono (véase la lección 1.4).",
+    "(2) To make: fabricar algo concreto (to make a table, to make a dress); to do: hacer, en todos los demás casos (realizar una acción); por ejemplo: to do the shopping = hacer la compra."
+   ]
+  },
+  {
+   "id": "po-progresiva",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. La forma progresiva: \"I'm watching\"",
+   "listen": [
+    "To watch: I'm watching, you're watching, he's watching/she's watching, we're watching, you're watching, they're watching."
+   ],
+   "example": {
+    "q": "What's he watching? TV",
+    "a": "He's watching TV"
+   },
+   "instruction": "Ahora, haga frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "What are you watching? a film",
+     "a": [
+      "I'm watching a film"
+     ]
+    },
+    {
+     "q": "What are they watching? \"Thirty Minutes\"",
+     "a": [
+      "They're watching \"Thirty Minutes\""
+     ]
+    },
+    {
+     "q": "What are we watching? a tennis match",
+     "a": [
+      "We're watching a tennis match",
+      "You're watching a tennis match"
+     ]
+    },
+    {
+     "q": "What's she watching? a publicity film",
+     "a": [
+      "She's watching a publicity film"
+     ]
+    },
+    {
+     "q": "What's he watching? an interview",
+     "a": [
+      "He's watching an interview"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 35.",
+   "mode": "text"
+  },
+  {
+   "id": "po-am-i",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"Am I watching?\"",
+   "listen": [],
+   "example": {
+    "q": "I'm preparing an interview",
+    "a": "Are you preparing an interview?"
+   },
+   "instruction": "Ahora, haga preguntas como en el ejemplo:",
+   "items": [
+    {
+     "q": "I'm preparing an interview",
+     "a": [
+      "Are you preparing an interview?"
+     ]
+    },
+    {
+     "q": "Susan's talking about the new film",
+     "a": [
+      "Is Susan talking about the new film?"
+     ]
+    },
+    {
+     "q": "Profits are rising",
+     "a": [
+      "Are profits rising?"
+     ]
+    },
+    {
+     "q": "The company is doing very well",
+     "a": [
+      "Is the company doing very well?"
+     ]
+    },
+    {
+     "q": "Susan and Tom are staying in London",
+     "a": [
+      "Are Susan and Tom staying in London?"
+     ]
+    },
+    {
+     "q": "Tom's showing the publicity film",
+     "a": [
+      "Is Tom showing the publicity film?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 31.",
+   "mode": "text"
+  },
+  {
+   "id": "po-not-watching",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. \"I'm not watching\"",
+   "listen": [],
+   "example": {
+    "q": "Is Jeff watching the film?",
+    "a": "No, he isn't watching the film"
+   },
+   "instruction": "Conteste ahora negativamente:",
+   "items": [
+    {
+     "q": "Is Jeff watching the film?",
+     "a": [
+      "No, he isn't watching the film"
+     ]
+    },
+    {
+     "q": "Is Barbara staying in London?",
+     "a": [
+      "No, she isn't staying in London"
+     ]
+    },
+    {
+     "q": "Are the producers talking about profits?",
+     "a": [
+      "No, they aren't talking about profits"
+     ]
+    },
+    {
+     "q": "Is the company doing well this year?",
+     "a": [
+      "No, it isn't doing well this year"
+     ]
+    },
+    {
+     "q": "Are you working on the film?",
+     "a": [
+      "No, I'm not working on the film"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 31.",
+   "mode": "text"
+  },
+  {
+   "id": "po-van-der-wildt",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"The Van der Wildt interview\"",
+   "listen": [],
+   "example": {
+    "q": "The interview with Van der Wildt",
+    "a": "The Van der Wildt interview"
+   },
+   "instruction": "Ahora, usted:",
+   "items": [
+    {
+     "q": "The interview with Van der Wildt",
+     "a": [
+      "The Van der Wildt interview"
+     ]
+    },
+    {
+     "q": "The film on the Convention",
+     "a": [
+      "The Convention film"
+     ]
+    },
+    {
+     "q": "Trade in the world",
+     "a": [
+      "World trade"
+     ]
+    },
+    {
+     "q": "The Convention on World Trade",
+     "a": [
+      "The World Trade Convention"
+     ]
+    },
+    {
+     "q": "The film by Steven Spielberg",
+     "a": [
+      "The Steven Spielberg film"
+     ]
+    },
+    {
+     "q": "The screen on a TV",
+     "a": [
+      "The TV screen",
+      "A TV screen"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 18.",
+   "mode": "text"
+  },
+  {
+   "id": "po-alfabeto",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. El alfabeto",
+   "listen": [
+    "A, B, C, D..."
+   ],
+   "example": {
+    "q": "Spell \"Barbara\"",
+    "a": "B-A-R-B-A-R-A"
+   },
+   "instruction": "Ahora, deletree:",
+   "items": [
+    {
+     "q": "Spell \"Barbara\"",
+     "a": [
+      "B-A-R-B-A-R-A"
+     ]
+    },
+    {
+     "q": "Spell \"television\"",
+     "a": [
+      "T-E-L-E-V-I-S-I-O-N"
+     ]
+    },
+    {
+     "q": "Spell \"success\"",
+     "a": [
+      "S-U-C-C-E-S-S"
+     ]
+    },
+    {
+     "q": "Spell \"interview\"",
+     "a": [
+      "I-N-T-E-R-V-I-E-W"
+     ]
+    },
+    {
+     "q": "Spell \"World Trade\"",
+     "a": [
+      "W-O-R-L-D T-R-A-D-E"
+     ]
+    }
+   ],
+   "ref": null,
+   "mode": "letters"
+  },
+  {
+   "id": "po-posesivos",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. Los adjetivos posesivos",
+   "listen": [
+    "My, your, his/her/its, our, your, their"
+   ],
+   "example": {
+    "q": "Barbara's preparing an interview for tomorrow",
+    "a": "She's preparing her interview for tomorrow"
+   },
+   "instruction": "Transforme ahora estas frases:",
+   "items": [
+    {
+     "q": "Barbara's preparing an interview for tomorrow",
+     "a": [
+      "She's preparing her interview for tomorrow"
+     ]
+    },
+    {
+     "q": "Jack and I are preparing an interview for tomorrow",
+     "a": [
+      "We're preparing our interview for tomorrow"
+     ]
+    },
+    {
+     "q": "Henry's preparing an interview for tomorrow",
+     "a": [
+      "He's preparing his interview for tomorrow"
+     ]
+    },
+    {
+     "q": "Marilyn and Neal are preparing an interview for tomorrow",
+     "a": [
+      "They're preparing their interview for tomorrow"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 5.",
+   "mode": "text"
+  },
+  {
+   "id": "po-pronunciacion",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "7. Pronunciación",
+   "text": "Escuche la diferencia entre la [i] larga (he/eat) y la [i] corta (his/it). Repita ahora:",
+   "lines": [
+    "leave / live",
+    "heat / hit",
+    "feel / fill",
+    "it / eat",
+    "he's / his",
+    "sit / seat"
+   ]
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "\"To work or not to work...\"",
+   "paragraphs": [
+    "El libro describe Estados Unidos como un país que cultiva el trabajo: la eficacia y el pragmatismo están por encima de todo. Aunque la ropa y las costumbres se hayan relajado, la ética puritana del esfuerzo sigue viva, y el inmigrante que triunfa es el que trabaja más que los demás.",
+    "La pereza está mal vista: en la oficina se espera un «that's great!» antes que una queja. El éxito se asocia con el sudor y el dinero, y desde la universidad se aprende la frase clave «got to work» (tengo que trabajar). Para algunos el trabajo se convierte en una adicción: el «workaholism»."
+   ],
+   "expressions": [
+    "got to work",
+    "that's great!",
+    "workaholism",
+    "college",
+    "high school"
+   ]
+  },
+  {
+   "id": "dtp-cancion",
+   "type": "song",
+   "section": "De todo un poco",
+   "title": "Michael, Row the Boat Ashore",
+   "credit": "Canción tradicional (Arreglos Ph. Lombardo)",
+   "stanzas": [
+    [
+     [
+      "Michael, row the boat ashore, Hallelujah!",
+      "¡Michael, rema hasta la orilla, aleluya!"
+     ],
+     [
+      "Michael, row the boat ashore, Hallelujah!",
+      "¡Michael, rema hasta la orilla, aleluya!"
+     ]
+    ],
+    [
+     [
+      "Brother, lend a helping hand, Hallelujah!",
+      "¡Hermano, échame una mano, aleluya!"
+     ],
+     [
+      "Brother, lend a helping hand, Hallelujah!",
+      "¡Hermano, échame una mano, aleluya!"
+     ]
+    ],
+    [
+     [
+      "Sister, help to trim the sail, Hallelujah!",
+      "¡Hermana, ayúdame a arriar las velas, aleluya!"
+     ],
+     [
+      "Sister, help to trim the sail, Hallelujah!",
+      "¡Hermana, ayúdame a arriar las velas, aleluya!"
+     ]
+    ],
+    [
+     [
+      "Jordan's River is deep and wide, Hallelujah!",
+      "¡El Jordán es ancho y profundo, aleluya!"
+     ],
+     [
+      "Meet my mother on the other side, Hallelujah!",
+      "¡Mi madre me espera en la otra orilla, aleluya!"
+     ]
+    ],
+    [
+     [
+      "Jordan's River is chilly cold, Hallelujah!",
+      "¡El Jordán está helado, aleluya!"
+     ],
+     [
+      "Kills the body but not the soul, Hallelujah!",
+      "¡Mata el cuerpo, no el alma, aleluya!"
+     ]
+    ],
+    [
+     [
+      "Michael, row the boat ashore, Hallelujah!",
+      "¡Michael, rema hasta la orilla, aleluya!"
+     ],
+     [
+      "Michael, row the boat ashore, Hallelujah!",
+      "¡Michael, rema hasta la orilla, aleluya!"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "dtp-personajes",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Una los personajes con las palabras",
+   "instruction": "Una los personajes con las palabras que mejor los definen:",
+   "graded": true,
+   "images": [
+    {
+     "src": "assets/app/img/u1/u1d2-personajes.jpg",
+     "alt": "Seis personajes numerados del 1 al 6"
+    }
+   ],
+   "left": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "options": [
+    "A. rich",
+    "B. powerful",
+    "C. happy",
+    "D. clever",
+    "E. shy",
+    "F. persuasive"
+   ],
+   "answers": [
+    "E. shy",
+    "C. happy",
+    "F. persuasive",
+    "D. clever",
+    "B. powerful",
+    "A. rich"
+   ]
+  }
+ ]
+}

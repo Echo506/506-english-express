@@ -1,0 +1,736 @@
+{
+ "id": "u1d5",
+ "unit": 1,
+ "delivery": 5,
+ "book": "Libro 1 · 1.5 · págs. 40–47",
+ "title": "Una entrevista",
+ "summary": "Pedir explicaciones, la fecha, decir que no se entiende, pedir algo y expresar deseos; posesivos.",
+ "icon": "🎙️",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "Una entrevista",
+   "intro": "Bárbara está entrevistando al señor Van der Wildt en el World Trade Center.",
+   "audio": "assets/audio/unit-1/an-interview.mp3",
+   "lines": [
+    [
+     "Barbara",
+     "Mr. Van der Wildt, what are your group's connections with the Mafia?"
+    ],
+    [
+     "Mr. Van der Wildt",
+     "I don't know what you mean... My group, E.G.I., has no connections with the Mafia. That's a lie."
+    ],
+    [
+     "Barbara",
+     "Are you sure about that? How do you explain your meeting with Mafia boss Pete Maresca on Monday, April 4, 1988, in Jamaica?"
+    ],
+    [
+     "Mr. Van der Wildt",
+     "What are you talking about? I don't know that man."
+    ],
+    [
+     "Barbara",
+     "Unfortunately, Mr. Van der Wildt, we have a video film of your meeting with Mafia boss Pete Maresca at the Grand Hotel in Kingston, Jamaica. Please watch this, Mr. Van der Wildt. Here, Mr. Maresca is arriving at the hotel in his red limousine. Here you are arriving at the hotel in your black Mercedes. It is your car, isn't it?"
+    ],
+    [
+     "Mr. Van der Wildt",
+     "Yeah, it's mine."
+    ],
+    [
+     "Barbara",
+     "Here, you are talking to Mr. Maresca in the hotel lobby, and there you are getting into his limousine. Can you explain this?"
+    ],
+    [
+     "Mr. Van der Wildt",
+     "I want to talk to my lawyer."
+    ],
+    [
+     "Barbara",
+     "And I'd like to thank you, Mr. Van der Wildt, for a very interesting interview. This is Barbara Rivers reporting for \"Thirty Minutes\"."
+    ]
+   ],
+   "gist": "Barbara pregunta a Van der Wildt por sus relaciones con la Mafia. Él lo niega, pero ella le muestra un vídeo de su reunión con el jefe mafioso Pete Maresca en Jamaica. Van der Wildt solo responde que quiere hablar con su abogado."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 1.5",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "connections",
+       "relaciones"
+      ],
+      [
+       "lie",
+       "mentira"
+      ],
+      [
+       "meeting",
+       "reunión, mitin"
+      ],
+      [
+       "boss",
+       "jefe"
+      ],
+      [
+       "limousine",
+       "limusina"
+      ],
+      [
+       "lobby",
+       "hall, vestíbulo"
+      ],
+      [
+       "lawyer",
+       "abogado"
+      ],
+      "—",
+      [
+       "Monday (1)",
+       "lunes"
+      ],
+      [
+       "Tuesday",
+       "martes"
+      ],
+      [
+       "Wednesday",
+       "miércoles"
+      ],
+      [
+       "Thursday",
+       "jueves"
+      ],
+      [
+       "Friday",
+       "viernes"
+      ],
+      [
+       "Saturday",
+       "sábado"
+      ],
+      [
+       "Sunday",
+       "domingo"
+      ],
+      [
+       "January",
+       "enero"
+      ],
+      [
+       "February",
+       "febrero"
+      ],
+      [
+       "March",
+       "marzo"
+      ],
+      [
+       "April",
+       "abril"
+      ],
+      [
+       "May",
+       "mayo"
+      ],
+      [
+       "June",
+       "junio"
+      ],
+      [
+       "July",
+       "julio"
+      ],
+      [
+       "August",
+       "agosto"
+      ],
+      [
+       "September",
+       "septiembre"
+      ],
+      [
+       "October",
+       "octubre"
+      ],
+      [
+       "November",
+       "noviembre"
+      ],
+      [
+       "December",
+       "diciembre"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "red",
+       "rojo/a"
+      ],
+      [
+       "black",
+       "negro/a"
+      ],
+      [
+       "interesting",
+       "interesante"
+      ],
+      "—",
+      [
+       "blue",
+       "azul"
+      ],
+      [
+       "green",
+       "verde"
+      ],
+      [
+       "yellow",
+       "amarillo"
+      ],
+      [
+       "white",
+       "blanco"
+      ],
+      [
+       "gray",
+       "gris"
+      ],
+      [
+       "brown",
+       "marrón, castaño"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to know",
+       "saber"
+      ],
+      [
+       "to mean",
+       "significar"
+      ],
+      [
+       "to explain",
+       "explicar"
+      ],
+      [
+       "to get into",
+       "penetrar"
+      ],
+      [
+       "to want",
+       "desear"
+      ],
+      [
+       "to report",
+       "hacer un reportaje"
+      ],
+      "—",
+      [
+       "to understand",
+       "comprender"
+      ],
+      [
+       "to discover",
+       "descubrir"
+      ],
+      [
+       "to count",
+       "contar"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "unfortunately",
+       "desgraciadamente"
+      ],
+      [
+       "here",
+       "aquí"
+      ],
+      [
+       "there",
+       "allí"
+      ],
+      [
+       "Mr.",
+       "Señor"
+      ],
+      "—",
+      [
+       "fortunately",
+       "por suerte"
+      ],
+      [
+       "Mrs.",
+       "Señora"
+      ],
+      [
+       "Miss",
+       "Señorita"
+      ],
+      [
+       "Ms. (2)",
+       "Señora o Señorita"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Explicaciones, fechas y deseos",
+   "groups": [
+    {
+     "title": "1. Pedir información o explicaciones detalladas",
+     "items": [
+      [
+       "What is... / What are...?",
+       "¿Qué es...? / ¿Qué son...?"
+      ],
+      [
+       "What are you talking about?",
+       "¿De qué está hablando?"
+      ],
+      [
+       "How do you explain...?",
+       "¿Cómo explica usted?"
+      ]
+     ]
+    },
+    {
+     "title": "2. Expresar la fecha",
+     "items": [
+      [
+       "On Monday, April 4, 1989 (say \"the fourth\")",
+       "El lunes 4 de Abril de 1989"
+      ],
+      [
+       "Next Monday",
+       "El próximo lunes"
+      ],
+      [
+       "Last week",
+       "La semana pasada"
+      ],
+      [
+       "In a month",
+       "Dentro de un mes"
+      ],
+      [
+       "In a week",
+       "Dentro de una semana / En ocho días"
+      ],
+      [
+       "In two weeks",
+       "Dentro de dos semanas"
+      ]
+     ]
+    },
+    {
+     "title": "3. Decir que no lo entiende",
+     "items": [
+      [
+       "I don't understand",
+       "No entiendo"
+      ],
+      [
+       "I don't know what you mean",
+       "No sé lo que quiere decir"
+      ],
+      [
+       "Can you repeat that, please?",
+       "¿Puede repetir esto, por favor?"
+      ]
+     ]
+    },
+    {
+     "title": "4. Pedir a alguien que haga algo",
+     "items": [
+      [
+       "Please watch this",
+       "Mire esto, por favor"
+      ],
+      [
+       "Please come here",
+       "Venga aquí, por favor"
+      ],
+      [
+       "Can you help me, please?",
+       "¿Puede ayudarme, por favor?"
+      ]
+     ]
+    },
+    {
+     "title": "5. Expresar deseos",
+     "items": [
+      [
+       "I'd like to talk to my lawyer",
+       "Quisiera hablar con mi abogado"
+      ],
+      [
+       "I want to talk to you",
+       "Quiero hablar con usted"
+      ],
+      [
+       "He wishes to see you in private",
+       "Él desea verle en privado"
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    "(1) Los días y los meses llevan mayúscula en inglés «Tuesday, July, etc.» En la correspondencia para los Estados Unidos (y no para G.B.), se escribe la fecha May 16, 1989: 5.16.89 (el orden siendo: mes-día-año).",
+    "(2) Ms. (Señora o Señorita) es muy corriente, sobre todo por escrito y en la vida profesional (introducido por las feministas en los años 60, para no precisar el estado civil)."
+   ]
+  },
+  {
+   "id": "po-marys-car",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"Mary's car\"",
+   "listen": [],
+   "example": {
+    "q": "Mary. This is her car",
+    "a": "This is Mary's car"
+   },
+   "instruction": "Transforme ahora las frases, utilizando la forma posesiva:",
+   "items": [
+    {
+     "q": "Mary. This is her car",
+     "a": [
+      "This is Mary's car"
+     ]
+    },
+    {
+     "q": "Mr. Smith. This is his limousine",
+     "a": [
+      "This is Mr. Smith's limousine"
+     ]
+    },
+    {
+     "q": "The company. These are its profits",
+     "a": [
+      "These are the company's profits"
+     ]
+    },
+    {
+     "q": "Jane. These are her books",
+     "a": [
+      "These are Jane's books"
+     ]
+    },
+    {
+     "q": "Barbara Rivers. These are her interviews",
+     "a": [
+      "These are Barbara Rivers' interviews",
+      "These are Barbara Rivers's interviews"
+     ]
+    },
+    {
+     "q": "Mr. and Mrs. Porter. These are their children",
+     "a": [
+      "These are Mr. and Mrs. Porter's children"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 18.",
+   "mode": "text"
+  },
+  {
+   "id": "po-thinking",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"I'm thinking\"",
+   "listen": [],
+   "example": {
+    "q": "I often think about Mary. Now",
+    "a": "I'm thinking about Mary now"
+   },
+   "instruction": "Transforme ahora las frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "I often think about Mary. Now",
+     "a": [
+      "I'm thinking about Mary now"
+     ]
+    },
+    {
+     "q": "He always talks about his invention. Now",
+     "a": [
+      "He's talking about his invention now"
+     ]
+    },
+    {
+     "q": "We often have meetings with the engineers. Now",
+     "a": [
+      "We're having a meeting with the engineers now",
+      "We're having meetings with the engineers now"
+     ]
+    },
+    {
+     "q": "Profits always fall in April. Now",
+     "a": [
+      "Profits are falling now"
+     ]
+    },
+    {
+     "q": "You often talk to Barbara. Now",
+     "a": [
+      "You're talking to Barbara now"
+     ]
+    },
+    {
+     "q": "She always introduces her friends. Now",
+     "a": [
+      "She's introducing her friends now"
+     ]
+    },
+    {
+     "q": "The company often does well in January. Now",
+     "a": [
+      "The company is doing well now"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 35.",
+   "mode": "text"
+  },
+  {
+   "id": "po-contestar-1",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. Contestar a las preguntas",
+   "listen": [],
+   "example": {
+    "q": "Does Phil always talk about films?",
+    "a": "No, he doesn't, but he's talking about a film now"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Does Phil always talk about films?",
+     "a": [
+      "No, he doesn't, but he's talking about a film now"
+     ]
+    },
+    {
+     "q": "Do you always explain your new inventions?",
+     "a": [
+      "No, I don't, but I'm explaining a new invention now",
+      "No, I don't, but I'm explaining my new invention now"
+     ]
+    },
+    {
+     "q": "Do we always have long meetings?",
+     "a": [
+      "No, we don't, but we're having a long meeting now",
+      "No, you don't, but you're having a long meeting now"
+     ]
+    },
+    {
+     "q": "Does Diane always take taxis?",
+     "a": [
+      "No, she doesn't, but she's taking a taxi now"
+     ]
+    },
+    {
+     "q": "Does Sam always prepare his interviews?",
+     "a": [
+      "No, he doesn't, but he's preparing his interview now",
+      "No, he doesn't, but he's preparing an interview now"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 33-35.",
+   "mode": "text"
+  },
+  {
+   "id": "po-contestar-2",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. Contestar a las preguntas",
+   "listen": [],
+   "example": {
+    "q": "Is Ms. Rivers taking a taxi?",
+    "a": "No, she isn't, but she often takes taxis"
+   },
+   "instruction": "Conteste ahora las preguntas:",
+   "items": [
+    {
+     "q": "Is Ms. Rivers taking a taxi?",
+     "a": [
+      "No, she isn't, but she often takes taxis"
+     ]
+    },
+    {
+     "q": "Are you preparing an interview?",
+     "a": [
+      "No, I'm not, but I often prepare interviews"
+     ]
+    },
+    {
+     "q": "Is Mr. Marshall talking about profits?",
+     "a": [
+      "No, he isn't, but he often talks about profits"
+     ]
+    },
+    {
+     "q": "Am I talking about my invention now?",
+     "a": [
+      "No, you aren't, but you often talk about your invention",
+      "No, you aren't, but you often talk about your inventions"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 15.",
+   "mode": "text"
+  },
+  {
+   "id": "po-mine",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"Mine and yours\"",
+   "listen": [
+    "It's mine, it's yours, it's his/it's hers/it's its, it's ours, it's yours, it's theirs"
+   ],
+   "example": {
+    "q": "This is our book",
+    "a": "This book is ours"
+   },
+   "instruction": "Conteste ahora como en el ejemplo:",
+   "items": [
+    {
+     "q": "This is our book",
+     "a": [
+      "This book is ours"
+     ]
+    },
+    {
+     "q": "This is my invention",
+     "a": [
+      "This invention is mine"
+     ]
+    },
+    {
+     "q": "This is Mr. and Ms. Smith's car",
+     "a": [
+      "This car is theirs"
+     ]
+    },
+    {
+     "q": "This is Bob's house",
+     "a": [
+      "This house is his"
+     ]
+    },
+    {
+     "q": "This is Jenny's dress",
+     "a": [
+      "This dress is hers"
+     ]
+    },
+    {
+     "q": "This is your interview",
+     "a": [
+      "This interview is yours"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 8.",
+   "mode": "text"
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Televisión, prensa",
+   "paragraphs": [
+    "Para el americano medio la televisión llena el silencio: los programas empiezan al amanecer y terminan de madrugada con el himno nacional, y todo se interrumpe constantemente con anuncios. Solo las cadenas públicas son «commercial free». El hombre sigue los deportes de cada temporada (fútbol americano, baloncesto, béisbol) y la mujer, según el libro, las «soap operas», series patrocinadas por fabricantes de jabón.",
+    "Los políticos aprendieron a usar la pantalla: a Ronald Reagan le favorecía y a Richard Nixon le perjudicó en el debate de 1960 frente a John Kennedy. La prensa tiene un gran peso en la vida pública, como mostró el caso Watergate, aunque fuera de grandes diarios como The New York Times o The Wall Street Journal predominan las noticias locales, los deportes y las finanzas."
+   ],
+   "expressions": [
+    "commercial free",
+    "soap operas",
+    "land of the free",
+    "mainstream"
+   ]
+  },
+  {
+   "id": "dtp-anuncios",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Los anuncios",
+   "instruction": "Escuche los anuncios de su casete y haga corresponder el programa o la invitación apropiados a las fechas.",
+   "listening": true,
+   "graded": false,
+   "images": [
+    {
+     "src": "assets/app/img/u1/u1d5-anuncios.jpg",
+     "alt": "Cinco invitaciones numeradas del 1 al 5"
+    }
+   ],
+   "left": [
+    "A. September 26th",
+    "B. May 9th",
+    "C. September 25th to January 17th",
+    "D. October 19th",
+    "E. August 22nd to September 11th"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "maneras",
+   "type": "idioms",
+   "section": "Maneras de hablar",
+   "title": "Maneras de hablar",
+   "items": [
+    [
+     "To let off steam",
+     "(dejar salir el vapor)",
+     "Salirse de sus casillas"
+    ],
+    [
+     "To drive someone up the wall",
+     "(hacer que alguien se suba a la pared)",
+     "Hacer que alguien se suba por las paredes. Exasperarlo"
+    ],
+    [
+     "To get the axe",
+     "(coger el hacha)",
+     "Hacer que le echen, que le despidan"
+    ],
+    [
+     "To scratch someone's back",
+     "(rascar la espalda de alguien)",
+     "Devolver la pelota"
+    ]
+   ]
+  }
+ ]
+}

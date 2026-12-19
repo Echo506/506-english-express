@@ -1,0 +1,893 @@
+{
+ "id": "u1d4",
+ "unit": 1,
+ "delivery": 4,
+ "book": "Libro 1 · 1.4 · págs. 32–39",
+ "title": "En el World Trade Center",
+ "summary": "Contestar al teléfono, pedir noticias, tranquilizar, disculparse y expresar enfado.",
+ "icon": "🏙️",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "En el World Trade Center",
+   "intro": "Bárbara y su equipo están en el World Trade Center donde esperan la llegada del señor Van der Wildt. Desgraciadamente, Tom no ha llegado todavía y Bárbara se está poniendo nerviosa... Suena el teléfono. Phil, el ingeniero de sonido, contesta.",
+   "audio": "assets/audio/unit-1/world-trade-center.mp3",
+   "lines": [
+    [
+     "Phil",
+     "Hello?..."
+    ],
+    [
+     "Jeff",
+     "Is Barbara there?"
+    ],
+    [
+     "Phil",
+     "Hey, Barbara, it's for you. It's Jeff."
+    ],
+    [
+     "Barbara",
+     "Hi, Jeff."
+    ],
+    [
+     "Jeff",
+     "How's it going?"
+    ],
+    [
+     "Barbara",
+     "Fine, fine. We're almost ready. We're just waiting for Van der Wildt."
+    ],
+    [
+     "Jeff",
+     "Don't worry. He always arrives late for interviews."
+    ],
+    [
+     "Barbara",
+     "That's O.K., because we're also waiting for the new cameraman. Where the hell is he?"
+    ],
+    [
+     "Tom",
+     "Hi, Barbara. The new cameraman is here, right on time. And my name's Tom."
+    ],
+    [
+     "Barbara",
+     "Oh, er... Hi, Tom."
+    ],
+    [
+     "Tom",
+     "I'm ready when you are, Barbara."
+    ],
+    [
+     "Barbara",
+     "Excuse me—I'm just letting off steam."
+    ],
+    [
+     "Phil",
+     "Hey, come on! Here's Van der Wildt. He's walking in the door!"
+    ],
+    [
+     "Tom",
+     "Hurry up, Barbara! We're all waiting for you."
+    ],
+    [
+     "Barbara",
+     "Oh!"
+    ]
+   ],
+   "gist": "Mientras esperan a Van der Wildt, Jeff llama por teléfono a Barbara. Ella se queja de que el nuevo camarógrafo no ha llegado, justo cuando Tom aparece a tiempo. Barbara se disculpa: solo se estaba desahogando. Entonces entra Van der Wildt."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 1.4",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "telephone",
+       "teléfono"
+      ],
+      [
+       "hell",
+       "infierno (aquí, exclamación)"
+      ],
+      [
+       "steam",
+       "vapor"
+      ],
+      [
+       "door",
+       "puerta"
+      ],
+      "—",
+      [
+       "telephone/phone booth",
+       "cabina de teléfono"
+      ],
+      [
+       "receiver",
+       "aparato"
+      ],
+      [
+       "operator",
+       "operadora"
+      ],
+      [
+       "caller",
+       "usuario"
+      ],
+      [
+       "dial tone",
+       "tonalidad"
+      ],
+      [
+       "coin",
+       "moneda"
+      ],
+      [
+       "call",
+       "llamada"
+      ],
+      [
+       "collect call (U.S.)",
+       "llamada a cobro revertido"
+      ],
+      [
+       "transferred charge call",
+       "llamada a cobro revertido"
+      ],
+      [
+       "long distance call",
+       "llamada a larga distancia, interurbana"
+      ],
+      [
+       "local call",
+       "llamada urbana"
+      ],
+      [
+       "information",
+       "información"
+      ],
+      [
+       "pencil",
+       "lápiz"
+      ],
+      [
+       "pen",
+       "pluma (estilográfica)"
+      ],
+      [
+       "paper",
+       "papel"
+      ],
+      [
+       "note-pad",
+       "block de notas"
+      ],
+      [
+       "heaven",
+       "paraíso"
+      ],
+      [
+       "God",
+       "Dios"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "ready",
+       "listo/a, preparado/a"
+      ],
+      [
+       "this (these)",
+       "este/a, (estos/as)"
+      ],
+      [
+       "that (those)",
+       "ese/a, (esos/as)"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to wait for",
+       "esperar"
+      ],
+      [
+       "to worry",
+       "preocuparse"
+      ],
+      [
+       "to walk in",
+       "entrar"
+      ],
+      [
+       "to hurry",
+       "darse prisa"
+      ],
+      "—",
+      [
+       "to look for",
+       "buscar"
+      ],
+      [
+       "to go out",
+       "salir"
+      ],
+      [
+       "to come in",
+       "entrar"
+      ],
+      [
+       "to get on",
+       "entrar, subirse"
+      ],
+      [
+       "to get off",
+       "salir, apearse"
+      ],
+      [
+       "to arrive",
+       "llegar"
+      ],
+      [
+       "to call",
+       "llamar"
+      ],
+      [
+       "to write",
+       "escribir"
+      ],
+      [
+       "to read",
+       "leer"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "hello?",
+       "¿Diga?"
+      ],
+      [
+       "don't worry",
+       "no se preocupe / no te preocupes"
+      ],
+      [
+       "where the hell...?",
+       "¿Dónde diablos...?"
+      ],
+      [
+       "ready when you are",
+       "estoy listo/a cuando quieras"
+      ],
+      [
+       "I'm just letting off steam",
+       "me estoy desahogando"
+      ],
+      [
+       "hurry up",
+       "date prisa/dese prisa"
+      ],
+      [
+       "almost",
+       "casi"
+      ],
+      [
+       "to be ready",
+       "estar listo"
+      ],
+      [
+       "to be late",
+       "llegar tarde"
+      ],
+      [
+       "to be on time",
+       "llegar a tiempo"
+      ],
+      [
+       "how?",
+       "¿cómo?"
+      ],
+      [
+       "where?",
+       "¿dónde?"
+      ],
+      "—",
+      [
+       "to be early",
+       "llegar pronto"
+      ],
+      [
+       "who?",
+       "¿quién?"
+      ],
+      [
+       "what?",
+       "¿qué?"
+      ],
+      [
+       "when?",
+       "¿cuándo?"
+      ],
+      [
+       "why?",
+       "¿por qué?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Al teléfono y en situaciones tensas",
+   "groups": [
+    {
+     "title": "1. Contestar al teléfono",
+     "items": [
+      [
+       "Hello, Jeff speaking / Hello, this is Jeff",
+       "Soy Jeff. ¿Diga?"
+      ],
+      [
+       "Hello, 650 8332",
+       "Aquí el 650 83 32. ¿Diga?"
+      ]
+     ]
+    },
+    {
+     "title": "2. Pedir noticias",
+     "items": [
+      [
+       "How's it going?",
+       "¿Cómo va todo?"
+      ],
+      [
+       "How are you doing?",
+       "¿Cómo te / le va?"
+      ],
+      [
+       "What's happening?",
+       "¿Qué pasa? ¿Qué ocurre?"
+      ],
+      [
+       "Where is he?",
+       "¿Dónde está (él)?"
+      ]
+     ]
+    },
+    {
+     "title": "3. Tranquilizar",
+     "items": [
+      [
+       "Don't worry",
+       "No se preocupe"
+      ],
+      [
+       "Everything's fine",
+       "Todo va bien"
+      ],
+      [
+       "That's O.K. / that's all right",
+       "Todo bien"
+      ]
+     ]
+    },
+    {
+     "title": "4. Pedir disculpas",
+     "items": [
+      [
+       "Excuse me",
+       "Perdone / Perdona"
+      ],
+      [
+       "Pardon me",
+       "Perdón / perdone"
+      ],
+      [
+       "I'm sorry",
+       "Lo siento"
+      ],
+      [
+       "Sorry (G.B.)",
+       "Lo siento"
+      ]
+     ]
+    },
+    {
+     "title": "5. Expresar el enfado, el descontento",
+     "items": [
+      [
+       "Where the hell is he? *",
+       "¿Dónde diablos se ha metido?"
+      ],
+      [
+       "He makes me mad",
+       "Me vuelve loco/a"
+      ],
+      [
+       "I'm furious",
+       "Estoy furioso/a"
+      ],
+      [
+       "I'm very angry",
+       "Estoy muy enfadado/a"
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    "* Ojo con los insultos en los Estados Unidos. Algunas personas dicen frecuentemente \"hell\", \"God\", \"damn it\", etc., pero otras se escandalizan con estas expresiones y consideran \"God\" (Dios mío) como una blasfemia."
+   ]
+  },
+  {
+   "id": "po-yes",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. Respuestas abreviadas con \"yes\"",
+   "listen": [],
+   "example": {
+    "q": "Does he drive to work?",
+    "a": "Yes, he does"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Does he drive to work?",
+     "a": [
+      "Yes, he does"
+     ]
+    },
+    {
+     "q": "Is he driving his car now?",
+     "a": [
+      "Yes, he is"
+     ]
+    },
+    {
+     "q": "Are you listening to me?",
+     "a": [
+      "Yes, I am"
+     ]
+    },
+    {
+     "q": "Does he work for \"Thirty Minutes\"?",
+     "a": [
+      "Yes, he does"
+     ]
+    },
+    {
+     "q": "Are New Yorkers friendly?",
+     "a": [
+      "Yes, they are"
+     ]
+    },
+    {
+     "q": "Is there a lot of traffic in the city?",
+     "a": [
+      "Yes, there is"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 31-33.",
+   "mode": "text"
+  },
+  {
+   "id": "po-no",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. Respuestas abreviadas con \"no\"",
+   "listen": [],
+   "example": {
+    "q": "Are you coming?",
+    "a": "No, I'm not"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "Are you coming?",
+     "a": [
+      "No, I'm not"
+     ]
+    },
+    {
+     "q": "Does he like Los Angeles?",
+     "a": [
+      "No, he doesn't"
+     ]
+    },
+    {
+     "q": "Does she want to come with us?",
+     "a": [
+      "No, she doesn't"
+     ]
+    },
+    {
+     "q": "Are you waiting for Mr. Smith?",
+     "a": [
+      "No, I'm not"
+     ]
+    },
+    {
+     "q": "Do Londoners work a lot?",
+     "a": [
+      "No, they don't"
+     ]
+    },
+    {
+     "q": "Does he live in Hawaii?",
+     "a": [
+      "No, he doesn't"
+     ]
+    },
+    {
+     "q": "Are they very late?",
+     "a": [
+      "No, they aren't"
+     ]
+    },
+    {
+     "q": "Do we watch a lot of television?",
+     "a": [
+      "No, we don't",
+      "No, you don't"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 31-33.",
+   "mode": "text"
+  },
+  {
+   "id": "po-interrogativos",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. Pronombres interrogativos",
+   "listen": [
+    "Who? what? when? where? how? why?"
+   ],
+   "example": {
+    "q": "He's staying at the London Hilton",
+    "a": "Where is he staying?"
+   },
+   "instruction": "Debe ahora encontrar el pronombre interrogativo que corresponda:",
+   "items": [
+    {
+     "q": "He's staying at the London Hilton",
+     "a": [
+      "Where is he staying?"
+     ]
+    },
+    {
+     "q": "They start work at 9:15",
+     "a": [
+      "When do they start work?"
+     ]
+    },
+    {
+     "q": "He goes to work by car",
+     "a": [
+      "How does he go to work?"
+     ]
+    },
+    {
+     "q": "Paul is working really hard because he's very ambitious",
+     "a": [
+      "Why is Paul working really hard?",
+      "Why is Paul working so hard?"
+     ]
+    },
+    {
+     "q": "A man's waiting for her",
+     "a": [
+      "Who's waiting for her?"
+     ]
+    },
+    {
+     "q": "He usually drinks whiskey and Coca-Cola",
+     "a": [
+      "What does he usually drink?"
+     ]
+    },
+    {
+     "q": "I'm on the corner of East 22nd and 5th Avenue",
+     "a": [
+      "Where are you?",
+      "Where am I?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 28.",
+   "mode": "text"
+  },
+  {
+   "id": "po-this-these",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"This, that, these, those\"",
+   "listen": [],
+   "example": {
+    "q": "This office is awful",
+    "a": "These offices are awful"
+   },
+   "instruction": "Debe colocar \"these\" o \"those\" en las frases siguientes:",
+   "items": [
+    {
+     "q": "This office is awful",
+     "a": [
+      "These offices are awful"
+     ]
+    },
+    {
+     "q": "That man is late",
+     "a": [
+      "Those men are late"
+     ]
+    },
+    {
+     "q": "That girl is beautiful",
+     "a": [
+      "Those girls are beautiful"
+     ]
+    },
+    {
+     "q": "This woman is very busy",
+     "a": [
+      "These women are very busy"
+     ]
+    },
+    {
+     "q": "This car is very old",
+     "a": [
+      "These cars are very old"
+     ]
+    },
+    {
+     "q": "That man is really friendly",
+     "a": [
+      "Those men are really friendly"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 8.",
+   "mode": "text"
+  },
+  {
+   "id": "po-when",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"When\" + presente",
+   "listen": [],
+   "example": {
+    "q": "He always calls Jane. He goes to Paris",
+    "a": "He always calls Jane when he goes to Paris"
+   },
+   "instruction": "Ahora, usted:",
+   "items": [
+    {
+     "q": "He always calls Jane. He goes to Paris",
+     "a": [
+      "He always calls Jane when he goes to Paris"
+     ]
+    },
+    {
+     "q": "I always take a taxi. I'm in New York",
+     "a": [
+      "I always take a taxi when I'm in New York"
+     ]
+    },
+    {
+     "q": "You never stay at a hotel. You go to Mexico City",
+     "a": [
+      "You never stay at a hotel when you go to Mexico City"
+     ]
+    },
+    {
+     "q": "I often watch a film. I fly from London to New York",
+     "a": [
+      "I often watch a film when I fly from London to New York"
+     ]
+    },
+    {
+     "q": "She makes a lot of phone calls. She goes to Sydney",
+     "a": [
+      "She makes a lot of phone calls when she goes to Sydney"
+     ]
+    },
+    {
+     "q": "They never write to me. They go away",
+     "a": [
+      "They never write to me when they go away"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 34.",
+   "mode": "text"
+  },
+  {
+   "id": "po-pronunciacion",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "6. Pronunciación",
+   "text": "Thirty. Escuche el sonido \"th\". Ponga la lengua entre los dientes y sople: \"thirty\". Repita:",
+   "lines": [
+    "Thirty",
+    "theater",
+    "thousand",
+    "thirty thousand",
+    "three thousand",
+    "thanks"
+   ]
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Cuestión de tiempo",
+   "paragraphs": [
+    "Al «got to work» americano se le suma el «got to run»: en Estados Unidos casi nadie se detiene. «Time is money»: la lentitud no se paga, y quien la sufre corre el riesgo de ser reemplazado por alguien más rápido y más competitivo. En esa «rat race» (carrera de ratas) la puntualidad es sagrada: «Don't be late».",
+    "De ahí un pueblo apresurado e impaciente, sobre todo en Nueva York, donde hacer cola parece un castigo. En un restaurante normal, apenas termina el postre, el camarero ya trae la cuenta; los «fast-food» ofrecen el «drive-in» para pedir sin bajarse del coche. El libro se pregunta si las máquinas, que cada vez reemplazan más el contacto humano, alivian de verdad esa prisa."
+   ],
+   "expressions": [
+    "got to run",
+    "Time is money",
+    "rat race",
+    "Don't be late",
+    "drive-in",
+    "fries",
+    "diet cola"
+   ]
+  },
+  {
+   "id": "dtp-cancion",
+   "type": "song",
+   "section": "De todo un poco",
+   "title": "He's Got the Whole World in His Hands",
+   "credit": "Canción tradicional (Arreglos Ph. Lombardo)",
+   "stanzas": [
+    [
+     [
+      "He's got the whole world in His hands",
+      "Tiene el mundo entero entre Sus manos"
+     ],
+     [
+      "He's got the whole world in His hands",
+      "Tiene el mundo entero entre Sus manos"
+     ],
+     [
+      "He's got the whole world in His hands",
+      "Tiene el mundo entero entre Sus manos"
+     ],
+     [
+      "He's got the whole world in His hands",
+      "Tiene el mundo entero entre Sus manos"
+     ]
+    ],
+    [
+     [
+      "He's got the wind and the rain in His hands",
+      "Tiene el viento y la lluvia entre Sus manos"
+     ],
+     [
+      "He's got the wind and the rain in His hands",
+      "Tiene el viento y la lluvia entre Sus manos"
+     ],
+     [
+      "He's got the wind and the rain in His hands",
+      "Tiene el viento y la lluvia entre Sus manos"
+     ],
+     [
+      "He's got the whole world in His hands",
+      "Tiene el mundo entero entre Sus manos"
+     ]
+    ],
+    [
+     [
+      "He's got the tiny little baby in His hands",
+      "Lleva al niño pequeñito entre Sus manos"
+     ],
+     [
+      "He's got the tiny little baby in His hands",
+      "Lleva al niño pequeñito entre Sus manos"
+     ],
+     [
+      "He's got the tiny little baby in His hands",
+      "Lleva al niño pequeñito entre Sus manos"
+     ],
+     [
+      "He's got the whole world in His hands",
+      "Tiene el mundo entero entre Sus manos"
+     ]
+    ],
+    [
+     [
+      "He's got you and me in His hands",
+      "Nos tiene a usted y a mí entre Sus manos"
+     ],
+     [
+      "He's got you and me in His hands",
+      "Nos tiene a usted y a mí entre Sus manos"
+     ],
+     [
+      "He's got you and me in His hands",
+      "Nos tiene a usted y a mí entre Sus manos"
+     ],
+     [
+      "He's got the whole world in His hands",
+      "Tiene el mundo entero entre Sus manos."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "dtp-americano",
+   "type": "quiz",
+   "section": "De todo un poco",
+   "title": "El americano medio",
+   "instruction": "¿Cuáles son las costumbres del americano medio? Elija una respuesta y luego averigüe si tiene o no razón. Dése 10 puntos para cada respuesta correcta. Si tiene más de 30 puntos, conoce usted bien la América profunda. Si tiene menos de 30 puntos, un viajecito a los U.S.A. lo arreglaría todo.",
+   "graded": false,
+   "questions": [
+    {
+     "q": "In one year the average American eats...",
+     "options": [
+      "3 kilos 500 grams of sugar",
+      "2 kilos of sugar",
+      "5 kilos of sugar"
+     ]
+    },
+    {
+     "q": "The average American man is...",
+     "options": [
+      "1.73 m tall and weighs 78 kilos",
+      "1.83 m tall and weighs 85 kilos",
+      "1.93 m tall and weighs 90 kilos"
+     ]
+    },
+    {
+     "q": "The average American woman is...",
+     "options": [
+      "1.72 m tall and weighs 65 kilos",
+      "1.66 m tall and weighs 60 kilos",
+      "1.60 m tall and weighs 65 kilos"
+     ]
+    },
+    {
+     "q": "How many American marriages end in divorce?",
+     "options": [
+      "six out of ten",
+      "four out of ten",
+      "two out of ten"
+     ]
+    },
+    {
+     "q": "What percentage of Americans go to museums?",
+     "options": [
+      "36 %",
+      "48 %",
+      "16 %"
+     ]
+    },
+    {
+     "q": "The average American watches...",
+     "options": [
+      "13 hours, 19 minutes of television a week",
+      "27 hours, 19 minutes of television a week",
+      "37 hours, 12 minutes of television a week"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+"""Genera las páginas HTML de la plataforma (todas comparten main.js y app.css).
+
+Uso: python3 tools/build_pages.py
+"""
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+TEMPLATE = """<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050914">
+  <title>{title} | 506 English Express</title>
+  <meta name="description" content="{description}">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚡%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Rajdhani:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="{root}assets/app/css/app.css">
+  <script type="module" src="{root}assets/app/js/main.js"></script>
+</head>
+<body data-page="{page}" data-root="{root}"{extra}>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <main id="main" class="container" tabindex="-1">
+    <div class="loading"><span class="spinner"></span>Cargando…</div>
+  </main>
+  <noscript><p class="noscript">506 English Express necesita JavaScript para funcionar.</p></noscript>
+</body>
+</html>
+"""
+
+
+def page(path, title, description, page_type, extra=""):
+    root = "./" if "/" not in path else "../"
+    html = TEMPLATE.format(title=title, description=description, page=page_type, root=root, extra=extra)
+    (ROOT / path).write_text(html, encoding="utf-8")
+    print("✓", path)
+
+
+page("index.html", "Inicio", "Curso de inglés basado en los libros Inglés Express: diálogos, vocabulario, práctica oral, cultura, XP y avatares.", "home")
+page("pages/units.html", "Curso", "Las cuatro unidades y sus entregas en el orden de los libros.", "course")
+page("pages/progress.html", "Mi progreso", "Tu nivel, tu XP y tus avatares.", "progress")
+page("pages/unit-1.html", "Unidad 1 · Contactos y comunicación", "Unidad 1: saludos, presentaciones, trabajo, direcciones, teléfono y entrevistas.", "unit", ' data-unit="1"')
+
+LESSONS = [
+    ("u1d1", "pages/unit-1-delivery-1.html", "Un cóctel en Nueva York"),
+    ("u1d2", "pages/unit-1-delivery-2.html", "En el trabajo"),
+    ("u1d3", "pages/unit-1-delivery-3.html", "En una calle de Nueva York"),
+    ("u1d4", "pages/unit-1-delivery-4.html", "En el World Trade Center"),
+    ("u1d5", "pages/unit-1-delivery-5.html", "Una entrevista"),
+    ("u1r", "pages/unit-1-review.html", "Repaso de la Unidad 1"),
+]
+for lesson_id, path, title in LESSONS:
+    page(path, title, f"Unidad 1 · {title}. Ejercicios del libro con corrección automática.", "lesson", f' data-lesson="{lesson_id}"')

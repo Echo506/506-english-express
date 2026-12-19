@@ -1,0 +1,919 @@
+{
+ "id": "u1d3",
+ "unit": 1,
+ "delivery": 3,
+ "book": "Libro 1 · 1.3 · págs. 24–31",
+ "title": "En una calle de Nueva York",
+ "summary": "Pedir y dar direcciones, la hora y el precio; presente simple, preguntas y negaciones.",
+ "icon": "🚕",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "En una calle de Nueva York",
+   "intro": "Después de visitar algunos lugares neoyorquinos, Tom tiene ahora que dirigirse al World Trade Center para su trabajo.",
+   "audio": null,
+   "lines": [
+    [
+     "Tom",
+     "Excuse me, please. Can you tell me how to get to the World Trade Center?"
+    ],
+    [
+     "Woman",
+     "Yes, but it's very far. You go down Fifth Avenue for about five blocks, then you turn left on West Eighth. Then you take the second street..."
+    ],
+    [
+     "Tom",
+     "Oh. It's really far, huh? Do you have the time, please?"
+    ],
+    [
+     "Woman",
+     "Sure. It's 5:20."
+    ],
+    [
+     "Tom",
+     "I'm late. Bye! Very nice meeting you..."
+    ],
+    [
+     "Tom",
+     "Taxi! Taxi!"
+    ],
+    null,
+    [
+     "Tom",
+     "To the World Trade Center, please... There's a lot of traffic, huh?"
+    ],
+    [
+     "Taxi driver",
+     "Yeah, it's always like this at 5:30. People leave work at 5:00, get in their cars, and... woomph!... go back to the suburbs and their families. That's New York."
+    ],
+    [
+     "Tom",
+     "But it's a great city."
+    ],
+    [
+     "Taxi driver",
+     "Yeah, we all love New York, the city that never sleeps. Here you are, the World Trade Center."
+    ],
+    [
+     "Tom",
+     "Thanks. How much is it?"
+    ],
+    [
+     "Taxi driver",
+     "$6.20."
+    ],
+    [
+     "Tom",
+     "Here you are. Keep the change."
+    ],
+    [
+     "Taxi driver",
+     "Thanks. Have a great time in New York!"
+    ],
+    [
+     "Tom",
+     "Sure... I like your city."
+    ],
+    [
+     "Taxi driver",
+     "It's not my city. I'm from Haiti."
+    ],
+    [
+     "Tom",
+     "What do you speak there?"
+    ],
+    [
+     "Taxi driver",
+     "We speak French."
+    ],
+    [
+     "Tom",
+     "\"Au revoir\", then!"
+    ]
+   ],
+   "gist": "Tom pregunta a una mujer cómo llegar al World Trade Center, pero está lejos y se le hace tarde, así que toma un taxi. Con el taxista habla del tráfico de las 5:30, paga 6,20 dólares y descubre que el conductor es de Haití y habla francés."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 1.3",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "block",
+       "manzana"
+      ],
+      [
+       "street",
+       "calle"
+      ],
+      [
+       "traffic",
+       "tráfico"
+      ],
+      [
+       "people",
+       "gente"
+      ],
+      [
+       "work",
+       "trabajo"
+      ],
+      [
+       "car",
+       "coche"
+      ],
+      [
+       "suburb",
+       "las afueras"
+      ],
+      [
+       "family(ies)",
+       "familia(s)"
+      ],
+      [
+       "city",
+       "gran ciudad"
+      ],
+      [
+       "change",
+       "cambio"
+      ],
+      "—",
+      [
+       "shop, store",
+       "tienda"
+      ],
+      [
+       "town",
+       "ciudad"
+      ],
+      [
+       "office",
+       "oficina"
+      ],
+      [
+       "person",
+       "persona"
+      ],
+      [
+       "child (pl. children)",
+       "niño(s)"
+      ],
+      [
+       "father",
+       "padre"
+      ],
+      [
+       "mother",
+       "madre"
+      ],
+      [
+       "daughter",
+       "hija"
+      ],
+      [
+       "son",
+       "hijo"
+      ],
+      [
+       "money",
+       "dinero"
+      ],
+      [
+       "dollar",
+       "dólar"
+      ],
+      [
+       "quarter",
+       "25 céntimos"
+      ],
+      [
+       "dime",
+       "10 céntimos"
+      ],
+      [
+       "nickel",
+       "5 céntimos"
+      ],
+      [
+       "cent",
+       "céntimo"
+      ],
+      [
+       "New Yorker",
+       "neoyorquino"
+      ],
+      [
+       "the East coast",
+       "la costa este"
+      ],
+      [
+       "the West coast",
+       "la costa oeste"
+      ],
+      [
+       "North",
+       "norte"
+      ],
+      [
+       "South",
+       "sur"
+      ],
+      [
+       "traffic jam",
+       "atasco"
+      ],
+      [
+       "noise",
+       "ruido"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to tell",
+       "decir a"
+      ],
+      [
+       "to go down",
+       "bajar"
+      ],
+      [
+       "to turn (right, left)",
+       "girar (a la derecha, a la izquierda)"
+      ],
+      [
+       "to take",
+       "tomar"
+      ],
+      [
+       "to have",
+       "tener, haber"
+      ],
+      [
+       "to be late",
+       "llegar tarde"
+      ],
+      [
+       "to leave",
+       "marcharse"
+      ],
+      [
+       "to love",
+       "amar"
+      ],
+      [
+       "to sleep",
+       "dormir"
+      ],
+      [
+       "to keep",
+       "guardar"
+      ],
+      [
+       "to like",
+       "gustar, querer"
+      ],
+      [
+       "to speak",
+       "hablar"
+      ],
+      "—",
+      [
+       "to stay",
+       "quedarse"
+      ],
+      [
+       "to want",
+       "desear, querer"
+      ],
+      [
+       "to live",
+       "vivir"
+      ],
+      [
+       "to pay",
+       "pagar"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "please",
+       "por favor"
+      ],
+      [
+       "bye/goodbye",
+       "adiós"
+      ],
+      [
+       "there's a lot of",
+       "hay un montón de..."
+      ],
+      [
+       "it's always like this",
+       "es siempre así"
+      ],
+      [
+       "but",
+       "pero"
+      ],
+      [
+       "here you are",
+       "aquí tiene"
+      ],
+      [
+       "keep the change",
+       "quédese con el cambio"
+      ],
+      [
+       "thanks/thank you",
+       "gracias"
+      ],
+      [
+       "to be from",
+       "ser originario de"
+      ],
+      "—",
+      [
+       "you're welcome",
+       "de nada, es un placer"
+      ],
+      [
+       "noisy",
+       "ruidoso"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Direcciones, la hora y el precio",
+   "groups": [
+    {
+     "title": "1. Preguntar por una dirección en la calle",
+     "items": [
+      [
+       "Excuse me, please, how do I get to the World Trade Center?",
+       "Perdone. ¿Dónde está el World Trade Center?"
+      ],
+      [
+       "Can you tell me the way to the World Trade Center, please?",
+       "¿Me podría indicar el camino para ir al World Trade Center, por favor?"
+      ]
+     ]
+    },
+    {
+     "title": "2. Explicar las direcciones a seguir",
+     "items": [
+      [
+       "You go down Fifth Avenue for about five blocks",
+       "Ud baja la 5a. avenida hasta el 5° cruce."
+      ],
+      [
+       "You make a left / right on Fifth Avenue",
+       "Doble a la izquierda / derecha en la 5a. avenida."
+      ],
+      [
+       "You take the first / second street on the left / right",
+       "Tome la primera / segunda calle a la izquierda."
+      ],
+      [
+       "You turn left / right into Canal St.",
+       "Gire a la izquierda / derecha en la calle del Canal."
+      ],
+      [
+       "You cross 42nd Street",
+       "Cruce la calle 42."
+      ],
+      [
+       "Go straight down",
+       "Siga recto."
+      ],
+      [
+       "Keep going",
+       "Continúe."
+      ]
+     ]
+    },
+    {
+     "title": "3. Preguntar y dar la hora",
+     "items": [
+      [
+       "Do you have the time, please?",
+       "¿Tiene hora, por favor?"
+      ],
+      [
+       "What time is it, please?",
+       "¿Qué hora es, por favor?"
+      ],
+      [
+       "Can you tell me the time, please?",
+       "¿Puede decirme la hora, por favor?"
+      ],
+      [
+       "Yes, it's three o'clock / four thirty / ten fifteen / a quarter to nine (1)",
+       "Sí, son las tres / cuatro y media / diez y cuarto / nueve menos cuarto"
+      ]
+     ]
+    },
+    {
+     "title": "4. Preguntar el precio",
+     "items": [
+      [
+       "How much is that, please?",
+       "¿Cuánto es, por favor?"
+      ],
+      [
+       "What's the price of that, please?",
+       "¿Qué precio tiene...?"
+      ],
+      [
+       "How much does it cost?",
+       "¿Cuánto cuesta?"
+      ]
+     ]
+    },
+    {
+     "title": "5. Dar el precio",
+     "items": [
+      [
+       "It's $3.20 / $5.60",
+       "Son tres dólares con 20 / 5 dólares con 60."
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    "(1) En inglés, las horas van seguidas de «a.m.» cuando es por la mañana y de «p.m.» para la tarde y la noche: «7 a.m.» y «7 p.m.» para las 7 y las 19. En la conversación, la palabra «o'clock» sigue a menudo la hora cuando se habla de horas exactas: 4 o'clock, 5 o'clock, etc. En los Estados Unidos, todas las horas se pueden decir: four ten (4:10), four fifteen (4:15), four thirty (4:30), etc."
+   ]
+  },
+  {
+   "id": "po-verbos",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. Práctica de verbos",
+   "listen": [],
+   "example": {
+    "q": "I live in Los Angeles (He)",
+    "a": "He lives in Los Angeles"
+   },
+   "instruction": "Ahora, transforme las frases:",
+   "items": [
+    {
+     "q": "I live in Los Angeles (He)",
+     "a": [
+      "He lives in Los Angeles"
+     ]
+    },
+    {
+     "q": "She works in television (They)",
+     "a": [
+      "They work in television"
+     ]
+    },
+    {
+     "q": "They like New York (She)",
+     "a": [
+      "She likes New York"
+     ]
+    },
+    {
+     "q": "He works in an office (You)",
+     "a": [
+      "You work in an office"
+     ]
+    },
+    {
+     "q": "They love Los Angeles (He)",
+     "a": [
+      "He loves Los Angeles"
+     ]
+    },
+    {
+     "q": "You speak French (I)",
+     "a": [
+      "I speak French"
+     ]
+    },
+    {
+     "q": "They leave work at 5:00 (We)",
+     "a": [
+      "We leave work at 5:00",
+      "We leave work at 5",
+      "We leave work at five"
+     ]
+    },
+    {
+     "q": "He never sleeps (The city)",
+     "a": [
+      "The city never sleeps"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 34.",
+   "mode": "text"
+  },
+  {
+   "id": "po-interrogacion",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. Práctica de la interrogación",
+   "listen": [],
+   "example": {
+    "q": "They speak English.",
+    "a": "Do they speak English?"
+   },
+   "instruction": "Ahora, transforme las afirmativas en preguntas:",
+   "items": [
+    {
+     "q": "They speak English",
+     "a": [
+      "Do they speak English?"
+     ]
+    },
+    {
+     "q": "He speaks French",
+     "a": [
+      "Does he speak French?"
+     ]
+    },
+    {
+     "q": "She loves Californians",
+     "a": [
+      "Does she love Californians?"
+     ]
+    },
+    {
+     "q": "They have a beautiful daughter",
+     "a": [
+      "Do they have a beautiful daughter?"
+     ]
+    },
+    {
+     "q": "He speaks English",
+     "a": [
+      "Does he speak English?"
+     ]
+    },
+    {
+     "q": "He likes New Yorkers",
+     "a": [
+      "Does he like New Yorkers?"
+     ]
+    },
+    {
+     "q": "I work as a receptionist",
+     "a": [
+      "Do you work as a receptionist?",
+      "Do I work as a receptionist?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 33.",
+   "mode": "text"
+  },
+  {
+   "id": "po-negacion",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. Práctica de la negación",
+   "listen": [],
+   "example": {
+    "q": "I work in London (Paris)",
+    "a": "I don't work in Paris"
+   },
+   "instruction": "Ahora, transforme las frases afirmativas en negativas:",
+   "items": [
+    {
+     "q": "I work in London (Paris)",
+     "a": [
+      "I don't work in Paris"
+     ]
+    },
+    {
+     "q": "He lives in New York (Los Angeles)",
+     "a": [
+      "He doesn't live in Los Angeles"
+     ]
+    },
+    {
+     "q": "She likes the United States (Canada)",
+     "a": [
+      "She doesn't like Canada"
+     ]
+    },
+    {
+     "q": "We stop work at 6:00 (5:00)",
+     "a": [
+      "We don't stop work at 5:00",
+      "We don't stop work at 5",
+      "We don't stop work at five"
+     ]
+    },
+    {
+     "q": "My sister lives in California (Washington)",
+     "a": [
+      "My sister doesn't live in Washington"
+     ]
+    },
+    {
+     "q": "He speaks Italian (Spanish)",
+     "a": [
+      "He doesn't speak Spanish"
+     ]
+    },
+    {
+     "q": "They like hamburgers (Hot dogs)",
+     "a": [
+      "They don't like hot dogs"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 33.",
+   "mode": "text"
+  },
+  {
+   "id": "po-often",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "4. \"Often, always, sometimes, ...\"",
+   "listen": [],
+   "example": {
+    "q": "I go for a walk (Often)",
+    "a": "I often go for a walk"
+   },
+   "instruction": "Ahora, le toca a usted colocar las palabras dadas en el lugar adecuado:",
+   "items": [
+    {
+     "q": "I go for a walk (Often)",
+     "a": [
+      "I often go for a walk"
+     ]
+    },
+    {
+     "q": "I stay in luxury hotels (Never)",
+     "a": [
+      "I never stay in luxury hotels"
+     ]
+    },
+    {
+     "q": "He sings in night clubs (Sometimes)",
+     "a": [
+      "He sometimes sings in night clubs"
+     ]
+    },
+    {
+     "q": "They go to the movies on Sundays (Usually)",
+     "a": [
+      "They usually go to the movies on Sundays"
+     ]
+    },
+    {
+     "q": "I eat at Maxim's when I'm in Paris (Always)",
+     "a": [
+      "I always eat at Maxim's when I'm in Paris"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 15.",
+   "mode": "text"
+  },
+  {
+   "id": "po-in-to",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "5. \"In - To\"",
+   "listen": [],
+   "example": {
+    "q": "I live → London",
+    "a": "I live in London"
+   },
+   "instruction": "Haga ahora frases, utilizando \"in\" o \"to\":",
+   "items": [
+    {
+     "q": "I live → London",
+     "a": [
+      "I live in London"
+     ]
+    },
+    {
+     "q": "I often go → Washington Square",
+     "a": [
+      "I often go to Washington Square"
+     ]
+    },
+    {
+     "q": "He often goes → New York",
+     "a": [
+      "He often goes to New York"
+     ]
+    },
+    {
+     "q": "I live → Berlin",
+     "a": [
+      "I live in Berlin"
+     ]
+    },
+    {
+     "q": "She lives → Detroit",
+     "a": [
+      "She lives in Detroit"
+     ]
+    },
+    {
+     "q": "They often go → the East Coast",
+     "a": [
+      "They often go to the East Coast"
+     ]
+    },
+    {
+     "q": "They live → Rome",
+     "a": [
+      "They live in Rome"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 26.",
+   "mode": "text"
+  },
+  {
+   "id": "po-there-is",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "6. \"There is - There are\"",
+   "listen": [],
+   "example": {
+    "q": "Big park — in New York City",
+    "a": "There's a big park in New York City"
+   },
+   "instruction": "Ahora le toca a usted construir frases utilizando \"there is\" o \"there are\":",
+   "items": [
+    {
+     "q": "Big park — in New York City",
+     "a": [
+      "There's a big park in New York City"
+     ]
+    },
+    {
+     "q": "Six big parks — in London",
+     "a": [
+      "There are six big parks in London"
+     ]
+    },
+    {
+     "q": "Children — in Washington Square",
+     "a": [
+      "There are children in Washington Square"
+     ]
+    },
+    {
+     "q": "Mexican restaurants — in San Francisco",
+     "a": [
+      "There are Mexican restaurants in San Francisco"
+     ]
+    },
+    {
+     "q": "A fantastic theater — on East 44th Street",
+     "a": [
+      "There's a fantastic theater on East 44th Street"
+     ]
+    },
+    {
+     "q": "A beautiful beach — in Santa Monica",
+     "a": [
+      "There's a beautiful beach in Santa Monica"
+     ]
+    },
+    {
+     "q": "Jazz bars — in downtown Manhattan",
+     "a": [
+      "There are jazz bars in downtown Manhattan"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 7.",
+   "mode": "text"
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Nueva York",
+   "paragraphs": [
+    "Nueva York, «The Big Apple», reparte sus ocho millones de habitantes entre cinco «boroughs»: Brooklyn, el Bronx, Queens, Staten Island y Manhattan. Manhattan es el que más llama la atención: rascacielos, «brownstones» (casas de piedra oscura) y enormes puentes colgantes. La compraron unos holandeses a los indios por casi nada y la llamaron «Nueva Amsterdam»; hoy es el corazón económico del país, con Wall Street y su Bolsa.",
+    "Ninguna ciudad de Estados Unidos iguala a «N.Y.C.» en cultura: danza, música, teatro en Broadway y artes plásticas. El espacio es caro, y entre el lujo y la pobreza vive una clase media muy variada de irlandeses, polacos, italianos, griegos, judíos y muchas otras comunidades. El cine y la televisión hicieron famoso al neoyorquino de mal humor, el opuesto del californiano tranquilo."
+   ],
+   "expressions": [
+    "The Big Apple",
+    "borough",
+    "brownstones",
+    "I love New York",
+    "N.Y.C."
+   ]
+  },
+  {
+   "id": "dtp-1",
+   "type": "table",
+   "section": "De todo un poco",
+   "title": "Nº 1 · Los vuelos",
+   "instruction": "Escuche los anuncios grabados y llene las casillas para indicar los horarios y los destinos de vuelo.",
+   "listening": true,
+   "columns": [
+    "Flights",
+    "Destinations",
+    "Gate Nº",
+    "Departure time"
+   ],
+   "rows": [
+    [
+     "Pan Am 327",
+     null,
+     "Gate 36",
+     null
+    ],
+    [
+     "Air France 820",
+     null,
+     "Gate 17",
+     null
+    ],
+    [
+     "Thai Airlines 4907",
+     null,
+     "Gate 12",
+     null
+    ],
+    [
+     "British Airways 633",
+     null,
+     "Gate 4",
+     null
+    ],
+    [
+     "El Al 101",
+     null,
+     "Gate 27",
+     null
+    ],
+    [
+     "Air Lanka 222",
+     null,
+     "Gate 46",
+     null
+    ],
+    [
+     "Virgin Atlantic 306",
+     null,
+     "Gate 23",
+     null
+    ]
+   ]
+  },
+  {
+   "id": "dtp-2",
+   "type": "fill",
+   "section": "De todo un poco",
+   "title": "Nº 2 · El plano de Uptown Manhattan",
+   "instruction": "Mire el plano de \"Uptown Manhattan\" (la parte norte de Manhattan). Se encuentra usted en el Triboro Bridge y quiere ir a los siguientes lugares: The Dance Theater of Harlem, Columbia University, Museum of the American Indian y Central Park. Complete las oraciones siguientes con las indicaciones correctas, consultando el plano.",
+   "images": [
+    {
+     "src": "assets/app/img/u1/u1d3-plano.jpg",
+     "alt": "Plano de Uptown Manhattan"
+    }
+   ],
+   "graded": false,
+   "items": [
+    {
+     "label": "Dance Theater of Harlem",
+     "text": "Go straight down {1}. Turn {2} on Frederik Douglass Boulevard, turn {3} on West 145th, then make a left on {4}, and you're there."
+    },
+    {
+     "label": "Columbia University",
+     "text": "Go down {1}; it changes names, but keep going to Morningside Avenue. Then walk through {2} Park."
+    },
+    {
+     "label": "Museum of the American Indian",
+     "text": "Turn {1} at the bridge. Go along Harlem River Drive. Turn {2} at 155th. Then keep going. Make a right on {3} and you're there."
+    },
+    {
+     "label": "Central Park",
+     "text": "Make a {1} on FDR Drive, then make a {2} on East 106th, and keep going. You can't miss it!"
+    }
+   ]
+  }
+ ]
+}

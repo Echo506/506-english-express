@@ -1,0 +1,739 @@
+{
+ "id": "u1d1",
+ "unit": 1,
+ "delivery": 1,
+ "book": "Libro 1 · 1.1 · págs. 8–15",
+ "title": "Un cóctel en Nueva York",
+ "summary": "Saludos, presentaciones, de dónde es alguien y profesiones con el verbo to be.",
+ "icon": "🍸",
+ "activities": [
+  {
+   "id": "contactos",
+   "type": "dialogue",
+   "section": "Contactos",
+   "title": "Un cóctel en Nueva York",
+   "intro": "Durante un cóctel en Nueva York ofrecido por Jeff Wilton, productor de televisión, unos compañeros de trabajo se vuelven a encontrar y al mismo tiempo hacen nuevos amigos.",
+   "audio": "assets/audio/unit-1/cocktail-new-york.mp3",
+   "lines": [
+    [
+     "Jeff",
+     "Hi, Barbara! I'm very happy to see you. That's a great dress!"
+    ],
+    [
+     "Barbara",
+     "Hi, Jeff! How are you?"
+    ],
+    [
+     "Jeff",
+     "Fine, thanks. Hey, come and meet Tom. He's from California."
+    ],
+    [
+     "Barbara",
+     "Oh, yeah?"
+    ],
+    [
+     "Jeff",
+     "Hey, Tom, let me introduce you to Barbara Rivers: she's a reporter on our program \"Thirty Minutes\". Barbara, this is Tom Ryder."
+    ],
+    [
+     "Tom",
+     "Nice to meet you."
+    ],
+    [
+     "Barbara",
+     "Hello, Tom."
+    ],
+    null,
+    [
+     "Tom",
+     "Are you from New York, Barb?"
+    ],
+    [
+     "Barbara",
+     "Yes. And I'm not Barb. My name's Barbara."
+    ],
+    [
+     "Tom",
+     "Oh, I'm sorry, Barbara. I'm from L.A."
+    ],
+    null,
+    [
+     "Jeff",
+     "I'm glad you two are friends, now. That's great because Tom's the new cameraman on \"Thirty Minutes\"."
+    ],
+    [
+     "Barbara",
+     "Oh, that's nice."
+    ]
+   ],
+   "gist": "Jeff presenta a Barbara Rivers, reportera del programa «Thirty Minutes», y a Tom Ryder, que viene de Los Ángeles. Tom la llama «Barb» y ella lo corrige. Al final Jeff cuenta que Tom es el nuevo camarógrafo del programa."
+  },
+  {
+   "id": "vocabulario",
+   "type": "vocabulary",
+   "section": "Vocabulario",
+   "title": "Vocabulario 1.1",
+   "groups": [
+    {
+     "title": "Nombres",
+     "items": [
+      [
+       "dress",
+       "vestido"
+      ],
+      [
+       "reporter",
+       "reportero"
+      ],
+      [
+       "program",
+       "programa"
+      ],
+      [
+       "minute(s)",
+       "minuto(s)"
+      ],
+      [
+       "name",
+       "nombre"
+      ],
+      [
+       "friend",
+       "amigo/a"
+      ],
+      [
+       "cameraman",
+       "cameraman"
+      ],
+      "—",
+      [
+       "man",
+       "hombre"
+      ],
+      [
+       "woman",
+       "mujer"
+      ],
+      [
+       "boy",
+       "chico"
+      ],
+      [
+       "girl",
+       "chica"
+      ],
+      [
+       "businessman/woman",
+       "hombre/mujer de negocios"
+      ],
+      [
+       "businessperson",
+       "encargado de negocios"
+      ],
+      [
+       "work",
+       "trabajo"
+      ],
+      [
+       "engineer",
+       "ingeniero"
+      ],
+      [
+       "secretary",
+       "secretario/a"
+      ],
+      [
+       "jazz musician",
+       "músico de jazz"
+      ],
+      [
+       "singer",
+       "cantante"
+      ],
+      [
+       "producer",
+       "productor"
+      ],
+      [
+       "director",
+       "director"
+      ],
+      [
+       "model",
+       "modelo"
+      ],
+      [
+       "job",
+       "trabajo, empleo"
+      ],
+      [
+       "television",
+       "televisión"
+      ]
+     ]
+    },
+    {
+     "title": "Adjetivos",
+     "items": [
+      [
+       "happy",
+       "feliz"
+      ],
+      [
+       "great",
+       "grande, fantástico"
+      ],
+      [
+       "nice",
+       "(palabra baúl) bonito"
+      ],
+      [
+       "sorry",
+       "lo siento"
+      ],
+      [
+       "glad",
+       "contento/a"
+      ],
+      [
+       "new",
+       "nuevo/a"
+      ],
+      "—",
+      [
+       "sad",
+       "triste"
+      ],
+      [
+       "beautiful",
+       "bonito/a, hermoso/a"
+      ],
+      [
+       "pretty",
+       "guapo/a"
+      ],
+      [
+       "ugly",
+       "feo/a"
+      ],
+      [
+       "American",
+       "americano/a"
+      ],
+      [
+       "English",
+       "inglés/a"
+      ],
+      [
+       "French",
+       "francés/a"
+      ],
+      [
+       "Spanish",
+       "español/a"
+      ],
+      [
+       "Italian",
+       "italiano/a"
+      ],
+      [
+       "German",
+       "alemán/a"
+      ],
+      [
+       "Japanese",
+       "japonés/a"
+      ],
+      [
+       "friendly",
+       "simpático/a, amistoso/a"
+      ],
+      [
+       "old",
+       "viejo/a"
+      ]
+     ]
+    },
+    {
+     "title": "Verbos",
+     "items": [
+      [
+       "to be",
+       "ser, estar"
+      ],
+      [
+       "to see",
+       "ver"
+      ],
+      [
+       "to come",
+       "venir"
+      ],
+      [
+       "to meet",
+       "encontrar (a una persona)"
+      ],
+      [
+       "to introduce",
+       "presentar"
+      ],
+      "—",
+      [
+       "to work",
+       "trabajar"
+      ],
+      [
+       "to go",
+       "ir"
+      ]
+     ]
+    },
+    {
+     "title": "Y además",
+     "items": [
+      [
+       "fine",
+       "bien"
+      ],
+      [
+       "now",
+       "ahora"
+      ],
+      [
+       "because",
+       "porque"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-se-dice",
+   "type": "phrases",
+   "section": "Cómo se dice",
+   "title": "Saludos, presentaciones y profesiones",
+   "groups": [
+    {
+     "title": "1. Saludos y respuestas",
+     "items": [
+      [
+       "Hi! Hello! (1)",
+       "¡Hola! ¡Qué tal!"
+      ],
+      [
+       "I'm very happy to see you (2)",
+       "Encantado/a de verte/verlo."
+      ],
+      [
+       "How are you? Fine, thanks",
+       "¿Cómo está usted? Bien, gracias."
+      ]
+     ]
+    },
+    {
+     "title": "2. Presentaciones",
+     "items": [
+      [
+       "Let me introduce you to Barbara Rivers",
+       "Permíteme / Permítame que te / le presente a Bárbara Rivers"
+      ],
+      [
+       "Barbara, this is Tom Ryder",
+       "Bárbara, éste es Tom Ryder"
+      ],
+      [
+       "My name's Barbara",
+       "Me llamo Bárbara"
+      ],
+      [
+       "Pleased to meet you / Nice to meet you",
+       "Encantado/a de conocerlo/la"
+      ]
+     ]
+    },
+    {
+     "title": "3. Decir de dónde se procede",
+     "items": [
+      [
+       "I come from New York",
+       "Procedo de Nueva York"
+      ],
+      [
+       "I'm from London",
+       "Soy de Londres"
+      ],
+      [
+       "He's French (3)",
+       "Es francés"
+      ]
+     ]
+    },
+    {
+     "title": "4. Hablar de profesiones",
+     "items": [
+      [
+       "She's a reporter on \"Thirty Minutes\" (4)",
+       "Es reportero de «Treinta Minutos»"
+      ],
+      [
+       "He's a cameraman",
+       "Es cameraman"
+      ],
+      [
+       "I'm an engineer",
+       "Soy ingeniero"
+      ],
+      [
+       "What do you do?",
+       "¿Qué hace usted? ¿En qué trabaja usted?"
+      ],
+      [
+       "What does he do?",
+       "¿Qué hace? ¿En qué trabaja?"
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    "(1) No existe diferencia cuando se saluda a un amigo o a una persona desconocida: se puede decir «Hi» o «Hello». Por la mañana también puede decir \"Good morning\" y por la noche, cuando se despide de alguien, deséele las buenas noches con \"Good night\".",
+    "(2) El pronombre sujeto \"I\" (yo) lleva siempre mayúscula.",
+    "(3) Los adjetivos y nombres de nacionalidad, los países y los idiomas empiezan todos por mayúscula (I'm American, she speaks English).",
+    "(4) Con las profesiones, se utiliza el artículo indefinido (he's a cameraman)."
+   ]
+  },
+  {
+   "id": "po-to-be",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "1. \"To be\"",
+   "listen": [
+    "I'm, you're, he's/she's/it's, we're, you're, they're"
+   ],
+   "example": {
+    "q": "American, he",
+    "a": "He's American"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "American, he",
+     "a": [
+      "He's American"
+     ]
+    },
+    {
+     "q": "happy, he",
+     "a": [
+      "He's happy"
+     ]
+    },
+    {
+     "q": "fine, we",
+     "a": [
+      "We're fine"
+     ]
+    },
+    {
+     "q": "beautiful, she",
+     "a": [
+      "She's beautiful"
+     ]
+    },
+    {
+     "q": "nice, they",
+     "a": [
+      "They're nice"
+     ]
+    },
+    {
+     "q": "new, it",
+     "a": [
+      "It's new"
+     ]
+    },
+    {
+     "q": "friendly, you",
+     "a": [
+      "You're friendly"
+     ]
+    },
+    {
+     "q": "sad, I",
+     "a": [
+      "I'm sad"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 31.",
+   "mode": "text"
+  },
+  {
+   "id": "po-not-to-be",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "2. \"Not to be\"",
+   "listen": [
+    "I'm not, you aren't, he isn't/she isn't/it isn't, we aren't, you aren't, they aren't"
+   ],
+   "example": {
+    "q": "He's happy",
+    "a": "He isn't happy"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "He's happy",
+     "a": [
+      "He isn't happy"
+     ]
+    },
+    {
+     "q": "She's beautiful",
+     "a": [
+      "She isn't beautiful"
+     ]
+    },
+    {
+     "q": "They're nice",
+     "a": [
+      "They aren't nice"
+     ]
+    },
+    {
+     "q": "You're friendly",
+     "a": [
+      "You aren't friendly"
+     ]
+    },
+    {
+     "q": "We're American",
+     "a": [
+      "We aren't American"
+     ]
+    },
+    {
+     "q": "It's new",
+     "a": [
+      "It isn't new"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 31.",
+   "mode": "text"
+  },
+  {
+   "id": "po-interrogacion",
+   "type": "transform",
+   "section": "Práctica oral",
+   "title": "3. La interrogación",
+   "listen": [
+    "Am I? are you? is he/is she/is it? are we? are you? are they?"
+   ],
+   "example": {
+    "q": "She's a reporter",
+    "a": "Is she a reporter?"
+   },
+   "instruction": "Haga ahora frases como en el ejemplo:",
+   "items": [
+    {
+     "q": "She's a reporter",
+     "a": [
+      "Is she a reporter?"
+     ]
+    },
+    {
+     "q": "I'm from New York",
+     "a": [
+      "Am I from New York?",
+      "Are you from New York?"
+     ]
+    },
+    {
+     "q": "She's a producer",
+     "a": [
+      "Is she a producer?"
+     ]
+    },
+    {
+     "q": "We're from L.A.",
+     "a": [
+      "Are we from L.A.?",
+      "Are you from L.A.?"
+     ]
+    },
+    {
+     "q": "He's a cameraman",
+     "a": [
+      "Is he a cameraman?"
+     ]
+    },
+    {
+     "q": "They're American",
+     "a": [
+      "Are they American?"
+     ]
+    },
+    {
+     "q": "It's a great program",
+     "a": [
+      "Is it a great program?"
+     ]
+    }
+   ],
+   "ref": "Véase gramática, nº 31.",
+   "mode": "text"
+  },
+  {
+   "id": "po-respuestas",
+   "type": "respond",
+   "section": "Práctica oral",
+   "title": "4. Respuestas en situaciones",
+   "example": {
+    "q": "How are you?",
+    "a": "Fine, thanks."
+   },
+   "instruction": "Ahora, conteste personalmente las preguntas:",
+   "prompts": [
+    "How are you?",
+    "What's your name?",
+    "Where are you from?",
+    "Hi!"
+   ]
+  },
+  {
+   "id": "po-acento",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "5. El acento tónico",
+   "text": "Canadá (en español) y Canada (en inglés). Es la misma palabra en los dos idiomas, con la misma ortografía, pero el acento tónico cambia: Canadá (acento en la última sílaba); Canada (acentúe la primera sílaba en inglés). Ahora, repita:",
+   "lines": [
+    "Cá-na-da",
+    "Bár-ba-ra",
+    "Pró-gram",
+    "Re-pór-ter",
+    "Mín-utes",
+    "My name's Barbara.",
+    "I'm a reporter on the program \"Thirty Minutes\"."
+   ]
+  },
+  {
+   "id": "po-pronunciacion",
+   "type": "repeat",
+   "section": "Práctica oral",
+   "title": "6. Pronunciación",
+   "text": "Hi! Hello! La \"H\" aspirada: si coloca un espejo delante de su boca, éste quedará empañado. Repita:",
+   "lines": [
+    "at / hat",
+    "air / hair",
+    "I / hi!"
+   ]
+  },
+  {
+   "id": "cultura",
+   "type": "reading",
+   "section": "Cultura",
+   "title": "Saludos",
+   "paragraphs": [
+    "El libro cuenta que el escritor W. Somerset Maugham se sorprendía de que dos americanos pudieran conversar durante horas sin decirse nada importante. Todo empieza con la presentación: «Hi, nice to meet you» sirve igual para un abogado, un granjero o un adolescente, y se dice en tono amistoso.",
+    "Cuando un americano pregunta «How are you?» o «How's it going?», no espera una respuesta real: son fórmulas, y basta con contestar «Fine». En California, sobre todo, enseguida le pedirá que lo llame por su nombre («Call me Jim»); el apellido queda para los trámites. Aun así, en las grandes ciudades de la Costa Este hay personas más formales a las que no les gusta que las tuteen de entrada."
+   ],
+   "expressions": [
+    "Hi! / Hello!",
+    "Nice to meet you",
+    "How are you? / How's it going? / How are you doing?",
+    "Fine",
+    "Call me Jim",
+    "last name"
+   ]
+  },
+  {
+   "id": "dtp-1",
+   "type": "match",
+   "section": "De todo un poco",
+   "title": "Nº 1 · Identifique a los personajes",
+   "instruction": "Escuche y complete las casillas con los números correctos.",
+   "listening": true,
+   "graded": false,
+   "images": [
+    {
+     "src": "assets/app/img/u1/u1d1-personajes.jpg",
+     "alt": "Seis personajes numerados del 1 al 6"
+    }
+   ],
+   "left": [
+    "Barbara",
+    "Jane",
+    "Jeff",
+    "Jean",
+    "Tom",
+    "Jack"
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "id": "dtp-2",
+   "type": "fill",
+   "section": "De todo un poco",
+   "title": "Nº 2 · ¿Conoce usted a estos actores?",
+   "instruction": "Preséntelos completando las frases siguientes.",
+   "items": [
+    {
+     "text": "Her {1} is Vivien Leigh. {2} Scarlett O'Hara in Gone with the Wind.",
+     "a": [
+      [
+       "name"
+      ],
+      [
+       "She's",
+       "She is"
+      ]
+     ]
+    },
+    {
+     "text": "{1} Sean Connery. He's {2} Scotland.",
+     "a": [
+      [
+       "He's",
+       "He is",
+       "This is"
+      ],
+      [
+       "from"
+      ]
+     ]
+    },
+    {
+     "text": "His name {1} Woody Allen. He's from {2}.",
+     "a": [
+      [
+       "is",
+       "'s"
+      ],
+      [
+       "New York"
+      ]
+     ]
+    },
+    {
+     "text": "{1}'re The Magnificent Seven. They are in {2} Western.",
+     "a": [
+      [
+       "They",
+       "We"
+      ],
+      [
+       "a"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
